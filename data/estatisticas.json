@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado_em": "2026-11-30T01:24:00Z",
+ "atualizado_em": "2026-12-01T12:18:57Z",
  "desde": "2026-10-01",
  "descarregados_desde": "2026-10-03",
  "total": {
@@ -321,6 +321,11 @@
   },
   {
    "dia": "2026-11-30",
+   "visitas": 0,
+   "aberturas": 0
+  },
+  {
+   "dia": "2026-12-01",
    "visitas": 0,
    "aberturas": 0
   }
@@ -2673,6 +2678,11 @@
      "dia": "2026-11-30",
      "visitas": 0,
      "aberturas": 0
+    },
+    {
+     "dia": "2026-12-01",
+     "visitas": 0,
+     "aberturas": 0
     }
    ],
    "paginas": [
@@ -3210,6 +3220,11 @@
     },
     {
      "dia": "2026-11-30",
+     "visitas": 0,
+     "aberturas": 0
+    },
+    {
+     "dia": "2026-12-01",
      "visitas": 0,
      "aberturas": 0
     }
