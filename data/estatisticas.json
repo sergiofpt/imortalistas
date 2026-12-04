@@ -1,22 +1,22 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-03T13:34:36Z",
+ "atualizado_em": "2026-12-04T08:25:32Z",
  "desde": "2026-10-01",
  "descarregados_desde": "2026-10-03",
  "total": {
-  "visitas": 73,
-  "visitas_30d": 2,
-  "visitas_90d": 73,
-  "aberturas_pdf": 660,
-  "visitas_hoje": 0,
-  "visitas_7d": 0,
-  "aberturas_hoje": 0,
-  "aberturas_7d": 19,
-  "aberturas_30d": 19,
-  "pdf_abertos": 415,
+  "visitas": 80,
+  "visitas_30d": 9,
+  "visitas_90d": 80,
+  "aberturas_pdf": 669,
+  "visitas_hoje": 7,
+  "visitas_7d": 7,
+  "aberturas_hoje": 9,
+  "aberturas_7d": 9,
+  "aberturas_30d": 28,
+  "pdf_abertos": 424,
   "pdf_descarregados": 245,
-  "pdf_pt": 387,
-  "pdf_en": 273
+  "pdf_pt": 388,
+  "pdf_en": 281
  },
  "dias": [
   {
@@ -338,16 +338,21 @@
    "dia": "2026-12-03",
    "visitas": 0,
    "aberturas": 0
+  },
+  {
+   "dia": "2026-12-04",
+   "visitas": 7,
+   "aberturas": 9
   }
  ],
  "paginas": [
   {
    "path": "/genetica-reports.html",
-   "visitas": 29
+   "visitas": 35
   },
   {
    "path": "/inicio.html",
-   "visitas": 12
+   "visitas": 13
   },
   {
    "path": "/teste-worker",
@@ -420,6 +425,17 @@
    "abertos_en": 5,
    "descarregados_pt": 3,
    "descarregados_en": 2
+  },
+  {
+   "id": "personalidade-tracos-psicologicos",
+   "ficheiro": null,
+   "pt": 3,
+   "en": 10,
+   "total": 13,
+   "abertos_pt": 2,
+   "abertos_en": 9,
+   "descarregados_pt": 1,
+   "descarregados_en": 1
   },
   {
    "id": "bexiga-funcao-urinaria",
@@ -1533,17 +1549,6 @@
    "descarregados_en": 1
   },
   {
-   "id": "personalidade-tracos-psicologicos",
-   "ficheiro": null,
-   "pt": 2,
-   "en": 2,
-   "total": 4,
-   "abertos_pt": 1,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1
-  },
-  {
    "id": "rim-acido-urico",
    "ficheiro": null,
    "pt": 2,
@@ -1721,6 +1726,20 @@
    "visitas": 7
   },
   {
+   "id": "android/samsung-galaxy-s25-ultra",
+   "tipo": "android",
+   "nome": "Samsung Galaxy S25 Ultra",
+   "estimativa": false,
+   "visitas": 6
+  },
+  {
+   "id": "computador/windows-10-11-chrome",
+   "tipo": "computador",
+   "nome": "Windows 10/11 · Chrome",
+   "estimativa": false,
+   "visitas": 5
+  },
+  {
    "id": "computador/linux-firefox",
    "tipo": "computador",
    "nome": "Linux · Firefox",
@@ -1742,16 +1761,9 @@
    "visitas": 4
   },
   {
-   "id": "computador/windows-10-11-chrome",
-   "tipo": "computador",
-   "nome": "Windows 10/11 · Chrome",
-   "estimativa": false,
-   "visitas": 4
-  },
-  {
-   "id": "android/samsung-galaxy-s25-ultra",
+   "id": "android/android",
    "tipo": "android",
-   "nome": "Samsung Galaxy S25 Ultra",
+   "nome": "Android",
    "estimativa": false,
    "visitas": 3
   },
@@ -1768,13 +1780,6 @@
    "nome": "iPhone 12 / 12 Pro / 13 / 13 Pro / 14 / 16e",
    "estimativa": true,
    "visitas": 2
-  },
-  {
-   "id": "android/android",
-   "tipo": "android",
-   "nome": "Android",
-   "estimativa": false,
-   "visitas": 1
   },
   {
    "id": "computador/chromeos-chrome",
@@ -1794,6 +1799,13 @@
    "id": "android/google-pixel-8-pro",
    "tipo": "android",
    "nome": "Google Pixel 8 Pro",
+   "estimativa": false,
+   "visitas": 1
+  },
+  {
+   "id": "android/pkm110",
+   "tipo": "android",
+   "nome": "PKM110",
    "estimativa": false,
    "visitas": 1
   },
@@ -1849,7 +1861,7 @@
   {
    "id": "US",
    "nome": "United States",
-   "visitas": 86
+   "visitas": 90
   },
   {
    "id": "PT",
@@ -1859,12 +1871,17 @@
   {
    "id": "HK",
    "nome": "Hong Kong",
-   "visitas": 34
+   "visitas": 41
   },
   {
    "id": "MX",
    "nome": "Mexico",
    "visitas": 21
+  },
+  {
+   "id": "AU",
+   "nome": "Australia",
+   "visitas": 7
   },
   {
    "id": "CA",
@@ -1880,11 +1897,6 @@
    "id": "GB",
    "nome": "United Kingdom",
    "visitas": 3
-  },
-  {
-   "id": "AU",
-   "nome": "Australia",
-   "visitas": 2
   },
   {
    "id": "AZ",
@@ -1976,7 +1988,7 @@
   {
    "id": "Chrome",
    "nome": "Chrome",
-   "visitas": 698
+   "visitas": 714
   },
   {
    "id": "Firefox",
@@ -1993,7 +2005,7 @@
   {
    "id": "Windows",
    "nome": "Windows",
-   "visitas": 356
+   "visitas": 358
   },
   {
    "id": "macOS",
@@ -2008,7 +2020,7 @@
   {
    "id": "Android",
    "nome": "Android",
-   "visitas": 23
+   "visitas": 37
   },
   {
    "id": "iOS",
@@ -2025,7 +2037,7 @@
   {
    "id": "phone",
    "nome": "phone",
-   "visitas": 21
+   "visitas": 26
   },
   {
    "id": "tablet",
@@ -2040,24 +2052,29 @@
   {
    "id": "desktophd",
    "nome": "desktophd",
-   "visitas": 1
+   "visitas": 3
   },
   {
    "id": "unknown",
    "nome": "unknown",
-   "visitas": 660
+   "visitas": 669
   }
  ],
  "origens": [
   {
    "id": "(desconhecido)",
    "nome": "(desconhecido)",
-   "visitas": 649
+   "visitas": 655
   },
   {
    "id": "https://imortalistas.com",
    "nome": "imortalistas.com",
-   "visitas": 7
+   "visitas": 8
+  },
+  {
+   "id": "https://l.instagram.com",
+   "nome": "l.instagram.com",
+   "visitas": 6
   },
   {
    "id": "https://bing.com",
@@ -2070,8 +2087,13 @@
    "visitas": 4
   },
   {
-   "id": "https://sf-site.sergiofpt.workers.dev/r/",
-   "nome": "sf-site.sergiofpt.workers.dev",
+   "id": "http://m.facebook.com",
+   "nome": "m.facebook.com",
+   "visitas": 2
+  },
+  {
+   "id": "https://www.facebook.com",
+   "nome": "www.facebook.com",
    "visitas": 2
   },
   {
@@ -2105,9 +2127,9 @@
    "visitas": 2
   },
   {
-   "id": "https://l.instagram.com",
-   "nome": "l.instagram.com",
-   "visitas": 1
+   "id": "https://sf-site.sergiofpt.workers.dev/r/",
+   "nome": "sf-site.sergiofpt.workers.dev",
+   "visitas": 2
   },
   {
    "id": "https://sergiofpt.github.io/imortalistas",
@@ -2703,6 +2725,11 @@
      "dia": "2026-12-03",
      "visitas": 0,
      "aberturas": 0
+    },
+    {
+     "dia": "2026-12-04",
+     "visitas": 0,
+     "aberturas": 0
     }
    ],
    "paginas": [
@@ -3257,16 +3284,21 @@
      "dia": "2026-12-03",
      "visitas": 0,
      "aberturas": 0
+    },
+    {
+     "dia": "2026-12-04",
+     "visitas": 7,
+     "aberturas": 9
     }
    ],
    "paginas": [
     {
      "path": "/genetica-reports.html",
-     "visitas": 25
+     "visitas": 31
     },
     {
      "path": "/inicio.html",
-     "visitas": 7
+     "visitas": 8
     },
     {
      "path": "/",
@@ -3335,6 +3367,17 @@
      "abertos_en": 4,
      "descarregados_pt": 2,
      "descarregados_en": 3
+    },
+    {
+     "id": "personalidade-tracos-psicologicos",
+     "ficheiro": null,
+     "pt": 3,
+     "en": 10,
+     "total": 13,
+     "abertos_pt": 2,
+     "abertos_en": 9,
+     "descarregados_pt": 1,
+     "descarregados_en": 1
     },
     {
      "id": "bexiga-funcao-urinaria",
@@ -4437,17 +4480,6 @@
      "descarregados_en": 1
     },
     {
-     "id": "personalidade-tracos-psicologicos",
-     "ficheiro": null,
-     "pt": 2,
-     "en": 2,
-     "total": 4,
-     "abertos_pt": 1,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1
-    },
-    {
      "id": "rim-acido-urico",
      "ficheiro": null,
      "pt": 2,
@@ -4643,9 +4675,23 @@
      "visitas": 4
     },
     {
+     "id": "android/samsung-galaxy-s25-ultra",
+     "tipo": "android",
+     "nome": "Samsung Galaxy S25 Ultra",
+     "estimativa": false,
+     "visitas": 3
+    },
+    {
      "id": "computador/windows-10-11-chrome",
      "tipo": "computador",
      "nome": "Windows 10/11 · Chrome",
+     "estimativa": false,
+     "visitas": 3
+    },
+    {
+     "id": "android/android",
+     "tipo": "android",
+     "nome": "Android",
      "estimativa": false,
      "visitas": 2
     },
@@ -4692,6 +4738,13 @@
      "visitas": 1
     },
     {
+     "id": "android/pkm110",
+     "tipo": "android",
+     "nome": "PKM110",
+     "estimativa": false,
+     "visitas": 1
+    },
+    {
      "id": "android/samsung-galaxy-a54",
      "tipo": "android",
      "nome": "Samsung Galaxy A54",
@@ -4729,19 +4782,19 @@
    ],
    "aparelhos_desde": "2026-10-03",
    "total": {
-    "visitas": 46,
-    "visitas_30d": 2,
-    "visitas_90d": 46,
-    "aberturas_pdf": 634,
-    "visitas_hoje": 0,
-    "visitas_7d": 0,
-    "aberturas_hoje": 0,
-    "aberturas_7d": 19,
-    "aberturas_30d": 19,
-    "pdf_abertos": 389,
+    "visitas": 53,
+    "visitas_30d": 9,
+    "visitas_90d": 53,
+    "aberturas_pdf": 643,
+    "visitas_hoje": 7,
+    "visitas_7d": 7,
+    "aberturas_hoje": 9,
+    "aberturas_7d": 9,
+    "aberturas_30d": 28,
+    "pdf_abertos": 398,
     "pdf_descarregados": 245,
-    "pdf_pt": 363,
-    "pdf_en": 271
+    "pdf_pt": 364,
+    "pdf_en": 279
    },
    "paises": [
     {
@@ -4752,17 +4805,22 @@
     {
      "id": "US",
      "nome": "United States",
-     "visitas": 86
+     "visitas": 90
     },
     {
      "id": "HK",
      "nome": "Hong Kong",
-     "visitas": 34
+     "visitas": 41
     },
     {
      "id": "MX",
      "nome": "Mexico",
      "visitas": 21
+    },
+    {
+     "id": "AU",
+     "nome": "Australia",
+     "visitas": 7
     },
     {
      "id": "CA",
@@ -4778,11 +4836,6 @@
      "id": "GB",
      "nome": "United Kingdom",
      "visitas": 3
-    },
-    {
-     "id": "AU",
-     "nome": "Australia",
-     "visitas": 2
     },
     {
      "id": "AZ",
