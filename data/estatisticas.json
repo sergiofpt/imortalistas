@@ -1,15 +1,15 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-09T00:49:57Z",
+ "atualizado_em": "2026-12-09T12:36:03Z",
  "desde": "2026-10-01",
  "descarregados_desde": "2026-10-03",
  "total": {
-  "visitas": 80,
-  "visitas_30d": 9,
-  "visitas_90d": 80,
+  "visitas": 81,
+  "visitas_30d": 10,
+  "visitas_90d": 81,
   "aberturas_pdf": 669,
-  "visitas_hoje": 0,
-  "visitas_7d": 7,
+  "visitas_hoje": 1,
+  "visitas_7d": 8,
   "aberturas_hoje": 0,
   "aberturas_7d": 9,
   "aberturas_30d": 28,
@@ -366,7 +366,7 @@
   },
   {
    "dia": "2026-12-09",
-   "visitas": 0,
+   "visitas": 1,
    "aberturas": 0
   }
  ],
@@ -377,7 +377,7 @@
   },
   {
    "path": "/inicio.html",
-   "visitas": 13
+   "visitas": 14
   },
   {
    "path": "/teste-worker",
@@ -1793,17 +1793,17 @@
    "visitas": 3
   },
   {
-   "id": "computador/windows-11-chrome",
-   "tipo": "computador",
-   "nome": "Windows 11 · Chrome",
-   "estimativa": false,
-   "visitas": 2
-  },
-  {
    "id": "iphone/iphone-12-12-pro-13-13-pro-14-16e",
    "tipo": "iphone",
    "nome": "iPhone 12 / 12 Pro / 13 / 13 Pro / 14 / 16e",
    "estimativa": true,
+   "visitas": 3
+  },
+  {
+   "id": "computador/windows-11-chrome",
+   "tipo": "computador",
+   "nome": "Windows 11 · Chrome",
+   "estimativa": false,
    "visitas": 2
   },
   {
@@ -1909,14 +1909,14 @@
    "visitas": 7
   },
   {
-   "id": "CA",
-   "nome": "Canada",
+   "id": "BR",
+   "nome": "Brazil",
    "visitas": 6
   },
   {
-   "id": "BR",
-   "nome": "Brazil",
-   "visitas": 5
+   "id": "CA",
+   "nome": "Canada",
+   "visitas": 6
   },
   {
    "id": "GB",
@@ -2023,7 +2023,7 @@
   {
    "id": "Safari",
    "nome": "Safari",
-   "visitas": 8
+   "visitas": 9
   }
  ],
  "sistemas": [
@@ -2050,7 +2050,7 @@
   {
    "id": "iOS",
    "nome": "iOS",
-   "visitas": 6
+   "visitas": 7
   },
   {
    "id": "Chrome OS",
@@ -2062,7 +2062,7 @@
   {
    "id": "phone",
    "nome": "phone",
-   "visitas": 26
+   "visitas": 27
   },
   {
    "id": "tablet",
@@ -2094,7 +2094,7 @@
   {
    "id": "https://imortalistas.com",
    "nome": "imortalistas.com",
-   "visitas": 8
+   "visitas": 9
   },
   {
    "id": "https://l.instagram.com",
@@ -3362,7 +3362,7 @@
     },
     {
      "dia": "2026-12-09",
-     "visitas": 0,
+     "visitas": 1,
      "aberturas": 0
     }
    ],
@@ -3373,7 +3373,7 @@
     },
     {
      "path": "/inicio.html",
-     "visitas": 8
+     "visitas": 9
     },
     {
      "path": "/",
@@ -4764,6 +4764,13 @@
      "visitas": 3
     },
     {
+     "id": "iphone/iphone-12-12-pro-13-13-pro-14-16e",
+     "tipo": "iphone",
+     "nome": "iPhone 12 / 12 Pro / 13 / 13 Pro / 14 / 16e",
+     "estimativa": true,
+     "visitas": 3
+    },
+    {
      "id": "android/android",
      "tipo": "android",
      "nome": "Android",
@@ -4775,13 +4782,6 @@
      "tipo": "computador",
      "nome": "Windows 11 · Chrome",
      "estimativa": false,
-     "visitas": 2
-    },
-    {
-     "id": "iphone/iphone-12-12-pro-13-13-pro-14-16e",
-     "tipo": "iphone",
-     "nome": "iPhone 12 / 12 Pro / 13 / 13 Pro / 14 / 16e",
-     "estimativa": true,
      "visitas": 2
     },
     {
@@ -4857,12 +4857,12 @@
    ],
    "aparelhos_desde": "2026-10-03",
    "total": {
-    "visitas": 53,
-    "visitas_30d": 9,
-    "visitas_90d": 53,
+    "visitas": 54,
+    "visitas_30d": 10,
+    "visitas_90d": 54,
     "aberturas_pdf": 643,
-    "visitas_hoje": 0,
-    "visitas_7d": 7,
+    "visitas_hoje": 1,
+    "visitas_7d": 8,
     "aberturas_hoje": 0,
     "aberturas_7d": 9,
     "aberturas_30d": 28,
@@ -4898,14 +4898,14 @@
      "visitas": 7
     },
     {
-     "id": "CA",
-     "nome": "Canada",
+     "id": "BR",
+     "nome": "Brazil",
      "visitas": 6
     },
     {
-     "id": "BR",
-     "nome": "Brazil",
-     "visitas": 5
+     "id": "CA",
+     "nome": "Canada",
+     "visitas": 6
     },
     {
      "id": "GB",
