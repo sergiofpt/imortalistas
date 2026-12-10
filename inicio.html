@@ -33,8 +33,16 @@ nav.main a.active{background:var(--ink);color:var(--actfg)}
 .ddmenu{position:absolute;top:calc(100% + 6px);right:0;min-width:210px;padding:6px;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 14px 36px rgba(15,30,50,.18);z-index:80;display:flex;flex-direction:column;gap:2px}@media(max-width:640px){nav.main .ddmenu{position:fixed;left:8px;right:8px;top:auto;width:auto;min-width:0;margin-top:6px;max-height:70vh;overflow:auto}}
 .ddmenu a{display:block;border-radius:10px}
 main{max-width:980px;margin:0 auto;padding:22px 20px 72px}
-h1{margin:0 0 18px;font-size:28px;letter-spacing:-.3px}
-h2 .n{display:inline-grid;place-items:center;width:1.65em;height:1.65em;margin-right:8px;border-radius:999px;background:var(--nab);color:var(--acc);font-size:12px;font-weight:700;vertical-align:1px}
+.finder{margin:0 0 18px}
+.finder input[type="search"]{display:block;width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 14px;min-height:44px;outline:none;appearance:none;-webkit-appearance:none}
+.finder input[type="search"]::placeholder{color:var(--mut)}
+.finder input[type="search"]:focus{border-color:var(--acc);outline:2px solid var(--acc);outline-offset:1px}
+.orgs{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.orgs button{font:inherit;font-size:12.5px;font-weight:600;line-height:1.3;color:var(--mut);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 10px;cursor:pointer;white-space:nowrap}
+.orgs button:hover{background:var(--nab);color:var(--ink)}
+.orgs button.on{background:var(--ink);color:var(--actfg);border-color:transparent}
+.orgs button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.empty{margin:0 0 16px;color:var(--mut)}
 .objs{margin:0;padding:0;display:grid;gap:8px}
 .tgt{border:1px solid var(--line);border-radius:10px;background:var(--bg);scroll-margin-top:88px}
 .tgt summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:9px 12px}
@@ -71,7 +79,7 @@ html[lang="en"] .l-pt{display:none}html:not([lang="en"]) .l-en{display:none}
 .lang button:hover{background:var(--nab);color:var(--ink)}.lang button.on{color:var(--ink);font-weight:700}
 .lang .sep{color:var(--na,#8a97a8)}
 main a{color:var(--acc)}
-@media(max-width:640px){html{scroll-padding-top:148px}.topin{gap:4px 8px;padding:6px 12px;flex-wrap:wrap}.tools{order:-1;margin-left:auto;gap:10px}nav.main{flex:1 1 100%;order:2;flex-wrap:wrap;gap:2px}nav.main a,.dd summary{padding:6px 10px}.stack li{flex-direction:column;gap:2px}.dose{text-align:left}h1{font-size:24px}.objs{grid-template-columns:1fr}.card{padding:16px 14px}}
+@media(max-width:640px){html{scroll-padding-top:148px}.topin{gap:4px 8px;padding:6px 12px;flex-wrap:wrap}.tools{order:-1;margin-left:auto;gap:10px}nav.main{flex:1 1 100%;order:2;flex-wrap:wrap;gap:2px}nav.main a,.dd summary{padding:6px 10px}.stack li{flex-direction:column;gap:2px}.dose{text-align:left}.objs{grid-template-columns:1fr}.card{padding:16px 14px}}
 </style>
 <link rel="stylesheet" href="assets/mobile.css">
 </head>
@@ -85,14 +93,42 @@ main a{color:var(--acc)}
 </div>
 </div></header>
 <main>
-<h1 data-en="Goals">Objetivos</h1>
+<div class="finder" role="search">
+<input id="q" type="search" placeholder="Pesquisar por nome ou organização" data-en="Search by name or organisation" aria-label="Pesquisar por nome ou organização" autocomplete="off" enterkeyhint="search" spellcheck="false">
+<div class="orgs" id="orgs" role="group" aria-label="Organizações" data-al-en="Organisations"></div>
+</div>
+<p class="empty" id="empty" hidden data-en="No results">Sem resultados</p>
 <div id="groups"></div>
 </main>
 <script>
 let LANG='pt';try{if(localStorage.getItem('lang')==='en')LANG='en'}catch(e){}
 {const q=/[?&]lang=(en|pt)(?:&|#|$)/i.exec(location.search);if(q)LANG=q[1].toLowerCase()}
+function fold(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function applyFilter(){
+ const qv=fold((document.getElementById('q').value||'').trim()),empty=document.getElementById('empty');
+ let n=0;
+ document.querySelectorAll('#groups > section').forEach(function(sec){
+  const ghit=!!qv&&(fold(sec.dataset.qpt).indexOf(qv)>=0||fold(sec.dataset.qen).indexOf(qv)>=0);
+  let shown=0;
+  sec.querySelectorAll('.objs > .tgt').forEach(function(det){
+   const hit=!qv||ghit||fold(det.dataset.qpt).indexOf(qv)>=0||fold(det.dataset.qen).indexOf(qv)>=0;
+   det.hidden=!hit;if(hit)shown++;
+  });
+  sec.hidden=shown===0;n+=shown;
+ });
+ if(empty)empty.hidden=!qv||n>0;
+ document.querySelectorAll('#orgs button').forEach(function(b){
+  const on=!!qv&&(fold(b.dataset.pt)===qv||fold(b.dataset.en)===qv);
+  b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false');
+ });
+}
 function applyLang(){const en=LANG==='en';document.documentElement.lang=en?'en':'pt-PT';document.title=en?document.body.dataset.titleEn:document.body.dataset.titlePt;
- document.querySelectorAll('[data-en]').forEach(el=>{if(!el.hasAttribute('data-pt'))el.setAttribute('data-pt',el.textContent);el.textContent=en?el.dataset.en:el.dataset.pt});
+ document.querySelectorAll('[data-en]').forEach(el=>{
+  if(el.tagName==='INPUT'||el.tagName==='TEXTAREA'){
+   if(!el.hasAttribute('data-pt'))el.setAttribute('data-pt',el.getAttribute('placeholder')||'');
+   const ph=en?el.dataset.en:el.dataset.pt;el.setAttribute('placeholder',ph);el.setAttribute('aria-label',ph);return;
+  }
+  if(!el.hasAttribute('data-pt'))el.setAttribute('data-pt',el.textContent);el.textContent=en?el.dataset.en:el.dataset.pt});
  document.querySelectorAll('[data-al-en]').forEach(el=>{if(!el.hasAttribute('data-al-pt'))el.setAttribute('data-al-pt',el.getAttribute('aria-label'));el.setAttribute('aria-label',en?el.dataset.alEn:el.dataset.alPt)});
  document.querySelectorAll('#lang button').forEach(b=>{const on=b.dataset.l===LANG;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)})}
 document.querySelectorAll('#lang button').forEach(b=>b.addEventListener('click',()=>{if(LANG===b.dataset.l)return;LANG=b.dataset.l;try{localStorage.setItem('lang',LANG)}catch(e){}try{if(/[?&]lang=/i.test(location.search)){const u=new URL(location.href);u.searchParams.set('lang',LANG);history.replaceState(history.state,'',u)}}catch(e){}applyLang()}));
@@ -104,16 +140,27 @@ function renderObjetivos(data){
  function field(kpt,ken,pt,en){const p=document.createElement('p');p.className='field';const k=document.createElement('span');k.className='k';k.textContent=kpt;k.setAttribute('data-en',ken);const v=document.createElement('span');v.textContent=pt;v.setAttribute('data-en',en);p.append(k,v);return p}
  function fmtNum(v){if(typeof v!=='number'){const s=String(v);return {pt:s,en:s}}const n=Math.abs(v-Math.round(v))<1e-6?String(Math.round(v)):String(v);return {pt:n.replace('.',','),en:n}}
  function fmtDate(iso){const p=iso.split('-'),d=+p[2],m=+p[1],y=p[0];return {pt:d+' '+MES.pt[m]+' '+y,en:d+' '+MES.en[m]+' '+y}}
- data.groups.forEach(function(g,i){
-  const sec=document.createElement('section');sec.className='card';sec.id='grupo-'+g.id;
+ const RANK={otimo:0,quase_otimo:1,fora:2,sem_dados:3,sem_medida:4};
+ function rank(estado){return Object.prototype.hasOwnProperty.call(RANK,estado)?RANK[estado]:5}
+ const orgs=document.getElementById('orgs');
+ data.groups.forEach(function(g){
+  const chip=document.createElement('button');chip.type='button';chip.textContent=g.nome.pt;chip.setAttribute('data-en',g.nome.en);chip.setAttribute('data-pt',g.nome.pt);chip.setAttribute('aria-pressed','false');
+  chip.addEventListener('click',function(){
+   const input=document.getElementById('q'),cur=fold(input.value.trim()),on=cur===fold(g.nome.pt)||cur===fold(g.nome.en);
+   input.value=on?'':(LANG==='en'?g.nome.en:g.nome.pt);applyFilter();input.focus();
+  });
+  orgs.append(chip);
+  const sec=document.createElement('section');sec.className='card';sec.id='grupo-'+g.id;sec.dataset.qpt=g.nome.pt;sec.dataset.qen=g.nome.en;
   const h2=document.createElement('h2');
-  const n=document.createElement('span');n.className='n';n.setAttribute('aria-hidden','true');n.textContent=String(i+1);
-  const gn=document.createElement('span');gn.textContent=g.nome.pt;gn.setAttribute('data-en',g.nome.en);h2.append(n,gn);
+  const gn=document.createElement('span');gn.textContent=g.nome.pt;gn.setAttribute('data-en',g.nome.en);h2.append(gn);
   const list=document.createElement('div');list.className='objs';
-  g.targets.forEach(function(tg){
+  const targets=g.targets.map(function(t,i){return {t:t,i:i}}).sort(function(a,b){return rank(a.t.estado)-rank(b.t.estado)||a.i-b.i});
+  targets.forEach(function(item){
+   const tg=item.t;
    const det=document.createElement('details');det.className='tgt';det.id=tg.id;if(location.hash==='#'+tg.id)det.open=true;
    const sum=document.createElement('summary');
    const nm=document.createElement('span');nm.className='nm';nm.textContent=tg.nome.pt;nm.setAttribute('data-en',tg.nome.en);
+   det.dataset.qpt=tg.nome.pt;det.dataset.qen=tg.nome.en;
    sum.append(nm,badge(tg.estado));
    const panel=document.createElement('div');panel.className='panel';
    if(tg.o_que_e)panel.append(field('O que é','What it is',tg.o_que_e.pt,tg.o_que_e.en));
@@ -140,6 +187,7 @@ function renderObjetivos(data){
   });
   sec.append(h2,list);root.append(sec);
  });
+ const q=document.getElementById('q');q.addEventListener('input',applyFilter);applyFilter();
  const hid=(location.hash||'').replace(/^#/,'');
  if(hid){const el=document.getElementById(hid);if(el&&el.tagName==='DETAILS')el.open=true}
 }
