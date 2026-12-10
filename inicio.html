@@ -37,11 +37,6 @@ main{max-width:980px;margin:0 auto;padding:22px 20px 72px}
 .finder input[type="search"]{display:block;width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 14px;min-height:44px;outline:none;appearance:none;-webkit-appearance:none}
 .finder input[type="search"]::placeholder{color:var(--mut)}
 .finder input[type="search"]:focus{border-color:var(--acc);outline:2px solid var(--acc);outline-offset:1px}
-.orgs{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.orgs button{font:inherit;font-size:12.5px;font-weight:600;line-height:1.3;color:var(--mut);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 10px;cursor:pointer;white-space:nowrap}
-.orgs button:hover{background:var(--nab);color:var(--ink)}
-.orgs button.on{background:var(--ink);color:var(--actfg);border-color:transparent}
-.orgs button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .empty{margin:0 0 16px;color:var(--mut)}
 .objs{margin:0;padding:0;display:grid;gap:8px}
 .tgt{border:1px solid var(--line);border-radius:10px;background:var(--bg);scroll-margin-top:88px}
@@ -95,7 +90,6 @@ main a{color:var(--acc)}
 <main>
 <div class="finder" role="search">
 <input id="q" type="search" placeholder="Pesquisar por nome ou organização" data-en="Search by name or organisation" aria-label="Pesquisar por nome ou organização" autocomplete="off" enterkeyhint="search" spellcheck="false">
-<div class="orgs" id="orgs" role="group" aria-label="Organizações" data-al-en="Organisations"></div>
 </div>
 <p class="empty" id="empty" hidden data-en="No results">Sem resultados</p>
 <div id="groups"></div>
@@ -117,10 +111,6 @@ function applyFilter(){
   sec.hidden=shown===0;n+=shown;
  });
  if(empty)empty.hidden=!qv||n>0;
- document.querySelectorAll('#orgs button').forEach(function(b){
-  const on=!!qv&&(fold(b.dataset.pt)===qv||fold(b.dataset.en)===qv);
-  b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false');
- });
 }
 function applyLang(){const en=LANG==='en';document.documentElement.lang=en?'en':'pt-PT';document.title=en?document.body.dataset.titleEn:document.body.dataset.titlePt;
  document.querySelectorAll('[data-en]').forEach(el=>{
@@ -142,14 +132,7 @@ function renderObjetivos(data){
  function fmtDate(iso){const p=iso.split('-'),d=+p[2],m=+p[1],y=p[0];return {pt:d+' '+MES.pt[m]+' '+y,en:d+' '+MES.en[m]+' '+y}}
  const RANK={otimo:0,quase_otimo:1,fora:2,sem_dados:3,sem_medida:4};
  function rank(estado){return Object.prototype.hasOwnProperty.call(RANK,estado)?RANK[estado]:5}
- const orgs=document.getElementById('orgs');
  data.groups.forEach(function(g){
-  const chip=document.createElement('button');chip.type='button';chip.textContent=g.nome.pt;chip.setAttribute('data-en',g.nome.en);chip.setAttribute('data-pt',g.nome.pt);chip.setAttribute('aria-pressed','false');
-  chip.addEventListener('click',function(){
-   const input=document.getElementById('q'),cur=fold(input.value.trim()),on=cur===fold(g.nome.pt)||cur===fold(g.nome.en);
-   input.value=on?'':(LANG==='en'?g.nome.en:g.nome.pt);applyFilter();input.focus();
-  });
-  orgs.append(chip);
   const sec=document.createElement('section');sec.className='card';sec.id='grupo-'+g.id;sec.dataset.qpt=g.nome.pt;sec.dataset.qen=g.nome.en;
   const h2=document.createElement('h2');
   const gn=document.createElement('span');gn.textContent=g.nome.pt;gn.setAttribute('data-en',g.nome.en);h2.append(gn);
