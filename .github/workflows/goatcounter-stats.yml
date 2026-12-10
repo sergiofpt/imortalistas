@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: '2,17,32,47 * * * *'   # de 15 em 15 minutos (aos minutos 2, 17, 32 e 47, UTC; o GitHub pode atrasar alguns minutos)
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/estatisticas_goatcounter.py
+      - .github/workflows/goatcounter-stats.yml
 
 permissions:
   contents: write
@@ -17,7 +22,7 @@ concurrency:
 jobs:
   estatisticas:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
 

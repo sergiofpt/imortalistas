@@ -302,18 +302,28 @@ def repartir_dimensoes(token, novo, anterior, hoje, incluir, dims):
         for it in anterior.get(chave) or []:
             if isinstance(it, dict) and it.get('id') is not None and isinstance(it.get('por_dia'), dict):
                 mapas[chave][str(it['id'])] = {k: v for k, v in it['por_dia'].items() if k in janela}
-    prazo, novos = time.monotonic() + 360, []
+    prazo, novos = time.monotonic() + 540, []
+    agora = dt.datetime.now(dt.timezone.utc).replace(minute=0, second=0, microsecond=0)
     for d in precisam:
         if time.monotonic() > prazo:
             aviso('repartição por dia dos países, browsers, sistemas, tamanhos e origens continua na próxima execução')
             break
-        ini_d = d + 'T00:00:00Z'
-        fim_d = (dt.date.fromisoformat(d) + dt.timedelta(days=1)).isoformat() + 'T00:00:00Z'
+        ini_dt = dt.datetime.fromisoformat(d + 'T00:00:00+00:00')
+        fim_dt = ini_dt + dt.timedelta(days=1)
+        if fim_dt > agora + dt.timedelta(hours=1): fim_dt = agora + dt.timedelta(hours=1)
+        if fim_dt <= ini_dt: fim_dt = ini_dt + dt.timedelta(hours=1)
+        ini_d, fim_d = ini_dt.strftime('%Y-%m-%dT%H:%M:%SZ'), fim_dt.strftime('%Y-%m-%dT%H:%M:%SZ')
         parciais, ok = {}, True
         for chave, pagina, origem in dims:
             try: parciais[chave] = lista_stats(token, pagina, ini_d, fim_d, origem, incluir)
             except SemDados: parciais[chave] = []
             except ErroAPI as e:
+                if e.codigo in (400, 422):
+                    try: parciais[chave] = lista_stats(token, pagina, ini_d, agora.strftime('%Y-%m-%dT%H:%M:%SZ'), origem, incluir)
+                    except SemDados: parciais[chave] = []
+                    except ErroAPI as e2:
+                        aviso(f'{pagina} {d}: {e2}'); ok = False; break
+                    continue
                 aviso(f'{pagina} {d}: {e}'); ok = False; break
         if not ok: continue
         novos.append(d)
@@ -368,7 +378,7 @@ def main():
     tmp = a.saida + '.tmp'
     with open(tmp, 'w', encoding='utf-8') as f: json.dump(novo, f, ensure_ascii=False, indent=1); f.write('\n')
     os.replace(tmp, a.saida)
-    print(f"Estatísticas atualizadas: {novo['total']['visitas']} visitas, {novo['total']['aberturas_pdf']} aberturas de PDFs, {len(novo['relatorios'])} relatórios.")
+    print(f"Estatísticas atualizadas: {novo['total']['visitas']} visitas, {novo['total']['aberturas_pdf']} aberturas de PDFs, {len(novo['relatorios'])} relatórios, {len(novo.get('detalhe_dias') or [])} dias com países/browsers/sistemas/ecrã/origens.")
     return 0
 
 if __name__ == '__main__':
