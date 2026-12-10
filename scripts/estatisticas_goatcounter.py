@@ -21,6 +21,11 @@ GOATCOUNTER_TOKEN (variável de ambiente; nunca é escrito em lado nenhum). Só 
   O no_sessions:true sozinho não chegava (o GoatCounter conta cada caminho 1 vez por sessão de 8 h): até 04-10-2026 os aparelhos e as
   origens/* (sem IP nem user-agent = uma só sessão partilhada) ficavam presos a 1 por caminho, e visitas repetidas do mesmo IP+browser não contavam.
 - Além dos totais, grava hoje / 7 dias / 30 dias (visitas e aberturas) e as aberturas de PDFs por dia (dias[].aberturas).
+- Repartição por dia para o seletor de 7/30/90 dias do painel: cada página, relatório e aparelho leva "por_dia"
+  (o dia já vem em hits[].stats[].daily, desde 01-10-2026; um dia em falta é zero, não é um número inventado).
+  Países, browsers, sistemas, tamanhos e origens não trazem o dia na lista: pede-se cada dia da janela (e, nas
+  execuções seguintes, só os dias em falta mais hoje e ontem) e fica em "por_dia" + "detalhe_dias" (os dias pedidos
+  com sucesso). O painel só limita esses cartões quando o período escolhido está todo em detalhe_dias.
 - Aparelhos: com cada visita o Worker envia o evento aparelho/<tipo>/<slug> (título = rótulo, ex. "iPhone XR / 11"; sem IP nem user-agent).
   Ficam em "aparelhos" (+ "aparelhos_desde", o 1.º dia com eventos) (contagem por rótulo; iPhone/iPad = estimativa pelo ecrã), não contam como visitas nem aberturas, e os países /
   browsers / sistemas / tamanhos / origens são pedidos só para as páginas e PDFs (include_paths), para os eventos de aparelho não os somarem.
@@ -196,6 +201,22 @@ def _recolher(token, hoje, ini_dt, ini, fim):
     out['_incluir'] = incluir if extra and incluir else None  # só se houver eventos de aparelho/origem (sem IP nem UA)
     return out, ini, fim
 
+def dia_valido(s):
+    dia = str((s or {}).get('day') or '')[:10]
+    return dia if re.match(r'^\d{4}-\d{2}-\d{2}$', dia) else ''
+
+def somar_dias(dest, stats, campo=None):
+    """Soma stats[].daily em dest[dia]. Sem stats, não inventa dias. campo=None soma o número; senão soma esse contador do relatório."""
+    if not isinstance(stats, list): return False
+    for s in stats:
+        dia, n = dia_valido(s), inteiro(s.get('daily'))
+        if not dia or not n: continue
+        if campo is None: dest[dia] = dest.get(dia, 0) + n
+        else:
+            slot = dest.setdefault(dia, {'abertos_pt': 0, 'abertos_en': 0, 'descarregados_pt': 0, 'descarregados_en': 0})
+            slot[campo] = slot.get(campo, 0) + n
+    return True
+
 def agregar(hits, fich, hoje):
     """Páginas, relatórios (abertos/descarregados, PT/EN), aparelhos, série diária e totais de uma lista de hits."""
     paginas, rel, por_dia, pdf_dia, aps, ap_dias = {}, {}, {}, {}, {}, set()
@@ -207,11 +228,13 @@ def agregar(hits, fich, hoje):
         if ma:
             k = ma.group(1) + '/' + ma.group(2)
             nome = nome_limpo(h.get('title') or ma.group(2))[:60]
-            a = aps.setdefault(k, {'id': k, 'tipo': ma.group(1), 'nome': nome, 'estimativa': ma.group(1) in ('iphone', 'ipad') and nome not in ('iPhone', 'iPad'), 'visitas': 0})
+            a = aps.setdefault(k, {'id': k, 'tipo': ma.group(1), 'nome': nome, 'estimativa': ma.group(1) in ('iphone', 'ipad') and nome not in ('iPhone', 'iPad'), 'visitas': 0, 'por_dia': {}})
             a['visitas'] += n
+            if isinstance(h.get('stats'), list):
+                somar_dias(a.setdefault('por_dia', {}), h.get('stats')); a['_dia'] = True
             for s in h.get('stats') or []:
-                dia = str(s.get('day') or '')[:10]
-                if re.match(r'^\d{4}-\d{2}-\d{2}$', dia) and inteiro(s.get('daily')) > 0: ap_dias.add(dia)
+                dia = dia_valido(s)
+                if dia and inteiro(s.get('daily')) > 0: ap_dias.add(dia)
             continue
         if h.get('event'):
             m, tipo = RE_PDF.match(alvo), 'abertos'
@@ -223,25 +246,38 @@ def agregar(hits, fich, hoje):
             rid, lng = fich.get(f, (None, 'en' if f.endswith('_en.pdf') else 'pt'))
             chave = rid or f
             e = rel.setdefault(chave, {'id': rid, 'ficheiro': None if rid else f, 'pt': 0, 'en': 0, 'total': 0,
-                                       'abertos_pt': 0, 'abertos_en': 0, 'descarregados_pt': 0, 'descarregados_en': 0})
+                                       'abertos_pt': 0, 'abertos_en': 0, 'descarregados_pt': 0, 'descarregados_en': 0, 'por_dia': {}})
             e[lng] += n; e['total'] += n; e[f'{tipo}_{lng}'] += n
+            if isinstance(h.get('stats'), list):
+                somar_dias(e.setdefault('por_dia', {}), h.get('stats'), f'{tipo}_{lng}'); e['_dia'] = True
             for s in h.get('stats') or []:
-                dia = str(s.get('day') or '')[:10]
-                if re.match(r'^\d{4}-\d{2}-\d{2}$', dia): pdf_dia[dia] = pdf_dia.get(dia, 0) + inteiro(s.get('daily'))
+                dia = dia_valido(s)
+                if dia: pdf_dia[dia] = pdf_dia.get(dia, 0) + inteiro(s.get('daily'))
         else:
             p = nome_limpo(pagina_canonica(path))  # /imortalistas/x.html e /x.html contam como a mesma página
-            paginas[p] = paginas.get(p, 0) + n
+            slot = paginas.setdefault(p, {'visitas': 0, 'por_dia': {}})
+            slot['visitas'] += n
+            if isinstance(h.get('stats'), list):
+                somar_dias(slot.setdefault('por_dia', {}), h.get('stats')); slot['_dia'] = True
             for s in h.get('stats') or []:
-                dia = str(s.get('day') or '')[:10]
-                if re.match(r'^\d{4}-\d{2}-\d{2}$', dia): por_dia[dia] = por_dia.get(dia, 0) + inteiro(s.get('daily'))
+                dia = dia_valido(s)
+                if dia: por_dia[dia] = por_dia.get(dia, 0) + inteiro(s.get('daily'))
     dias = [(hoje - dt.timedelta(days=i)).isoformat() for i in range(89, -1, -1)]
     serie = [{'dia': d, 'visitas': por_dia.get(d, 0), 'aberturas': pdf_dia.get(d, 0)} for d in dias if d >= INICIO.date().isoformat()]
     out = {'dias': serie}
-    out['paginas'] = sorted(({'path': p, 'visitas': n} for p, n in paginas.items() if n > 0), key=lambda x: (-x['visitas'], x['path']))  # todas
+    def fechar(obj):
+        if obj.pop('_dia', None): return
+        obj.pop('por_dia', None)
+    for v in paginas.values(): fechar(v)
+    for e in rel.values():
+        fechar(e)
+        if 'por_dia' in e: e['por_dia'] = {d: {k: n for k, n in slot.items() if n} for d, slot in e['por_dia'].items() if any(slot.values())}
+    for a in aps.values(): fechar(a)
+    out['paginas'] = sorted(({'path': p, 'visitas': v['visitas'], **({'por_dia': v['por_dia']} if 'por_dia' in v else {})} for p, v in paginas.items() if v['visitas'] > 0), key=lambda x: (-x['visitas'], x['path']))  # todas
     out['relatorios'] = sorted((v for v in rel.values() if v['total'] > 0), key=lambda x: (-x['total'], x['id'] or x['ficheiro']))
     out['aparelhos'] = sorted((v for v in aps.values() if v['visitas'] > 0), key=lambda x: (-x['visitas'], x['nome']))  # todos
     if out['aparelhos'] and ap_dias: out['aparelhos_desde'] = min(ap_dias)  # 1.º dia com eventos de aparelho
-    out['total'] = {'visitas': sum(paginas.values()), 'visitas_30d': sum(x['visitas'] for x in serie[-30:]),
+    out['total'] = {'visitas': sum(v['visitas'] for v in paginas.values()), 'visitas_30d': sum(x['visitas'] for x in serie[-30:]),
                     'visitas_90d': sum(x['visitas'] for x in serie), 'aberturas_pdf': sum(v['total'] for v in rel.values()),
                     'visitas_hoje': sum(x['visitas'] for x in serie[-1:]), 'visitas_7d': sum(x['visitas'] for x in serie[-7:]),
                     'aberturas_hoje': sum(x['aberturas'] for x in serie[-1:]), 'aberturas_7d': sum(x['aberturas'] for x in serie[-7:]),
@@ -249,6 +285,48 @@ def agregar(hits, fich, hoje):
                     'pdf_abertos': sum(v['abertos_pt'] + v['abertos_en'] for v in rel.values()), 'pdf_descarregados': sum(v['descarregados_pt'] + v['descarregados_en'] for v in rel.values()),
                     'pdf_pt': sum(v['pt'] for v in rel.values()), 'pdf_en': sum(v['en'] for v in rel.values())}
     return out
+
+def repartir_dimensoes(token, novo, anterior, hoje, incluir, dims):
+    """Pede países, browsers, sistemas, tamanhos e origens dia a dia. Guarda só dias que a API devolveu.
+
+    Nas execuções seguintes repete hoje e ontem (ainda mudam) e os dias da janela que ainda não estão em detalhe_dias.
+    Um dia que falhe não entra em detalhe_dias e não leva um zero inventado.
+    """
+    janela = [(hoje - dt.timedelta(days=i)).isoformat() for i in range(89, -1, -1) if (hoje - dt.timedelta(days=i)).isoformat() >= INICIO.date().isoformat()]
+    feitos = {d for d in (anterior.get('detalhe_dias') or []) if isinstance(d, str) and d in janela}
+    ontem = (hoje - dt.timedelta(days=1)).isoformat()
+    precisam = [d for d in reversed(janela) if d not in feitos or d >= ontem]
+    mapas = {}
+    for chave, _, _ in dims:
+        mapas[chave] = {}
+        for it in anterior.get(chave) or []:
+            if isinstance(it, dict) and it.get('id') is not None and isinstance(it.get('por_dia'), dict):
+                mapas[chave][str(it['id'])] = {k: v for k, v in it['por_dia'].items() if k in janela}
+    prazo, novos = time.monotonic() + 360, []
+    for d in precisam:
+        if time.monotonic() > prazo:
+            aviso('repartição por dia dos países, browsers, sistemas, tamanhos e origens continua na próxima execução')
+            break
+        ini_d = d + 'T00:00:00Z'
+        fim_d = (dt.date.fromisoformat(d) + dt.timedelta(days=1)).isoformat() + 'T00:00:00Z'
+        parciais, ok = {}, True
+        for chave, pagina, origem in dims:
+            try: parciais[chave] = lista_stats(token, pagina, ini_d, fim_d, origem, incluir)
+            except SemDados: parciais[chave] = []
+            except ErroAPI as e:
+                aviso(f'{pagina} {d}: {e}'); ok = False; break
+        if not ok: continue
+        novos.append(d)
+        for chave, _, _ in dims:
+            for mp in mapas[chave].values(): mp.pop(d, None)
+            for row in parciais[chave]:
+                mp = mapas[chave].setdefault(str(row['id']), {})
+                if row['visitas']: mp[d] = mp.get(d, 0) + row['visitas']
+    novo['detalhe_dias'] = sorted(feitos | set(novos))
+    dentro = set(novo['detalhe_dias'])
+    for chave, _, _ in dims:
+        for item in novo.get(chave) or []:
+            item['por_dia'] = {k: v for k, v in mapas[chave].get(str(item.get('id')), {}).items() if k in dentro and v}
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -269,14 +347,20 @@ def main():
     except ErroAPI as e:
         aviso(f'API do GoatCounter: {e}. data/estatisticas.json fica como estava.'); return 0
     incluir = novo.pop('_incluir', None)
-    for chave, pagina, origem in (('paises', 'locations', False), ('browsers', 'browsers', False), ('sistemas', 'systems', False), ('tamanhos', 'sizes', False), ('origens', 'toprefs', True)):
+    dims = (('paises', 'locations', False), ('browsers', 'browsers', False), ('sistemas', 'systems', False), ('tamanhos', 'sizes', False), ('origens', 'toprefs', True))
+    for chave, pagina, origem in dims:
         try: novo[chave] = lista_stats(token, pagina, ini, fim, origem, incluir)
         except SemDados: novo[chave] = []
         except ErroAPI as e:
             aviso(f'{pagina}: {e}; fica o valor anterior.'); novo[chave] = anterior.get(chave) if isinstance(anterior.get(chave), list) else []
+    repartir_dimensoes(token, novo, anterior, hoje, incluir, dims)
     if isinstance(novo.get('por_origem'), dict):  # países: Portugal / todos os outros (da lista de países do GoatCounter)
-        novo['por_origem']['pt']['paises'] = [p for p in novo.get('paises', []) if str(p.get('id', '')).upper() == 'PT']
-        novo['por_origem']['fora']['paises'] = [p for p in novo.get('paises', []) if str(p.get('id', '')).upper() != 'PT']
+        def copia_pais(p):
+            q = dict(p)
+            if isinstance(p.get('por_dia'), dict): q['por_dia'] = dict(p['por_dia'])
+            return q
+        novo['por_origem']['pt']['paises'] = [copia_pais(p) for p in novo.get('paises', []) if str(p.get('id', '')).upper() == 'PT']
+        novo['por_origem']['fora']['paises'] = [copia_pais(p) for p in novo.get('paises', []) if str(p.get('id', '')).upper() != 'PT']
     sem = lambda d: {k: v for k, v in d.items() if k != 'atualizado_em'}
     if sem(novo) == sem(anterior) and anterior.get('atualizado_em'):
         print('Sem mudanças nas estatísticas.'); return 0
