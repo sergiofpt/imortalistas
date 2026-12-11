@@ -161,6 +161,7 @@ const SRC='data/estatisticas.json',RSRC='data/reports.json';
 const LIVE_URL=window.SF_LIVE_URL||(/^(https:\/\/sergiofpt\.github\.io|https:\/\/(www\.)?imortalistas\.com)$/.test(location.origin)?'https://sf-site.sergiofpt.workers.dev/s/s8ETMTbaarexyQxlCqYsIPflwGC49axbbO3L3r1h':'');
 let LIVE=false;
 let S=null,RAW=null,SERR=null,RD=null,DIAS=30,ORIG='tudo';  // ORIG: tudo | pt | fora (Portugal / outros países, de por_origem)
+function rotuloDias(n){return n+' '+(Number(n)===1?L('dia','day'):L('dias','days'))}
 const num=n=>Math.max(0,Math.round(Number(n)||0));
 const N=n=>num(n).toLocaleString(LANG==='en'?'en-GB':'pt-PT');
 const arr=x=>Array.isArray(x)?x:[];
@@ -285,12 +286,12 @@ function render(){const box=document.getElementById('sBody'),meta=document.getEl
  const rs=rel.slice().sort((a,b)=>num(b.total)-num(a.total)||tit(a).localeCompare(tit(b))),mxr=Math.max(1,...rs.map(r=>{const v=rv(r);return v.ap+v.ae+v.dp+v.de}));
  const vis=rs;  // todos os relatórios (lista com scroll se for comprida)
  const rank=rs.length?`<ol class="rk${rs.length>10?' scroll':''}"${rs.length>10?' tabindex="0"':''}>`+vis.map((r,i)=>{const v=rv(r),p=v.ap+v.dp,e=v.ae+v.de,t=p+e;return `<li><span class="pos">${i+1}</span><div><div class="t">${esc(tit(r))}</div><div class="f">${esc(fich(r))}</div></div><div class="tot">${N(t)}<small>${L('no total','in total')}</small></div><div class="bar"><span class="track"><i class="pt" style="width:${(100*p/mxr).toFixed(1)}%"></i><i class="en" style="width:${(100*e/mxr).toFixed(1)}%"></i></span><span class="tag pt">PT ${N(p)}<small>${pc(p,t)}</small></span><span class="tag en">EN ${N(e)}<small>${pc(e,t)}</small></span></div><div class="ad"><span class="tag op">👁 ${L('Abertos','Opened')} ${N(v.ap+v.ae)}<small>PT ${N(v.ap)} · EN ${N(v.ae)}</small></span><span class="tag dl">⬇ ${L('Descarregados','Downloaded')} ${N(v.dp+v.de)}<small>PT ${N(v.dp)} · EN ${N(v.de)}</small></span></div></li>`}).join('')+`</ol>`+(rs.length>10?`<p class="shint">${L(`Todos (${N(rs.length)}); percorre a lista para ver o resto.`,`All ${N(rs.length)}; scroll the list to see the rest.`)}</p>`:''):`<p class="nd">${semPdf}</p>`;
- const seg=`<div class="seg" id="sDias" role="group" aria-label="${L('Período','Period')}">${[7,30,90].map(d=>`<button type="button" data-d="${d}" class="${DIAS===d?'on':''}" aria-pressed="${DIAS===d}">${d} ${L('dias','days')}</button>`).join('')}</div>`;
+ const seg=`<div class="seg" id="sDias" role="group" aria-label="${L('Período','Period')}">${[1,7,30,90].map(d=>`<button type="button" data-d="${d}" class="${DIAS===d?'on':''}" aria-pressed="${DIAS===d}">${rotuloDias(d)}</button>`).join('')}</div>`;
  const leg=`<div class="legend"><span><i></i>${L('Visitas','Visits')}</span>${temA?`<span><i class="p"></i>${L('PDFs (abertos + descarregados)','PDFs (opened + downloaded)')}</span>`:''}</div>`;
  const PGs=paginasLista();
  box.innerHTML=obar+`<section><div class="grid g4">`+
-  kp('vis','👁️',L('Visitas','Visits')+' · '+DIAS+' '+L('dias','days'),N(visPeriodo),`${L('desde o início','since the start')}: <b>${N(tt.visitas)}</b>`)+
-  kp('pdf','📄','PDFs · '+DIAS+' '+L('dias','days'),N(rl.ok?GT:abPeriodo),rl.ok?`<b>${N(GA)}</b> ${L('abertos','opened')} · <b>${N(GD)}</b> ${L('descarregados','downloaded')} · <b>${N(rs.length)}</b> ${rs.length===1?L('relatório','report'):L('relatórios','reports')}`:`${L('aberturas neste período','opens in this period')}`)+
+  kp('vis','👁️',L('Visitas','Visits')+' · '+rotuloDias(DIAS),N(visPeriodo),`${L('desde o início','since the start')}: <b>${N(tt.visitas)}</b>`)+
+  kp('pdf','📄','PDFs · '+rotuloDias(DIAS),N(rl.ok?GT:abPeriodo),rl.ok?`<b>${N(GA)}</b> ${L('abertos','opened')} · <b>${N(GD)}</b> ${L('descarregados','downloaded')} · <b>${N(rs.length)}</b> ${rs.length===1?L('relatório','report'):L('relatórios','reports')}`:`${L('aberturas neste período','opens in this period')}`)+
   kp('today','☀️',L('Hoje','Today'),N(vH),`${vH===1?L('visita','visit'):L('visitas','visits')}${pdfs(aH)}`)+
   kp('week','📅',L('Últimos 7 dias','Last 7 days'),N(v7),`${v7===1?L('visita','visit'):L('visitas','visits')}${pdfs(a7)}`)+`</div></section>`+
   `<section><div class="card chart"><div class="chead"><h3>${L('Por dia','Per day')}</h3>${leg}${seg}</div>${grafico()}</div></section>`+notaFalta+
