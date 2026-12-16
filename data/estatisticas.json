@@ -1,21 +1,21 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-16T03:54:45Z",
+ "atualizado_em": "2026-12-16T22:41:31Z",
  "desde": "2026-10-01",
  "descarregados_desde": "2026-10-03",
  "total": {
-  "visitas": 82,
-  "visitas_30d": 9,
-  "visitas_90d": 82,
-  "aberturas_pdf": 670,
-  "visitas_hoje": 0,
-  "visitas_7d": 1,
-  "aberturas_hoje": 0,
-  "aberturas_7d": 1,
-  "aberturas_30d": 29,
-  "pdf_abertos": 425,
-  "pdf_descarregados": 245,
-  "pdf_pt": 389,
+  "visitas": 87,
+  "visitas_30d": 14,
+  "visitas_90d": 87,
+  "aberturas_pdf": 672,
+  "visitas_hoje": 5,
+  "visitas_7d": 6,
+  "aberturas_hoje": 2,
+  "aberturas_7d": 3,
+  "aberturas_30d": 31,
+  "pdf_abertos": 426,
+  "pdf_descarregados": 246,
+  "pdf_pt": 391,
   "pdf_en": 281
  },
  "dias": [
@@ -401,8 +401,8 @@
   },
   {
    "dia": "2026-12-16",
-   "visitas": 0,
-   "aberturas": 0
+   "visitas": 5,
+   "aberturas": 2
   }
  ],
  "paginas": [
@@ -453,18 +453,20 @@
   },
   {
    "path": "/genetica-boa.html",
-   "visitas": 3,
+   "visitas": 4,
    "por_dia": {
     "2026-10-03": 2,
-    "2026-10-07": 1
+    "2026-10-07": 1,
+    "2026-12-16": 1
    }
   },
   {
    "path": "/genetica.html",
-   "visitas": 3,
+   "visitas": 4,
    "por_dia": {
     "2026-10-03": 2,
-    "2026-10-08": 1
+    "2026-10-08": 1,
+    "2026-12-16": 1
    }
   },
   {
@@ -476,9 +478,18 @@
   },
   {
    "path": "/analises.html",
-   "visitas": 1,
+   "visitas": 2,
    "por_dia": {
+    "2026-12-16": 1,
     "2026-10-10": 1
+   }
+  },
+  {
+   "path": "/suplementos.html",
+   "visitas": 2,
+   "por_dia": {
+    "2026-12-16": 1,
+    "2026-10-09": 1
    }
   },
   {
@@ -496,14 +507,14 @@
    }
   },
   {
-   "path": "/pele-cabelo.html",
+   "path": "/exames.html",
    "visitas": 1,
    "por_dia": {
-    "2026-10-09": 1
+    "2026-12-16": 1
    }
   },
   {
-   "path": "/suplementos.html",
+   "path": "/pele-cabelo.html",
    "visitas": 1,
    "por_dia": {
     "2026-10-09": 1
@@ -528,10 +539,10 @@
   {
    "id": "imortalidade",
    "ficheiro": null,
-   "pt": 12,
+   "pt": 13,
    "en": 9,
-   "total": 21,
-   "abertos_pt": 10,
+   "total": 22,
+   "abertos_pt": 11,
    "abertos_en": 6,
    "descarregados_pt": 2,
    "descarregados_en": 3,
@@ -557,6 +568,9 @@
      "abertos_pt": 1
     },
     "2026-11-27": {
+     "abertos_pt": 1
+    },
+    "2026-12-16": {
      "abertos_pt": 1
     },
     "2026-10-07": {
@@ -1516,6 +1530,37 @@
    }
   },
   {
+   "id": "insuficiencia-cardiaca-cardiomiopatias",
+   "ficheiro": null,
+   "pt": 4,
+   "en": 2,
+   "total": 6,
+   "abertos_pt": 2,
+   "abertos_en": 1,
+   "descarregados_pt": 2,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-20": {
+     "descarregados_pt": 1
+    },
+    "2026-12-16": {
+     "descarregados_pt": 1
+    },
+    "2026-10-09": {
+     "abertos_pt": 1
+    },
+    "2026-10-23": {
+     "abertos_pt": 1
+    },
+    "2026-10-08": {
+     "abertos_en": 1
+    },
+    "2026-10-07": {
+     "descarregados_en": 1
+    }
+   }
+  },
+  {
    "id": "intestino-grosso",
    "ficheiro": null,
    "pt": 4,
@@ -2369,34 +2414,6 @@
     },
     "2026-10-07": {
      "abertos_en": 1
-    }
-   }
-  },
-  {
-   "id": "insuficiencia-cardiaca-cardiomiopatias",
-   "ficheiro": null,
-   "pt": 3,
-   "en": 2,
-   "total": 5,
-   "abertos_pt": 2,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-09": {
-     "abertos_pt": 1
-    },
-    "2026-10-23": {
-     "abertos_pt": 1
-    },
-    "2026-10-20": {
-     "descarregados_pt": 1
-    },
-    "2026-10-08": {
-     "abertos_en": 1
-    },
-    "2026-10-07": {
-     "descarregados_en": 1
     }
    }
   },
@@ -3699,7 +3716,7 @@
    "tipo": "computador",
    "nome": "Linux · Chrome",
    "estimativa": false,
-   "visitas": 12,
+   "visitas": 17,
    "por_dia": {
     "2026-10-03": 1,
     "2026-10-06": 5,
@@ -3708,7 +3725,8 @@
     "2026-10-11": 1,
     "2026-10-16": 1,
     "2026-10-20": 1,
-    "2026-12-14": 1
+    "2026-12-14": 1,
+    "2026-12-16": 5
    }
   },
   {
@@ -3930,7 +3948,7 @@
   {
    "id": "SG",
    "nome": "Singapore",
-   "visitas": 505,
+   "visitas": 512,
    "por_dia": {
     "2026-10-26": 2,
     "2026-10-25": 2,
@@ -3949,7 +3967,9 @@
     "2026-10-09": 113,
     "2026-10-08": 222,
     "2026-10-07": 332,
-    "2026-10-06": 163
+    "2026-10-06": 163,
+    "2026-12-16": 7,
+    "2026-12-15": 7
    }
   },
   {
@@ -4261,7 +4281,7 @@
   {
    "id": "Chrome",
    "nome": "Chrome",
-   "visitas": 716,
+   "visitas": 723,
    "por_dia": {
     "2026-12-04": 16,
     "2026-12-03": 16,
@@ -4291,7 +4311,8 @@
     "2026-10-03": 25,
     "2026-10-02": 21,
     "2026-12-14": 2,
-    "2026-12-15": 1
+    "2026-12-16": 7,
+    "2026-12-15": 8
    }
   },
   {
@@ -4394,7 +4415,7 @@
   {
    "id": "Linux",
    "nome": "Linux",
-   "visitas": 41,
+   "visitas": 48,
    "por_dia": {
     "2026-11-27": 19,
     "2026-11-26": 19,
@@ -4410,7 +4431,9 @@
     "2026-10-05": 6,
     "2026-10-03": 9,
     "2026-10-02": 9,
-    "2026-12-14": 1
+    "2026-12-14": 1,
+    "2026-12-16": 7,
+    "2026-12-15": 7
    }
   },
   {
@@ -4505,7 +4528,7 @@
   {
    "id": "desktop",
    "nome": "desktop",
-   "visitas": 43,
+   "visitas": 48,
    "por_dia": {
     "2026-10-11": 1,
     "2026-10-10": 3,
@@ -4517,7 +4540,9 @@
     "2026-10-04": 1,
     "2026-10-03": 22,
     "2026-10-02": 21,
-    "2026-12-14": 1
+    "2026-12-14": 1,
+    "2026-12-16": 5,
+    "2026-12-15": 5
    }
   },
   {
@@ -4534,7 +4559,7 @@
   {
    "id": "unknown",
    "nome": "unknown",
-   "visitas": 670,
+   "visitas": 672,
    "por_dia": {
     "2026-12-04": 9,
     "2026-12-03": 9,
@@ -4563,7 +4588,8 @@
     "2026-10-03": 14,
     "2026-10-02": 11,
     "2026-12-14": 1,
-    "2026-12-15": 1
+    "2026-12-16": 2,
+    "2026-12-15": 3
    }
   }
  ],
@@ -4571,7 +4597,7 @@
   {
    "id": "(desconhecido)",
    "nome": "(desconhecido)",
-   "visitas": 655,
+   "visitas": 662,
    "por_dia": {
     "2026-12-04": 6,
     "2026-11-27": 19,
@@ -4592,7 +4618,8 @@
     "2026-10-06": 19,
     "2026-10-05": 9,
     "2026-10-04": 3,
-    "2026-10-03": 34
+    "2026-10-03": 34,
+    "2026-12-16": 7
    }
   },
   {
@@ -6632,8 +6659,8 @@
     },
     {
      "dia": "2026-12-16",
-     "visitas": 0,
-     "aberturas": 0
+     "visitas": 5,
+     "aberturas": 2
     }
    ],
    "paginas": [
@@ -6673,17 +6700,35 @@
     },
     {
      "path": "/genetica-boa.html",
-     "visitas": 2,
+     "visitas": 3,
      "por_dia": {
       "2026-10-03": 1,
-      "2026-10-07": 1
+      "2026-10-07": 1,
+      "2026-12-16": 1
      }
     },
     {
      "path": "/analises.html",
-     "visitas": 1,
+     "visitas": 2,
      "por_dia": {
+      "2026-12-16": 1,
       "2026-10-10": 1
+     }
+    },
+    {
+     "path": "/genetica.html",
+     "visitas": 2,
+     "por_dia": {
+      "2026-12-16": 1,
+      "2026-10-08": 1
+     }
+    },
+    {
+     "path": "/suplementos.html",
+     "visitas": 2,
+     "por_dia": {
+      "2026-12-16": 1,
+      "2026-10-09": 1
      }
     },
     {
@@ -6701,21 +6746,14 @@
      }
     },
     {
-     "path": "/genetica.html",
+     "path": "/exames.html",
      "visitas": 1,
      "por_dia": {
-      "2026-10-08": 1
+      "2026-12-16": 1
      }
     },
     {
      "path": "/pele-cabelo.html",
-     "visitas": 1,
-     "por_dia": {
-      "2026-10-09": 1
-     }
-    },
-    {
-     "path": "/suplementos.html",
      "visitas": 1,
      "por_dia": {
       "2026-10-09": 1
@@ -6744,6 +6782,51 @@
     }
    ],
    "relatorios": [
+    {
+     "id": "imortalidade",
+     "ficheiro": null,
+     "pt": 7,
+     "en": 7,
+     "total": 14,
+     "abertos_pt": 5,
+     "abertos_en": 4,
+     "descarregados_pt": 2,
+     "descarregados_en": 3,
+     "por_dia": {
+      "2026-10-10": {
+       "abertos_pt": 1
+      },
+      "2026-10-23": {
+       "abertos_pt": 1
+      },
+      "2026-10-24": {
+       "abertos_pt": 1
+      },
+      "2026-11-27": {
+       "abertos_pt": 1
+      },
+      "2026-12-16": {
+       "abertos_pt": 1
+      },
+      "2026-10-05": {
+       "abertos_en": 1
+      },
+      "2026-10-07": {
+       "abertos_en": 1,
+       "descarregados_pt": 1,
+       "descarregados_en": 1
+      },
+      "2026-10-16": {
+       "abertos_en": 1,
+       "descarregados_pt": 1,
+       "descarregados_en": 1
+      },
+      "2026-10-17": {
+       "abertos_en": 1,
+       "descarregados_en": 1
+      }
+     }
+    },
     {
      "id": "anestesia-cirurgia",
      "ficheiro": null,
@@ -6782,48 +6865,6 @@
       },
       "2026-10-15": {
        "descarregados_pt": 1
-      }
-     }
-    },
-    {
-     "id": "imortalidade",
-     "ficheiro": null,
-     "pt": 6,
-     "en": 7,
-     "total": 13,
-     "abertos_pt": 4,
-     "abertos_en": 4,
-     "descarregados_pt": 2,
-     "descarregados_en": 3,
-     "por_dia": {
-      "2026-10-10": {
-       "abertos_pt": 1
-      },
-      "2026-10-23": {
-       "abertos_pt": 1
-      },
-      "2026-10-24": {
-       "abertos_pt": 1
-      },
-      "2026-11-27": {
-       "abertos_pt": 1
-      },
-      "2026-10-05": {
-       "abertos_en": 1
-      },
-      "2026-10-07": {
-       "abertos_en": 1,
-       "descarregados_pt": 1,
-       "descarregados_en": 1
-      },
-      "2026-10-16": {
-       "abertos_en": 1,
-       "descarregados_pt": 1,
-       "descarregados_en": 1
-      },
-      "2026-10-17": {
-       "abertos_en": 1,
-       "descarregados_en": 1
       }
      }
     },
@@ -7563,6 +7604,37 @@
       },
       "2026-10-07": {
        "descarregados_pt": 1,
+       "descarregados_en": 1
+      }
+     }
+    },
+    {
+     "id": "insuficiencia-cardiaca-cardiomiopatias",
+     "ficheiro": null,
+     "pt": 4,
+     "en": 2,
+     "total": 6,
+     "abertos_pt": 2,
+     "abertos_en": 1,
+     "descarregados_pt": 2,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-20": {
+       "descarregados_pt": 1
+      },
+      "2026-12-16": {
+       "descarregados_pt": 1
+      },
+      "2026-10-09": {
+       "abertos_pt": 1
+      },
+      "2026-10-23": {
+       "abertos_pt": 1
+      },
+      "2026-10-08": {
+       "abertos_en": 1
+      },
+      "2026-10-07": {
        "descarregados_en": 1
       }
      }
@@ -8397,34 +8469,6 @@
       },
       "2026-10-07": {
        "abertos_en": 1
-      }
-     }
-    },
-    {
-     "id": "insuficiencia-cardiaca-cardiomiopatias",
-     "ficheiro": null,
-     "pt": 3,
-     "en": 2,
-     "total": 5,
-     "abertos_pt": 2,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-09": {
-       "abertos_pt": 1
-      },
-      "2026-10-23": {
-       "abertos_pt": 1
-      },
-      "2026-10-20": {
-       "descarregados_pt": 1
-      },
-      "2026-10-08": {
-       "abertos_en": 1
-      },
-      "2026-10-07": {
-       "descarregados_en": 1
       }
      }
     },
@@ -9868,7 +9912,7 @@
      "tipo": "computador",
      "nome": "Linux · Chrome",
      "estimativa": false,
-     "visitas": 11,
+     "visitas": 16,
      "por_dia": {
       "2026-10-06": 5,
       "2026-10-09": 1,
@@ -9876,7 +9920,8 @@
       "2026-10-11": 1,
       "2026-10-16": 1,
       "2026-10-20": 1,
-      "2026-12-14": 1
+      "2026-12-14": 1,
+      "2026-12-16": 5
      }
     },
     {
@@ -10070,25 +10115,25 @@
    ],
    "aparelhos_desde": "2026-10-03",
    "total": {
-    "visitas": 55,
-    "visitas_30d": 9,
-    "visitas_90d": 55,
-    "aberturas_pdf": 644,
-    "visitas_hoje": 0,
-    "visitas_7d": 1,
-    "aberturas_hoje": 0,
-    "aberturas_7d": 1,
-    "aberturas_30d": 29,
-    "pdf_abertos": 399,
-    "pdf_descarregados": 245,
-    "pdf_pt": 365,
+    "visitas": 60,
+    "visitas_30d": 14,
+    "visitas_90d": 60,
+    "aberturas_pdf": 646,
+    "visitas_hoje": 5,
+    "visitas_7d": 6,
+    "aberturas_hoje": 2,
+    "aberturas_7d": 3,
+    "aberturas_30d": 31,
+    "pdf_abertos": 400,
+    "pdf_descarregados": 246,
+    "pdf_pt": 367,
     "pdf_en": 279
    },
    "paises": [
     {
      "id": "SG",
      "nome": "Singapore",
-     "visitas": 505,
+     "visitas": 512,
      "por_dia": {
       "2026-10-26": 2,
       "2026-10-25": 2,
@@ -10107,7 +10152,9 @@
       "2026-10-09": 113,
       "2026-10-08": 222,
       "2026-10-07": 332,
-      "2026-10-06": 163
+      "2026-10-06": 163,
+      "2026-12-16": 7,
+      "2026-12-15": 7
      }
     },
     {
