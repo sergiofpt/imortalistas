@@ -41,11 +41,13 @@ h1{margin:0 0 16px;font-size:28px;letter-spacing:-.3px}
 section{margin:0 0 18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px}
 h2{font-size:20px;margin:0 0 12px;letter-spacing:-.2px}
-.stack{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.stack li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
-.nm{font-weight:650}
+.stack{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.stack li{display:flex;flex-direction:column;align-items:stretch;gap:8px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);min-width:0}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;min-width:0}
+.nm{font-weight:650;min-width:0;overflow-wrap:anywhere}
 .sub{display:block;font-weight:500;color:var(--mut);font-size:13px;margin-top:2px}
-.dose{flex:0 0 auto;color:var(--mut);font-variant-numeric:tabular-nums;text-align:right;font-weight:600}
+.dose{flex:0 0 auto;color:var(--mut);font-variant-numeric:tabular-nums;text-align:right;font-weight:600;max-width:46%}
+.why{margin:0;color:var(--mut);font-size:13.5px;line-height:1.5;overflow-wrap:anywhere}
 html[data-theme="dark"]{color-scheme:dark;--bg:#0e141d;--card:#161e2a;--ink:#e5eaf1;--mut:#9aa7b8;--line:#2a3545;--acc:#7a9dff;--nab:#222b39;--head:rgba(16,22,32,.92);--actfg:#0e141d}
 html[lang="en"] .l-pt{display:none}html:not([lang="en"]) .l-en{display:none}
 .tools{display:flex;align-items:center;gap:14px;margin-left:auto;flex:0 0 auto}
@@ -54,7 +56,7 @@ html[lang="en"] .l-pt{display:none}html:not([lang="en"]) .l-en{display:none}
 .lang button:hover{background:var(--nab);color:var(--ink)}.lang button.on{color:var(--ink);font-weight:700}
 .lang .sep{color:var(--na,#8a97a8)}
 main a{color:var(--acc)}
-@media(max-width:640px){html{scroll-padding-top:148px}.topin{gap:4px 8px;padding:6px 12px;flex-wrap:wrap}.tools{order:-1;margin-left:auto;gap:10px}nav.main{flex:1 1 100%;order:2;flex-wrap:wrap;gap:2px}nav.main a,.dd summary{padding:6px 10px}.stack li{flex-direction:column;gap:2px}.dose{text-align:left}h1{font-size:24px}}
+@media(max-width:640px){html{scroll-padding-top:148px}.topin{gap:4px 8px;padding:6px 12px;flex-wrap:wrap}.tools{order:-1;margin-left:auto;gap:10px}nav.main{flex:1 1 100%;order:2;flex-wrap:wrap;gap:2px}nav.main a,.dd summary{padding:6px 10px}.stack li{padding:12px}.row{flex-direction:column;gap:2px}.dose{text-align:left;max-width:100%}.why{font-size:14px}h1{font-size:24px}}
 </style>
 <link rel="stylesheet" href="assets/mobile.css">
 </head>
@@ -69,6 +71,7 @@ main a{color:var(--acc)}
 </div></header>
 <main>
 <h1><span class="l-pt">Suplementos + Medicação</span><span class="l-en">Supplements + Medication</span></h1>
+<p class="lead"><span class="l-pt">Cada item mantém a dose atual e inclui um parágrafo curto: para que serve, como se cruza com a genética verificada (ou com uma via universal, se não houver SNP pessoal) e porque essa dose ou horário, com as análises quando existem. Quando genes e análises discordam, prevalecem as análises.</span><span class="l-en">Each item keeps the current dose and includes a short paragraph: what it is for, how it relates to verified genetics (or to a universal pathway if no personal SNP is on record) and why that dose or schedule, with blood tests where they exist. When genes and blood tests disagree, the blood tests take precedence.</span></p>
 <div id="out"></div>
 </main>
 <script>
@@ -76,7 +79,38 @@ main a{color:var(--acc)}
 const KEY='sf-suplementos-notepad';
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function slug(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40)||'sec'}
-function render(text){
+function titleText(s){
+  if(s.titulo&&typeof s.titulo==='object') return s.titulo.pt||s.titulo.en||'';
+  return s.title||'';
+}
+function whyHtml(why){
+  if(!why) return '';
+  const pt=why.pt||why.en||'';
+  const en=why.en||why.pt||'';
+  if(!pt&&!en) return '';
+  return '<p class="why"><span class="l-pt">'+esc(pt)+'</span><span class="l-en">'+esc(en)+'</span></p>';
+}
+function renderSecs(secs){
+  const used={};
+  function nid(title){
+    let base=slug(title), id=base, n=2;
+    while(used[id]||document.getElementById(id)){id=base+'-'+(n++);}
+    used[id]=1;
+    return id;
+  }
+  secs.forEach(function(s){const t=titleText(s); if(t) s.id=nid(t)});
+  document.getElementById('out').innerHTML=secs.map(function(s){
+    const t=titleText(s);
+    const h=t?(s.titulo&&typeof s.titulo==='object'
+      ?'<h2><span class="l-pt">'+esc(s.titulo.pt||t)+'</span><span class="l-en">'+esc(s.titulo.en||t)+'</span></h2>'
+      :'<h2>'+esc(t)+'</h2>'):'';
+    const lis=s.items.map(function(it){
+      return '<li><div class="row"><span class="nm">'+esc(it.name)+'</span>'+(it.dose?'<span class="dose">'+esc(it.dose)+'</span>':'')+'</div>'+whyHtml(it.why)+'</li>';
+    }).join('');
+    return '<section'+(s.id?' id="'+s.id+'"':'')+' class="card">'+h+'<ul class="stack">'+lis+'</ul></section>';
+  }).join('');
+}
+function parseTxt(text){
   const lines=String(text||'').replace(/\r\n/g,'\n').split('\n');
   const secs=[];
   let cur=null;
@@ -93,22 +127,29 @@ function render(text){
     if(i===-1) cur.items.push({name:line,dose:''});
     else cur.items.push({name:line.slice(0,i).trim(),dose:line.slice(i+3).trim()});
   });
-  const used={};
-  function nid(title){
-    let base=slug(title), id=base, n=2;
-    while(used[id]||document.getElementById(id)){id=base+'-'+(n++);}
-    used[id]=1;
-    return id;
-  }
-  secs.forEach(function(s){if(s.title) s.id=nid(s.title)});
-  document.getElementById('out').innerHTML=secs.map(function(s){
-    const lis=s.items.map(function(it){return '<li><span class="nm">'+esc(it.name)+'</span>'+(it.dose?'<span class="dose">'+esc(it.dose)+'</span>':'')+'</li>'}).join('');
-    return '<section'+(s.id?' id="'+s.id+'"':'')+' class="card">'+(s.title?'<h2>'+esc(s.title)+'</h2>':'')+'<ul class="stack">'+lis+'</ul></section>';
-  }).join('');
+  return secs;
 }
+function attachWhy(secs, catalog){
+  if(!catalog) return secs;
+  const map={};
+  (catalog.seccoes||[]).forEach(function(s){(s.itens||[]).forEach(function(it){map[it.name]=it.why})});
+  secs.forEach(function(s){s.items.forEach(function(it){if(!it.why&&map[it.name]) it.why=map[it.name]})});
+  return secs;
+}
+function fromJson(data){
+  return (data.seccoes||[]).map(function(s){
+    return {titulo:s.titulo, items:(s.itens||[]).map(function(it){return {name:it.name, dose:it.dose||'', why:it.why}})};
+  });
+}
+function fail(){document.getElementById('out').innerHTML='<p class="lead"><span class="l-pt">Não foi possível ler a lista.</span><span class="l-en">Could not read the list.</span></p>'}
 let saved=null; try{saved=localStorage.getItem(KEY)}catch(e){}
-if(saved&&saved.trim()) render(saved);
-else fetch('data/suplementos.txt',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(render).catch(function(){document.getElementById('out').innerHTML='<p class="lead">Não foi possível ler a lista.</p>'});
+fetch('data/suplementos.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(data){
+  if(saved&&saved.trim()) renderSecs(attachWhy(parseTxt(saved), data));
+  else renderSecs(fromJson(data));
+}).catch(function(){
+  if(saved&&saved.trim()){renderSecs(parseTxt(saved));return}
+  fetch('data/suplementos.txt',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){renderSecs(parseTxt(t))}).catch(fail);
+});
 })();
 </script>
 <script>
