@@ -3,7 +3,7 @@
   "pt": "Objetivos",
   "en": "Objectives"
  },
- "atualizado_em": "2026-10-10",
+ "atualizado_em": "2026-12-21",
  "fonte_dados": [
   "data/sangue.json",
   "data/relogio.json"
@@ -232,7 +232,7 @@
         "unidade": "µU/mL",
         "data": "2026-08-25"
        },
-       "estado": "fora",
+       "estado": "otimo",
        "nota": {
         "pt": "Jejum não documentado nesta colheita.",
         "en": "Fasting status not documented for this draw."
@@ -256,7 +256,7 @@
        "estado": "sem_dados"
       }
      ],
-     "estado": "fora"
+     "estado": "otimo"
     },
     {
      "id": "disfuncao-mitocondrial",
@@ -412,7 +412,7 @@
         "unidade": "mg/L",
         "data": "2026-08-25"
        },
-       "estado": "otimo"
+       "estado": "perfeito"
       },
       {
        "nome": {
@@ -433,10 +433,10 @@
         "unidade": "mm/hr",
         "data": "2026-08-25"
        },
-       "estado": "otimo"
+       "estado": "perfeito"
       }
      ],
-     "estado": "otimo"
+     "estado": "perfeito"
     },
     {
      "id": "disbiose",
@@ -1628,7 +1628,7 @@
         "unidade": "ng/mL",
         "data": "2026-08-25"
        },
-       "estado": "fora"
+       "estado": "fora_de_referencia"
       },
       {
        "nome": {
@@ -1649,10 +1649,10 @@
         "unidade": "%",
         "data": "2026-08-25"
        },
-       "estado": "otimo"
+       "estado": "perfeito"
       }
      ],
-     "estado": "fora"
+     "estado": "fora_de_referencia"
     },
     {
      "id": "disfuncao-peroxissomal",
@@ -1755,7 +1755,7 @@
         "unidade": "mg/dL",
         "data": "2026-08-25"
        },
-       "estado": "otimo",
+       "estado": "perfeito",
        "nota": {
         "pt": "Jejum não documentado nesta colheita.",
         "en": "Fasting status not documented for this draw."
@@ -1780,7 +1780,7 @@
         "unidade": "mg/dL",
         "data": "2026-08-25"
        },
-       "estado": "fora"
+       "estado": "otimo"
       },
       {
        "nome": {
@@ -1801,7 +1801,7 @@
         "unidade": "mg/dL",
         "data": "2026-08-25"
        },
-       "estado": "fora"
+       "estado": "otimo"
       },
       {
        "nome": {
@@ -1822,10 +1822,10 @@
         "unidade": "mmHg",
         "data": "2026-10-10"
        },
-       "estado": "otimo"
+       "estado": "perfeito"
       }
      ],
-     "estado": "fora"
+     "estado": "otimo"
     },
     {
      "id": "resistencia-a-insulina",
@@ -1857,7 +1857,7 @@
         "unidade": "µU/mL",
         "data": "2026-08-25"
        },
-       "estado": "fora",
+       "estado": "otimo",
        "nota": {
         "pt": "Jejum não documentado nesta colheita.",
         "en": "Fasting status not documented for this draw."
@@ -1882,7 +1882,7 @@
         "unidade": "",
         "data": "2026-08-25"
        },
-       "estado": "fora",
+       "estado": "fora_de_referencia",
        "nota": {
         "pt": "Jejum não documentado nesta colheita.",
         "en": "Fasting status not documented for this draw."
@@ -1907,7 +1907,7 @@
         "unidade": "ng/mL",
         "data": "2026-08-25"
        },
-       "estado": "fora"
+       "estado": "otimo"
       },
       {
        "nome": {
@@ -1928,10 +1928,10 @@
         "unidade": "ratio",
         "data": "2026-08-25"
        },
-       "estado": "fora"
+       "estado": "otimo"
       }
      ],
-     "estado": "fora"
+     "estado": "fora_de_referencia"
     },
     {
      "id": "hiperglicemia-e-intolerancia-a-glicose",
@@ -1963,7 +1963,7 @@
         "unidade": "mg/dL",
         "data": "2026-08-25"
        },
-       "estado": "otimo",
+       "estado": "perfeito",
        "nota": {
         "pt": "Jejum não documentado nesta colheita.",
         "en": "Fasting status not documented for this draw."
@@ -1988,14 +1988,14 @@
         "unidade": "µmol/L",
         "data": "2026-08-25"
        },
-       "estado": "otimo",
+       "estado": "perfeito",
        "nota": {
         "pt": "Usada em vez da HbA1c, que pode ser enganadora quando a vida dos glóbulos vermelhos está alterada.",
         "en": "Used instead of HbA1c, which can mislead when red-cell lifespan is altered."
        }
       }
      ],
-     "estado": "otimo"
+     "estado": "perfeito"
     },
     {
      "id": "disfuncao-do-tecido-adiposo",
@@ -2044,10 +2044,10 @@
         "unidade": "ratio",
         "data": "2026-08-25"
        },
-       "estado": "fora"
+       "estado": "otimo"
       }
      ],
-     "estado": "fora"
+     "estado": "otimo"
     },
     {
      "id": "declinio-da-termogenese",
@@ -2110,7 +2110,7 @@
         "unidade": "ng/dL",
         "data": "2026-08-25"
        },
-       "estado": "fora"
+       "estado": "otimo"
       },
       {
        "nome": {
@@ -2131,7 +2131,7 @@
         "unidade": "µg/dL",
         "data": "2026-08-25"
        },
-       "estado": "otimo"
+       "estado": "perfeito"
       },
       {
        "nome": {
@@ -2152,14 +2152,14 @@
         "unidade": "µg/dL",
         "data": "2026-08-25"
        },
-       "estado": "otimo",
+       "estado": "perfeito",
        "nota": {
         "pt": "Hora da colheita não indicada.",
         "en": "Collection time not stated."
        }
       }
      ],
-     "estado": "quase_otimo"
+     "estado": "otimo"
     },
     {
      "id": "declinio-do-sinal-estrogenico",
@@ -2191,10 +2191,10 @@
         "unidade": "pg/mL",
         "data": "2026-08-25"
        },
-       "estado": "fora"
+       "estado": "fora_de_referencia"
       }
      ],
-     "estado": "fora"
+     "estado": "fora_de_referencia"
     },
     {
      "id": "alteracoes-da-tiroide",
@@ -2226,7 +2226,7 @@
         "unidade": "µIU/mL",
         "data": "2026-08-25"
        },
-       "estado": "otimo"
+       "estado": "perfeito"
       },
       {
        "nome": {
@@ -2247,7 +2247,7 @@
         "unidade": "ng/dL",
         "data": "2026-08-25"
        },
-       "estado": "fora"
+       "estado": "otimo"
       },
       {
        "nome": {
@@ -2268,7 +2268,7 @@
         "unidade": "pg/mL",
         "data": "2026-08-25"
        },
-       "estado": "otimo"
+       "estado": "perfeito"
       },
       {
        "nome": {
@@ -2289,10 +2289,10 @@
         "unidade": "IU/mL",
         "data": "2026-08-25"
        },
-       "estado": "otimo"
+       "estado": "perfeito"
       }
      ],
-     "estado": "quase_otimo"
+     "estado": "otimo"
     },
     {
      "id": "acumulacao-de-produtos-finais-de-glicacao-avancada-ages",
@@ -2341,14 +2341,14 @@
         "unidade": "µmol/L",
         "data": "2026-08-25"
        },
-       "estado": "otimo",
+       "estado": "perfeito",
        "nota": {
         "pt": "Usada em vez da HbA1c, que pode ser enganadora quando a vida dos glóbulos vermelhos está alterada.",
         "en": "Used instead of HbA1c, which can mislead when red-cell lifespan is altered."
        }
       }
      ],
-     "estado": "otimo"
+     "estado": "perfeito"
     }
    ]
   },
@@ -2389,7 +2389,7 @@
         "unidade": "mg/L",
         "data": "2026-08-25"
        },
-       "estado": "otimo"
+       "estado": "perfeito"
       },
       {
        "nome": {
@@ -2410,10 +2410,10 @@
         "unidade": "×10³/µL",
         "data": "2026-08-25"
        },
-       "estado": "fora"
+       "estado": "otimo"
       }
      ],
-     "estado": "fora"
+     "estado": "otimo"
     },
     {
      "id": "imunossenescencia",
@@ -2445,7 +2445,7 @@
         "unidade": "×10³/µL",
         "data": "2026-08-25"
        },
-       "estado": "otimo"
+       "estado": "perfeito"
       },
       {
        "nome": {
@@ -2465,7 +2465,7 @@
        "estado": "sem_dados"
       }
      ],
-     "estado": "otimo"
+     "estado": "perfeito"
     },
     {
      "id": "involucao-timica",
@@ -2714,7 +2714,7 @@
         "unidade": "mg/dL",
         "data": "2026-08-25"
        },
-       "estado": "otimo"
+       "estado": "perfeito"
       },
       {
        "nome": {
@@ -2735,7 +2735,7 @@
         "unidade": "mg/dL",
         "data": "2026-08-25"
        },
-       "estado": "otimo"
+       "estado": "perfeito"
       },
       {
        "nome": {
@@ -2756,7 +2756,7 @@
         "unidade": "µmol/L",
         "data": "2026-08-25"
        },
-       "estado": "fora"
+       "estado": "fora_de_referencia"
       },
       {
        "nome": {
@@ -2777,7 +2777,7 @@
         "unidade": "mmHg",
         "data": "2026-10-10"
        },
-       "estado": "otimo"
+       "estado": "perfeito"
       },
       {
        "nome": {
@@ -2797,7 +2797,7 @@
        "estado": "sem_dados"
       }
      ],
-     "estado": "quase_otimo"
+     "estado": "fora_de_referencia"
     },
     {
      "id": "rigidez-arterial",
@@ -3225,14 +3225,14 @@
         "unidade": "µmol/L",
         "data": "2026-08-25"
        },
-       "estado": "fora",
+       "estado": "fora_de_referencia",
        "nota": {
         "pt": "Também sobe com carne na dieta e treino intenso.",
         "en": "Also rises with meat intake and intense training."
        }
       }
      ],
-     "estado": "fora"
+     "estado": "fora_de_referencia"
     },
     {
      "id": "disfuncao-da-juncao-neuromuscular",
@@ -3312,7 +3312,7 @@
         "unidade": "ng/mL",
         "data": "2026-08-25"
        },
-       "estado": "fora"
+       "estado": "otimo"
       },
       {
        "nome": {
@@ -3333,10 +3333,10 @@
         "unidade": "mg/dL",
         "data": "2026-08-25"
        },
-       "estado": "otimo"
+       "estado": "perfeito"
       }
      ],
-     "estado": "fora"
+     "estado": "otimo"
     },
     {
      "id": "fragilidade",

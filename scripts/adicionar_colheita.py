@@ -77,7 +77,7 @@ IDADE = re.compile('|'.join([
 INTOL = re.compile(r'aliment|intoler|food', re.I)
 def e_intolerancia(nome, cat, lab):
     return bool(INTOL.search(cat or '') or INTOL.search(nome or '') or INTOL.search(lab or '') or re.match(r'Ig[GE]4? (?!total)', nome or '', re.I))
-ESTADOS = {'otimo', 'aceitavel', 'fora_do_otimo', 'fora_de_referencia', 'sem_alvo', 'intolerante', 'nao_intolerante'}
+ESTADOS = {'perfeito', 'otimo', 'fora_de_referencia', 'sem_alvo', 'intolerante', 'nao_intolerante'}
 # ---- classificação das intolerâncias (a página usa a mesma regra) ----
 # Limite = ref_max (limite superior do intervalo normal/negativo do laboratório); se faltar, lê-se do texto
 # da referência ("normal ≤23", "negativo <24"...). Valor acima do limite = 'intolerante' (inclui a faixa
@@ -110,16 +110,16 @@ def num(x):
     except ValueError: return None
     return int(f) if re.fullmatch(r'-?\d+', x) else f
 def estado(v, rmin, rmax, omin, omax, regras=()):
-    """Igual a biomarcadores/scripts/comum.py + regras do painel."""
+    """Perfeito = alvo de longevidade; Ótimo = dentro da referência do laboratório; senão Fora da referência."""
     if 'acima_do_otimo_fora' in regras and omax is not None and v >= omax: return 'fora_de_referencia'
     if 'sem_limite_inferior' in regras: rmin = None   # LDL, ApoB, estrôncio: abaixo do mínimo do laboratório não conta como fora
-    if omin is None and omax is None and rmin is None and rmax is None: return 'sem_alvo'
-    if (omin is None or v >= omin) and (omax is None or v <= omax): return 'otimo'
-    if not ((rmin is None or v >= rmin) and (rmax is None or v <= rmax)): return 'fora_de_referencia'
-    lo = 0 if omin is None else omin
-    marg = 0.25 * (omax - lo) if omax is not None else 0.10 * abs(omin)
-    dist = (omin - v) if (omin is not None and v < omin) else (v - omax)
-    return 'aceitavel' if dist <= marg else 'fora_do_otimo'
+    has_otimo = omin is not None or omax is not None
+    has_ref = rmin is not None or rmax is not None
+    if not has_otimo and not has_ref: return 'sem_alvo'
+    if has_otimo and (omin is None or v >= omin) and (omax is None or v <= omax): return 'perfeito'
+    if has_ref and not ((rmin is None or v >= rmin) and (rmax is None or v <= rmax)): return 'fora_de_referencia'
+    if not has_ref: return 'otimo' if has_otimo else 'sem_alvo'
+    return 'otimo'
 def upsert_colheita(d, data, rotulo, descricao, extra=None):
     c = next((c for c in d['colheitas'] if c['data'] == data), None)
     if not c: c = {'data': data}; d['colheitas'].append(c)
@@ -451,6 +451,13 @@ def cmd_verificar(a):
                 if not esp: print(f'AVISO {p}: {i["m"]} {r["data"]} = {r.get("v")!r} sem classificação (limite em falta)')
         for i in d['marcadores']:
             if any(r.get('s') in ('intolerante', 'nao_intolerante') for r in i['resultados']): ok = False; print(f'ERRO {p}: {i["m"]} tem estado de intolerância fora da secção')
+            regras = i.get('regras') or []
+            if 'sem_alvo' in regras or 'so_categoria' in regras: continue
+            for r in i['resultados']:
+                try: v = float(str(r.get('v')).replace(',', '.'))
+                except (TypeError, ValueError): continue
+                esp = estado(v, r.get('ref_min'), r.get('ref_max'), i.get('otimo_min'), i.get('otimo_max'), regras)
+                if r.get('s') != esp: ok = False; print(f'ERRO {p}: {i["m"]} {r["data"]} = {r.get("v")} deve ser {esp} (está {r.get("s")})')
         for i in itens:
             for r in i['resultados']:
                 if r['data'] not in datas: ok = False; print(f'ERRO {p}: {i["m"]} tem data {r["data"]} sem colheita')

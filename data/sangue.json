@@ -1,7 +1,7 @@
 {
  "_leia_me": "Formato e procedimento para acrescentar datas: README.md, secção \"Como adicionar uma nova data\". \"marcadores\" = análises ao sangue e urina; \"intolerancias\" = intolerâncias alimentares (secção própria; estado intolerante / nao_intolerante pelo limite do laboratório). Campos *_en = texto em inglês (opcionais). Sem nomes de laboratórios.",
  "versao": 4,
- "atualizado_em": "2026-10-02",
+ "atualizado_em": "2026-12-21",
  "colheitas": [
   {
    "data": "2024-01-12",
@@ -57,7 +57,7 @@
      "ref": "Sem intervalo no relatório para o valor absoluto",
      "ref_min": null,
      "ref_max": null,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "No range in the report for the absolute value"
     },
     {
@@ -67,7 +67,7 @@
      "ref": "0 - 0.20",
      "ref_min": 0,
      "ref_max": 0.2,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -87,7 +87,7 @@
      "ref": "Sem intervalo no relatório para o valor absoluto",
      "ref_min": null,
      "ref_max": null,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "No range in the report for the absolute value"
     },
     {
@@ -97,7 +97,7 @@
      "ref": "0 - 0.50",
      "ref_min": 0,
      "ref_max": 0.5,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -117,7 +117,7 @@
      "ref": "Sem intervalo no relatório para o valor absoluto",
      "ref_min": null,
      "ref_max": null,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "No range in the report for the absolute value"
     },
     {
@@ -127,7 +127,7 @@
      "ref": "0.85 - 3.90",
      "ref_min": 0.85,
      "ref_max": 3.9,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -147,7 +147,7 @@
      "ref": "Sem intervalo no relatório para o valor absoluto",
      "ref_min": null,
      "ref_max": null,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "No range in the report for the absolute value"
     },
     {
@@ -157,7 +157,7 @@
      "ref": "0.20 - 0.95",
      "ref_min": 0.2,
      "ref_max": 0.95,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -177,7 +177,7 @@
      "ref": "Sem intervalo no relatório para o valor absoluto",
      "ref_min": null,
      "ref_max": null,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "No range in the report for the absolute value"
     },
     {
@@ -187,7 +187,7 @@
      "ref": "1.50 - 7.80",
      "ref_min": 1.5,
      "ref_max": 7.8,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -207,7 +207,7 @@
      "ref": "0.00 - 2.00",
      "ref_min": 0,
      "ref_max": 2,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -218,7 +218,7 @@
      "ref": "0.00 - 2.00",
      "ref_min": 0,
      "ref_max": 2,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -229,7 +229,7 @@
      "ref": "0.00 - 2.00",
      "ref_min": 0,
      "ref_max": 2,
-     "s": "otimo"
+     "s": "perfeito"
     },
     {
      "data": "2026-08-25",
@@ -238,7 +238,7 @@
      "ref": "0 - 2.00",
      "ref_min": 0,
      "ref_max": 2,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -258,7 +258,7 @@
      "ref": "1.00 - 6.00",
      "ref_min": 1,
      "ref_max": 6,
-     "s": "fora_de_referencia",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim). Alvo nesta data: 1–6 (relativo ao intervalo deste boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range). Target on this date: 1–6 (relative to this report's range)."
     },
@@ -269,7 +269,7 @@
      "ref": "1.00 - 6.00",
      "ref_min": 1,
      "ref_max": 6,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim). Alvo nesta data: 1–6 (relativo ao intervalo deste boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range). Target on this date: 1–6 (relative to this report's range)."
     },
@@ -280,7 +280,7 @@
      "ref": "1.00 - 6.00",
      "ref_min": 1,
      "ref_max": 6,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Alvo nesta data: 1–6 (relativo ao intervalo deste boletim).",
      "nota_en": "Target on this date: 1–6 (relative to this report's range)."
     },
@@ -291,7 +291,7 @@
      "ref": "0 - 8.00",
      "ref_min": 0,
      "ref_max": 8,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -311,7 +311,7 @@
      "ref": "13.0 - 17.0",
      "ref_min": 13,
      "ref_max": 17,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -333,7 +333,7 @@
      "ref": "13.0 - 17.0",
      "ref_min": 13,
      "ref_max": 17,
-     "s": "fora_do_otimo"
+     "s": "otimo"
     },
     {
      "data": "2026-08-25",
@@ -342,7 +342,7 @@
      "ref": "13.20 - 17.10",
      "ref_min": 13.2,
      "ref_max": 17.1,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -362,7 +362,7 @@
      "ref": "0 - 0.10",
      "ref_min": 0,
      "ref_max": 0.1,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -382,7 +382,7 @@
      "ref": "0 - 1.00",
      "ref_min": 0,
      "ref_max": 1,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -402,7 +402,7 @@
      "ref": "4.0 - 10.0",
      "ref_min": 4,
      "ref_max": 10,
-     "s": "fora_do_otimo",
+     "s": "otimo",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -413,7 +413,7 @@
      "ref": "4.0 - 10.0",
      "ref_min": 4,
      "ref_max": 10,
-     "s": "aceitavel",
+     "s": "otimo",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -424,7 +424,7 @@
      "ref": "4.0 - 10.0",
      "ref_min": 4,
      "ref_max": 10,
-     "s": "fora_do_otimo"
+     "s": "otimo"
     },
     {
      "data": "2026-08-25",
@@ -433,7 +433,7 @@
      "ref": "3.80 - 10.50",
      "ref_min": 3.8,
      "ref_max": 10.5,
-     "s": "fora_do_otimo"
+     "s": "otimo"
     }
    ]
   },
@@ -453,7 +453,7 @@
      "ref": "20.00 - 40.00",
      "ref_min": 20,
      "ref_max": 40,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim). Alvo nesta data: 20–40 (relativo ao intervalo deste boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range). Target on this date: 20–40 (relative to this report's range)."
     },
@@ -475,7 +475,7 @@
      "ref": "20.00 - 40.00",
      "ref_min": 20,
      "ref_max": 40,
-     "s": "fora_de_referencia",
+     "s": "perfeito",
      "nota": "Alvo nesta data: 20–40 (relativo ao intervalo deste boletim).",
      "nota_en": "Target on this date: 20–40 (relative to this report's range)."
     },
@@ -486,7 +486,7 @@
      "ref": "15.00 - 49.00",
      "ref_min": 15,
      "ref_max": 49,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -506,7 +506,7 @@
      "ref": "27.0 - 32.0",
      "ref_min": 27,
      "ref_max": 32,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim). Alvo nesta data: 27–32 (relativo ao intervalo deste boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range). Target on this date: 27–32 (relative to this report's range)."
     },
@@ -517,7 +517,7 @@
      "ref": "27.0 - 32.0",
      "ref_min": 27,
      "ref_max": 32,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim). Alvo nesta data: 27–32 (relativo ao intervalo deste boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range). Target on this date: 27–32 (relative to this report's range)."
     },
@@ -528,7 +528,7 @@
      "ref": "27.0 - 32.0",
      "ref_min": 27,
      "ref_max": 32,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Alvo nesta data: 27–32 (relativo ao intervalo deste boletim).",
      "nota_en": "Target on this date: 27–32 (relative to this report's range)."
     },
@@ -539,7 +539,7 @@
      "ref": "27.00 - 33.00",
      "ref_min": 27,
      "ref_max": 33,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -559,7 +559,7 @@
      "ref": "32.0 - 36.0",
      "ref_min": 32,
      "ref_max": 36,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -570,7 +570,7 @@
      "ref": "32.0 - 36.0",
      "ref_min": 32,
      "ref_max": 36,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -581,7 +581,7 @@
      "ref": "32.0 - 36.0",
      "ref_min": 32,
      "ref_max": 36,
-     "s": "otimo"
+     "s": "perfeito"
     },
     {
      "data": "2026-08-25",
@@ -590,7 +590,7 @@
      "ref": "32.00 - 36.00",
      "ref_min": 32,
      "ref_max": 36,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -610,7 +610,7 @@
      "ref": "80.0 - 97.0",
      "ref_min": 80,
      "ref_max": 97,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -621,7 +621,7 @@
      "ref": "80.0 - 97.0",
      "ref_min": 80,
      "ref_max": 97,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -632,7 +632,7 @@
      "ref": "80.0 - 97.0",
      "ref_min": 80,
      "ref_max": 97,
-     "s": "otimo"
+     "s": "perfeito"
     },
     {
      "data": "2026-08-25",
@@ -641,7 +641,7 @@
      "ref": "80.00 - 100.00",
      "ref_min": 80,
      "ref_max": 100,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -661,7 +661,7 @@
      "ref": "2.00 - 10.00",
      "ref_min": 2,
      "ref_max": 10,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim). Alvo nesta data: 2–10 (relativo ao intervalo deste boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range). Target on this date: 2–10 (relative to this report's range)."
     },
@@ -672,7 +672,7 @@
      "ref": "2.00 - 10.00",
      "ref_min": 2,
      "ref_max": 10,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim). Alvo nesta data: 2–10 (relativo ao intervalo deste boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range). Target on this date: 2–10 (relative to this report's range)."
     },
@@ -683,7 +683,7 @@
      "ref": "2.00 - 10.00",
      "ref_min": 2,
      "ref_max": 10,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Alvo nesta data: 2–10 (relativo ao intervalo deste boletim).",
      "nota_en": "Target on this date: 2–10 (relative to this report's range)."
     },
@@ -694,7 +694,7 @@
      "ref": "1.00 - 10.00",
      "ref_min": 1,
      "ref_max": 10,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -714,7 +714,7 @@
      "ref": "7.00 - 12.00",
      "ref_min": 7,
      "ref_max": 12,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -734,7 +734,7 @@
      "ref": "40.00 - 80.00 (Neutrófilos %)",
      "ref_min": 40,
      "ref_max": 80,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "40.00 - 80.00 (Neutrophils %)",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim). Alvo nesta data: 40–80 (relativo ao intervalo deste boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range). Target on this date: 40–80 (relative to this report's range)."
@@ -746,7 +746,7 @@
      "ref": "40.00 - 80.00 (Neutrófilos %)",
      "ref_min": 40,
      "ref_max": 80,
-     "s": "fora_de_referencia",
+     "s": "perfeito",
      "ref_en": "40.00 - 80.00 (Neutrophils %)",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim). Alvo nesta data: 40–80 (relativo ao intervalo deste boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range). Target on this date: 40–80 (relative to this report's range)."
@@ -758,7 +758,7 @@
      "ref": "40.00 - 80.00 (Neutrófilos %)",
      "ref_min": 40,
      "ref_max": 80,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "40.00 - 80.00 (Neutrophils %)",
      "nota": "Alvo nesta data: 40–80 (relativo ao intervalo deste boletim).",
      "nota_en": "Target on this date: 40–80 (relative to this report's range)."
@@ -770,7 +770,7 @@
      "ref": "38.00 - 80.00",
      "ref_min": 38,
      "ref_max": 80,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -790,7 +790,7 @@
      "ref": "0 - 0.01",
      "ref_min": 0,
      "ref_max": 0.01,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -810,7 +810,7 @@
      "ref": "0 - 0.01",
      "ref_min": 0,
      "ref_max": 0.01,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -830,7 +830,7 @@
      "ref": "0.20 - 0.40",
      "ref_min": 0.2,
      "ref_max": 0.4,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -850,7 +850,7 @@
      "ref": "40.0 - 50.0",
      "ref_min": 40,
      "ref_max": 50,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -872,7 +872,7 @@
      "ref": "40.0 - 50.0",
      "ref_min": 40,
      "ref_max": 50,
-     "s": "aceitavel"
+     "s": "otimo"
     },
     {
      "data": "2026-08-25",
@@ -881,7 +881,7 @@
      "ref": "38.50 - 50.00",
      "ref_min": 38.5,
      "ref_max": 50,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -901,7 +901,7 @@
      "ref": "9.60 - 15.20",
      "ref_min": 9.6,
      "ref_max": 15.2,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -941,7 +941,7 @@
      "ref": "150 - 400",
      "ref_min": 150,
      "ref_max": 400,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -952,7 +952,7 @@
      "ref": "150 - 400",
      "ref_min": 150,
      "ref_max": 400,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -963,7 +963,7 @@
      "ref": "150 - 400",
      "ref_min": 150,
      "ref_max": 400,
-     "s": "otimo"
+     "s": "perfeito"
     },
     {
      "data": "2026-08-25",
@@ -972,7 +972,7 @@
      "ref": "140.00 - 400.00",
      "ref_min": 140,
      "ref_max": 400,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -992,7 +992,7 @@
      "ref": "4.50 - 5.50",
      "ref_min": 4.5,
      "ref_max": 5.5,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -1023,7 +1023,7 @@
      "ref": "4.20 - 5.80",
      "ref_min": 4.2,
      "ref_max": 5.8,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -1043,7 +1043,7 @@
      "ref": "11.6 - 14.0 (R.D.W.)",
      "ref_min": 11.6,
      "ref_max": 14,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -1054,7 +1054,7 @@
      "ref": "11.6 - 14.0 (R.D.W.)",
      "ref_min": 11.6,
      "ref_max": 14,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -1065,7 +1065,7 @@
      "ref": "11.6 - 14.0 (R.D.W.)",
      "ref_min": 11.6,
      "ref_max": 14,
-     "s": "otimo"
+     "s": "perfeito"
     },
     {
      "data": "2026-08-25",
@@ -1074,7 +1074,7 @@
      "ref": "11.00 - 15.00",
      "ref_min": 11,
      "ref_max": 15,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -1094,7 +1094,7 @@
      "ref": "39.00 - 46.00",
      "ref_min": 39,
      "ref_max": 46,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -1114,7 +1114,7 @@
      "ref": "0 - 15.00",
      "ref_min": 0,
      "ref_max": 15,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -1134,7 +1134,7 @@
      "ref": "4.3 - 6.1 [NGSP]",
      "ref_min": 4.3,
      "ref_max": 6.1,
-     "s": "fora_do_otimo",
+     "s": "otimo",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -1145,7 +1145,7 @@
      "ref": "4.3 - 6.1 [NGSP]",
      "ref_min": 4.3,
      "ref_max": 6.1,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -1156,7 +1156,7 @@
      "ref": "4.3 - 6.1 [NGSP]",
      "ref_min": 4.3,
      "ref_max": 6.1,
-     "s": "otimo"
+     "s": "perfeito"
     },
     {
      "data": "2026-08-25",
@@ -1165,7 +1165,7 @@
      "ref": "4.00 - 5.70",
      "ref_min": 4,
      "ref_max": 5.7,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -1185,7 +1185,7 @@
      "ref": "Sem intervalo",
      "ref_min": null,
      "ref_max": null,
-     "s": "fora_do_otimo",
+     "s": "otimo",
      "ref_en": "No range",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
@@ -1197,7 +1197,7 @@
      "ref": "Sem intervalo",
      "ref_min": null,
      "ref_max": null,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "No range",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
@@ -1209,7 +1209,7 @@
      "ref": "Sem intervalo",
      "ref_min": null,
      "ref_max": null,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "No range"
     },
     {
@@ -1219,7 +1219,7 @@
      "ref": "68.00 - 114.00",
      "ref_min": 68,
      "ref_max": 114,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -1239,7 +1239,7 @@
      "ref": "65.00 - 100.00",
      "ref_min": 65,
      "ref_max": 100,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -1259,7 +1259,7 @@
      "ref": "205.00 - 285.00",
      "ref_min": 205,
      "ref_max": 285,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -1279,7 +1279,7 @@
      "ref": "0 - 2.90",
      "ref_min": 0,
      "ref_max": 2.9,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -1299,7 +1299,7 @@
      "ref": "0 - 12.00",
      "ref_min": 0,
      "ref_max": 12,
-     "s": "fora_do_otimo"
+     "s": "otimo"
     }
    ]
   },
@@ -1319,7 +1319,7 @@
      "ref": "0.80 - 3.85",
      "ref_min": 0.8,
      "ref_max": 3.85,
-     "s": "fora_do_otimo"
+     "s": "otimo"
     }
    ]
   },
@@ -1360,7 +1360,7 @@
      "ref": "Sem intervalo no relatório (scorecard p.2)",
      "ref_min": null,
      "ref_max": null,
-     "s": "fora_do_otimo",
+     "s": "otimo",
      "ref_en": "No range in the report (scorecard p.2)"
     }
    ]
@@ -1381,7 +1381,7 @@
      "ref": "15 - 85",
      "ref_min": 15,
      "ref_max": 85,
-     "s": "fora_do_otimo",
+     "s": "otimo",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -1392,7 +1392,7 @@
      "ref": "15 - 85",
      "ref_min": 15,
      "ref_max": 85,
-     "s": "fora_do_otimo",
+     "s": "otimo",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -1403,7 +1403,7 @@
      "ref": "15 - 85",
      "ref_min": 15,
      "ref_max": 85,
-     "s": "fora_do_otimo"
+     "s": "otimo"
     },
     {
      "data": "2026-08-25",
@@ -1432,7 +1432,7 @@
      "ref": "36.00 - 130.00",
      "ref_min": 36,
      "ref_max": 130,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -1452,7 +1452,7 @@
      "ref": "0.20 - 1.20",
      "ref_min": 0.2,
      "ref_max": 1.2,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -1492,7 +1492,7 @@
      "ref": "0.20 - 1.20",
      "ref_min": 0.2,
      "ref_max": 1.2,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -1512,7 +1512,7 @@
      "ref": "6.10 - 8.10",
      "ref_min": 6.1,
      "ref_max": 8.1,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -1532,7 +1532,7 @@
      "ref": "3.60 - 5.10",
      "ref_min": 3.6,
      "ref_max": 5.1,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -1552,7 +1552,7 @@
      "ref": "1.90 - 3.70",
      "ref_min": 1.9,
      "ref_max": 3.7,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -1594,7 +1594,7 @@
      "ref": "15 - 37",
      "ref_min": 15,
      "ref_max": 37,
-     "s": "fora_do_otimo"
+     "s": "otimo"
     },
     {
      "data": "2026-08-25",
@@ -1634,7 +1634,7 @@
      "ref": "16 - 63",
      "ref_min": 16,
      "ref_max": 63,
-     "s": "fora_do_otimo",
+     "s": "otimo",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -1645,7 +1645,7 @@
      "ref": "16 - 63",
      "ref_min": 16,
      "ref_max": 63,
-     "s": "fora_do_otimo"
+     "s": "otimo"
     },
     {
      "data": "2026-08-25",
@@ -1674,7 +1674,7 @@
      "ref": "1.00 - 2.50",
      "ref_min": 1,
      "ref_max": 2.5,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -1705,7 +1705,7 @@
      "ref": "85 - 227",
      "ref_min": 85,
      "ref_max": 227,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Alvo nesta data: 85–227 (relativo ao intervalo deste boletim).",
      "nota_en": "Target on this date: 85–227 (relative to this report's range)."
     },
@@ -1716,7 +1716,7 @@
      "ref": "100.00 - 220.00",
      "ref_min": 100,
      "ref_max": 220,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -1739,7 +1739,7 @@
      "ref": "< -1.455 = F0-F2 (sem fibrose avançada)",
      "ref_min": null,
      "ref_max": -1.455,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "< -1.455 = F0-F2 (no advanced fibrosis)"
     }
    ]
@@ -1764,7 +1764,7 @@
      "ref": "< 115 (risco baixo/moderado); < 100 elevado; < 70 muito elevado",
      "ref_min": null,
      "ref_max": 115,
-     "s": "fora_do_otimo",
+     "s": "otimo",
      "ref_en": "< 115 (low/moderate risk); < 100 high; < 70 very high",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
@@ -1776,7 +1776,7 @@
      "ref": "< 115 (risco baixo/moderado); < 100 elevado; < 70 muito elevado",
      "ref_min": null,
      "ref_max": 115,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "< 115 (low/moderate risk); < 100 high; < 70 very high",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
@@ -1788,7 +1788,7 @@
      "ref": "< 115 (risco baixo/moderado); < 100 elevado; < 70 muito elevado",
      "ref_min": null,
      "ref_max": 115,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "< 115 (low/moderate risk); < 100 high; < 70 very high"
     },
     {
@@ -1798,7 +1798,7 @@
      "ref": "0 - 130.00",
      "ref_min": 0,
      "ref_max": 130,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -1830,7 +1830,7 @@
      "ref": "< 190 (doença coronária: < 175)",
      "ref_min": null,
      "ref_max": 190,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "< 190 (coronary disease: < 175)",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
@@ -1842,7 +1842,7 @@
      "ref": "< 190 (doença coronária: < 175)",
      "ref_min": null,
      "ref_max": 190,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "< 190 (coronary disease: < 175)"
     },
     {
@@ -1852,7 +1852,7 @@
      "ref": "0 - 180.00",
      "ref_min": 0,
      "ref_max": 180,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -1872,7 +1872,7 @@
      "ref": "35 - 55",
      "ref_min": 35,
      "ref_max": 55,
-     "s": "fora_do_otimo",
+     "s": "otimo",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -1883,7 +1883,7 @@
      "ref": "35 - 55",
      "ref_min": 35,
      "ref_max": 55,
-     "s": "fora_do_otimo",
+     "s": "otimo",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -1894,7 +1894,7 @@
      "ref": "35 - 55",
      "ref_min": 35,
      "ref_max": 55,
-     "s": "aceitavel"
+     "s": "otimo"
     },
     {
      "data": "2026-08-25",
@@ -1903,7 +1903,7 @@
      "ref": "40.00 - 90.00",
      "ref_min": 40,
      "ref_max": 90,
-     "s": "fora_do_otimo"
+     "s": "otimo"
     }
    ]
   },
@@ -1923,7 +1923,7 @@
      "ref": "0 - 130.00",
      "ref_min": 0,
      "ref_max": 130,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -1954,7 +1954,7 @@
      "ref": "< 150",
      "ref_min": null,
      "ref_max": 150,
-     "s": "fora_do_otimo",
+     "s": "otimo",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -1965,7 +1965,7 @@
      "ref": "< 150",
      "ref_min": null,
      "ref_max": 150,
-     "s": "fora_do_otimo"
+     "s": "otimo"
     },
     {
      "data": "2026-08-25",
@@ -1974,7 +1974,7 @@
      "ref": "0 - 150.00",
      "ref_min": 0,
      "ref_max": 150,
-     "s": "fora_do_otimo"
+     "s": "otimo"
     }
    ]
   },
@@ -1994,7 +1994,7 @@
      "ref": "0 - 30.00",
      "ref_min": 0,
      "ref_max": 30,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2014,7 +2014,7 @@
      "ref": "1.00 - 4.90",
      "ref_min": 1,
      "ref_max": 4.9,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2034,7 +2034,7 @@
      "ref": "0 - 5.00",
      "ref_min": 0,
      "ref_max": 5,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2054,7 +2054,7 @@
      "ref": "0 - 30.00",
      "ref_min": 0,
      "ref_max": 30,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2074,7 +2074,7 @@
      "ref": "115.00 - 178.00",
      "ref_min": 115,
      "ref_max": 178,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2098,7 +2098,7 @@
      "ref": "80.0 - 155.0 (nefelometria)",
      "ref_min": 80,
      "ref_max": 155,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "80.0 - 155.0 (nephelometry)",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
@@ -2110,7 +2110,7 @@
      "ref": "80.0 - 155.0 (nefelometria)",
      "ref_min": 80,
      "ref_max": 155,
-     "s": "aceitavel",
+     "s": "otimo",
      "ref_en": "80.0 - 155.0 (nephelometry)"
     },
     {
@@ -2120,7 +2120,7 @@
      "ref": "0 - 120.00",
      "ref_min": 0,
      "ref_max": 120,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2140,7 +2140,7 @@
      "ref": "0 - 1.00",
      "ref_min": 0,
      "ref_max": 1,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2160,7 +2160,7 @@
      "ref": "0 - 0.95",
      "ref_min": 0,
      "ref_max": 0.95,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2220,7 +2220,7 @@
      "ref": "0 - 200.00",
      "ref_min": 0,
      "ref_max": 200,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2240,7 +2240,7 @@
      "ref": "8.5 - 10.1 (Calcémia)",
      "ref_min": 8.5,
      "ref_max": 10.1,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "8.5 - 10.1 (serum calcium)",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
@@ -2252,7 +2252,7 @@
      "ref": "8.5 - 10.1 (Calcémia)",
      "ref_min": 8.5,
      "ref_max": 10.1,
-     "s": "aceitavel",
+     "s": "otimo",
      "ref_en": "8.5 - 10.1 (serum calcium)"
     },
     {
@@ -2262,7 +2262,7 @@
      "ref": "8.60 - 10.40",
      "ref_min": 8.6,
      "ref_max": 10.4,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2294,7 +2294,7 @@
      "ref": "3.5 - 7.2 (Uricémia)",
      "ref_min": 3.5,
      "ref_max": 7.2,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "3.5 - 7.2 (serum uric acid)",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
@@ -2306,7 +2306,7 @@
      "ref": "3.5 - 7.2 (Uricémia)",
      "ref_min": 3.5,
      "ref_max": 7.2,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "3.5 - 7.2 (serum uric acid)"
     },
     {
@@ -2316,7 +2316,7 @@
      "ref": "4.00 - 8.00",
      "ref_min": 4,
      "ref_max": 8,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2336,7 +2336,7 @@
      "ref": "136.0 - 145.0",
      "ref_min": 136,
      "ref_max": 145,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -2347,7 +2347,7 @@
      "ref": "136.0 - 145.0",
      "ref_min": 136,
      "ref_max": 145,
-     "s": "otimo"
+     "s": "perfeito"
     },
     {
      "data": "2026-08-25",
@@ -2356,7 +2356,7 @@
      "ref": "135.00 - 146.00",
      "ref_min": 135,
      "ref_max": 146,
-     "s": "aceitavel"
+     "s": "otimo"
     }
    ]
   },
@@ -2376,7 +2376,7 @@
      "ref": "3.5 - 5.1",
      "ref_min": 3.5,
      "ref_max": 5.1,
-     "s": "otimo"
+     "s": "perfeito"
     },
     {
      "data": "2026-08-25",
@@ -2385,7 +2385,7 @@
      "ref": "3.50 - 5.30",
      "ref_min": 3.5,
      "ref_max": 5.3,
-     "s": "aceitavel"
+     "s": "otimo"
     }
    ]
   },
@@ -2405,7 +2405,7 @@
      "ref": "98.0 - 107.0",
      "ref_min": 98,
      "ref_max": 107,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -2416,7 +2416,7 @@
      "ref": "98.0 - 107.0",
      "ref_min": 98,
      "ref_max": 107,
-     "s": "aceitavel"
+     "s": "otimo"
     },
     {
      "data": "2026-08-25",
@@ -2425,7 +2425,7 @@
      "ref": "98.00 - 110.00",
      "ref_min": 98,
      "ref_max": 110,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2445,7 +2445,7 @@
      "ref": "7.00 - 25.00",
      "ref_min": 7,
      "ref_max": 25,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2465,7 +2465,7 @@
      "ref": "0.70 - 1.30 (Jaffé)",
      "ref_min": 0.7,
      "ref_max": 1.3,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim). Alvo nesta data: 0.7–1.3 (relativo ao intervalo deste boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range). Target on this date: 0.7–1.3 (relative to this report's range)."
     },
@@ -2476,7 +2476,7 @@
      "ref": "0.70 - 1.30 (Jaffé)",
      "ref_min": 0.7,
      "ref_max": 1.3,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Alvo nesta data: 0.7–1.3 (relativo ao intervalo deste boletim).",
      "nota_en": "Target on this date: 0.7–1.3 (relative to this report's range)."
     },
@@ -2487,7 +2487,7 @@
      "ref": "0.60 - 1.20",
      "ref_min": 0.6,
      "ref_max": 1.2,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2527,7 +2527,7 @@
      "ref": "0.62 - 1.16",
      "ref_min": 0.62,
      "ref_max": 1.16,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2547,7 +2547,7 @@
      "ref": ">= 60 (CKD-EPI 2009, creatinina)",
      "ref_min": 60,
      "ref_max": null,
-     "s": "aceitavel",
+     "s": "otimo",
      "ref_en": ">= 60 (CKD-EPI 2009, creatinine)"
     },
     {
@@ -2557,7 +2557,7 @@
      "ref": "90.00 - 150.00",
      "ref_min": 90,
      "ref_max": 150,
-     "s": "aceitavel"
+     "s": "otimo"
     }
    ]
   },
@@ -2577,7 +2577,7 @@
      "ref": "250.00 - 425.00",
      "ref_min": 250,
      "ref_max": 425,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2597,7 +2597,7 @@
      "ref": "50.00 - 180.00",
      "ref_min": 50,
      "ref_max": 180,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2617,7 +2617,7 @@
      "ref": "20.00 - 48.00",
      "ref_min": 20,
      "ref_max": 48,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2662,7 +2662,7 @@
      "ref": "76.00 - 181.00",
      "ref_min": 76,
      "ref_max": 181,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2682,7 +2682,7 @@
      "ref": "4.90 - 10.50",
      "ref_min": 4.9,
      "ref_max": 10.5,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2702,7 +2702,7 @@
      "ref": "0.350 - 5.500",
      "ref_min": 0.35,
      "ref_max": 5.5,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -2713,7 +2713,7 @@
      "ref": "0.350 - 5.500",
      "ref_min": 0.35,
      "ref_max": 5.5,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -2724,7 +2724,7 @@
      "ref": "0.350 - 5.500",
      "ref_min": 0.35,
      "ref_max": 5.5,
-     "s": "otimo"
+     "s": "perfeito"
     },
     {
      "data": "2026-08-25",
@@ -2733,7 +2733,7 @@
      "ref": "0.40 - 4.50",
      "ref_min": 0.4,
      "ref_max": 4.5,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2753,7 +2753,7 @@
      "ref": "2.30 - 4.20",
      "ref_min": 2.3,
      "ref_max": 4.2,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -2764,7 +2764,7 @@
      "ref": "2.30 - 4.20",
      "ref_min": 2.3,
      "ref_max": 4.2,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -2775,7 +2775,7 @@
      "ref": "2.30 - 4.20",
      "ref_min": 2.3,
      "ref_max": 4.2,
-     "s": "otimo"
+     "s": "perfeito"
     },
     {
      "data": "2026-08-25",
@@ -2784,7 +2784,7 @@
      "ref": "2.30 - 4.20",
      "ref_min": 2.3,
      "ref_max": 4.2,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2804,7 +2804,7 @@
      "ref": "0.80 - 1.76",
      "ref_min": 0.8,
      "ref_max": 1.76,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -2826,7 +2826,7 @@
      "ref": "0.80 - 1.76",
      "ref_min": 0.8,
      "ref_max": 1.76,
-     "s": "aceitavel"
+     "s": "otimo"
     },
     {
      "data": "2026-08-25",
@@ -2835,7 +2835,7 @@
      "ref": "0.80 - 1.80",
      "ref_min": 0.8,
      "ref_max": 1.8,
-     "s": "aceitavel"
+     "s": "otimo"
     }
    ]
   },
@@ -2855,7 +2855,7 @@
      "ref": "0 - 1.00",
      "ref_min": 0,
      "ref_max": 1,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2875,7 +2875,7 @@
      "ref": "21.00 - 101.00",
      "ref_min": 21,
      "ref_max": 101,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2895,7 +2895,7 @@
      "ref": "7.00 - 60.00",
      "ref_min": 7,
      "ref_max": 60,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -2915,7 +2915,7 @@
      "ref": "380.00 - 980.00",
      "ref_min": 380,
      "ref_max": 980,
-     "s": "fora_do_otimo"
+     "s": "otimo"
     }
    ]
   },
@@ -2935,7 +2935,7 @@
      "ref": "30.00 - 100.00",
      "ref_min": 30,
      "ref_max": 100,
-     "s": "aceitavel"
+     "s": "otimo"
     }
    ]
   },
@@ -2955,7 +2955,7 @@
      "ref": "Sem intervalo próprio; o relatório aplicou 20.00 - 100.00 (intervalo da vitamina D total) e sinalizou como 'crítico', sem validade",
      "ref_min": null,
      "ref_max": null,
-     "s": "otimo",
+     "s": "sem_alvo",
      "nota": "Sem intervalo próprio.",
      "ref_en": "No dedicated range; the report applied 20.00 - 100.00 (total vitamin D range) and flagged it as 'critical', which is not valid",
      "nota_en": "No dedicated range."
@@ -2978,7 +2978,7 @@
      "ref": "Suficiência 30 - 100 (Deficiência <10; Insuficiência 10-30; Toxicidade >100)",
      "ref_min": 30,
      "ref_max": 100,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "Sufficiency 30 - 100 (Deficiency <10; Insufficiency 10-30; Toxicity >100)",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
@@ -2990,7 +2990,7 @@
      "ref": "Suficiência 30 - 100 (Deficiência <10; Insuficiência 10-30; Toxicidade >100)",
      "ref_min": 30,
      "ref_max": 100,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "Sufficiency 30 - 100 (Deficiency <10; Insufficiency 10-30; Toxicity >100)"
     },
     {
@@ -3000,7 +3000,7 @@
      "ref": "20.00 - 100.00",
      "ref_min": 20,
      "ref_max": 100,
-     "s": "aceitavel"
+     "s": "otimo"
     }
    ]
   },
@@ -3020,7 +3020,7 @@
      "ref": "5900.00 - 19400.00",
      "ref_min": 5900,
      "ref_max": 19400,
-     "s": "fora_do_otimo",
+     "s": "otimo",
      "nota": "Ajustada aos lípidos ≈ 3,9 mg/g, normal (derivado).",
      "nota_en": "Lipid-adjusted ≈ 3.9 mg/g, normal (derived)."
     }
@@ -3042,7 +3042,7 @@
      "ref": "0.13 - 1.50",
      "ref_min": 0.13,
      "ref_max": 1.5,
-     "s": "aceitavel"
+     "s": "otimo"
     }
    ]
   },
@@ -3102,7 +3102,7 @@
      "ref": "0 - 5.00",
      "ref_min": 0,
      "ref_max": 5,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -3122,7 +3122,7 @@
      "ref": "12.90 - 759.33",
      "ref_min": 12.9,
      "ref_max": 759.33,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -3162,7 +3162,7 @@
      "ref": "0.22 - 3.00",
      "ref_min": 0.22,
      "ref_max": 3,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -3182,7 +3182,7 @@
      "ref": "0.20 - 20.00",
      "ref_min": 0.2,
      "ref_max": 20,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Discordante do folato sérico 9,1 ng/mL.",
      "nota_en": "Discordant with serum folate 9.1 ng/mL."
     }
@@ -3204,7 +3204,7 @@
      "ref": "200.00 - 1100.00",
      "ref_min": 200,
      "ref_max": 1100,
-     "s": "fora_do_otimo"
+     "s": "otimo"
     }
    ]
   },
@@ -3224,7 +3224,7 @@
      "ref": "5.41 - 20.00",
      "ref_min": 5.41,
      "ref_max": 20,
-     "s": "fora_do_otimo"
+     "s": "otimo"
     }
    ]
   },
@@ -3244,7 +3244,7 @@
      "ref": "0 - 0.90 (negativo)",
      "ref_min": 0,
      "ref_max": 0.9,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "0 - 0.90 (negative)"
     }
    ]
@@ -3265,7 +3265,7 @@
      "ref": "0 - 0.90 (>0.90 = positivo)",
      "ref_min": 0,
      "ref_max": 0.9,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "0 - 0.90 (>0.90 = positive)"
     }
    ]
@@ -3286,7 +3286,7 @@
      "ref": "0 - 1.10 (negativo)",
      "ref_min": 0,
      "ref_max": 1.1,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "0 - 1.10 (negative)"
     }
    ]
@@ -3307,7 +3307,7 @@
      "ref": "0 - 1.00 (negativo)",
      "ref_min": 0,
      "ref_max": 1,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "0 - 1.00 (negative)"
     }
    ]
@@ -3328,7 +3328,7 @@
      "ref": "0 - 0.90 (negativo)",
      "ref_min": 0,
      "ref_max": 0.9,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "0 - 0.90 (negative)"
     }
    ]
@@ -3349,7 +3349,7 @@
      "ref": "0 - 9.00 (negativo)",
      "ref_min": 0,
      "ref_max": 9,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "0 - 9.00 (negative)"
     }
    ]
@@ -3370,7 +3370,7 @@
      "ref": "0 - 5.99 (negativo)",
      "ref_min": 0,
      "ref_max": 5.99,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "0 - 5.99 (negative)"
     }
    ]
@@ -3391,7 +3391,7 @@
      "ref": "0 - 0.90 (negativo)",
      "ref_min": 0,
      "ref_max": 0.9,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "0 - 0.90 (negative)"
     }
    ]
@@ -3412,7 +3412,7 @@
      "ref": "0 - 1.00 (negativo)",
      "ref_min": 0,
      "ref_max": 1,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "0 - 1.00 (negative)"
     }
    ]
@@ -3433,7 +3433,7 @@
      "ref": "0 - 20.00 (negativo)",
      "ref_min": 0,
      "ref_max": 20,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "0 - 20.00 (negative)"
     }
    ]
@@ -3454,7 +3454,7 @@
      "ref": "0 - 23.00",
      "ref_min": 0,
      "ref_max": 23,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -3474,7 +3474,7 @@
      "ref": "0 - 100.00",
      "ref_min": 0,
      "ref_max": 100,
-     "s": "fora_do_otimo"
+     "s": "otimo"
     }
    ]
   },
@@ -3494,7 +3494,7 @@
      "ref": "0 - 5.00",
      "ref_min": 0,
      "ref_max": 5,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -3514,7 +3514,7 @@
      "ref": "0 - 10.00",
      "ref_min": 0,
      "ref_max": 10,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -3534,7 +3534,7 @@
      "ref": "0 - 1.40",
      "ref_min": 0,
      "ref_max": 1.4,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -3554,7 +3554,7 @@
      "ref": "0 - 10.00",
      "ref_min": 0,
      "ref_max": 10,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -3574,7 +3574,7 @@
      "ref": "0 - 10.00",
      "ref_min": 0,
      "ref_max": 10,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -3594,7 +3594,7 @@
      "ref": "0 - 5.00",
      "ref_min": 0,
      "ref_max": 5,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -3614,7 +3614,7 @@
      "ref": "63.00 - 160.00",
      "ref_min": 63,
      "ref_max": 160,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -3634,7 +3634,7 @@
      "ref": "0 - 30.00",
      "ref_min": 0,
      "ref_max": 30,
-     "s": "fora_do_otimo"
+     "s": "otimo"
     }
    ]
   },
@@ -3674,7 +3674,7 @@
      "ref": "0 - 1.00",
      "ref_min": 0,
      "ref_max": 1,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -3694,7 +3694,7 @@
      "ref": "0 - 0.50",
      "ref_min": 0,
      "ref_max": 0.5,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -3714,7 +3714,7 @@
      "ref": "4.20 - 16.50",
      "ref_min": 4.2,
      "ref_max": 16.5,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -3734,7 +3734,7 @@
      "ref": "0 - 3.30",
      "ref_min": 0,
      "ref_max": 3.3,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -3754,7 +3754,7 @@
      "ref": "0 - 11.00",
      "ref_min": 0,
      "ref_max": 11,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -3794,7 +3794,7 @@
      "ref": "0 - 5.00",
      "ref_min": 0,
      "ref_max": 5,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -3817,7 +3817,7 @@
      "ref": "10.00 - 45.00",
      "ref_min": 10,
      "ref_max": 45,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Valor baixo sem relevância.",
      "nota_en": "Low value of no relevance."
     }
@@ -3839,7 +3839,7 @@
      "ref": "0 - 5.00",
      "ref_min": 0,
      "ref_max": 5,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -3859,7 +3859,7 @@
      "ref": "0 - 1.00",
      "ref_min": 0,
      "ref_max": 1,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -3879,7 +3879,7 @@
      "ref": "0 - 2.00",
      "ref_min": 0,
      "ref_max": 2,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -3899,7 +3899,7 @@
      "ref": "0 - 40.00",
      "ref_min": 0,
      "ref_max": 40,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -3919,7 +3919,7 @@
      "ref": "0 - 25.00",
      "ref_min": 0,
      "ref_max": 25,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -3939,7 +3939,7 @@
      "ref": "0 - 200.00",
      "ref_min": 0,
      "ref_max": 200,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -3959,7 +3959,7 @@
      "ref": "0 - 14.00",
      "ref_min": 0,
      "ref_max": 14,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -3991,7 +3991,7 @@
      "ref": "42.00 - 196.00",
      "ref_min": 42,
      "ref_max": 196,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4011,7 +4011,7 @@
      "ref": "3.00 - 30.00",
      "ref_min": 3,
      "ref_max": 30,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4031,7 +4031,7 @@
      "ref": "40.00 - 190.00",
      "ref_min": 40,
      "ref_max": 190,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4051,7 +4051,7 @@
      "ref": "5.27 - 22.45 (basal; hora de colheita não indicada)",
      "ref_min": 5.27,
      "ref_max": 22.45,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "5.27 - 22.45 (baseline; collection time not stated)",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim). Alvo nesta data: 5.27–22.45 (relativo ao intervalo deste boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range). Target on this date: 5.27–22.45 (relative to this report's range)."
@@ -4063,7 +4063,7 @@
      "ref": "5.27 - 22.45 (basal; hora de colheita não indicada)",
      "ref_min": 5.27,
      "ref_max": 22.45,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "5.27 - 22.45 (baseline; collection time not stated)",
      "nota": "Alvo nesta data: 5.27–22.45 (relativo ao intervalo deste boletim).",
      "nota_en": "Target on this date: 5.27–22.45 (relative to this report's range)."
@@ -4075,7 +4075,7 @@
      "ref": "6.20 - 19.40 (hora de colheita não indicada)",
      "ref_min": 6.2,
      "ref_max": 19.4,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Hora da colheita não indicada.",
      "ref_en": "6.20 - 19.40 (collection time not stated)",
      "nota_en": "Collection time not stated."
@@ -4098,7 +4098,7 @@
      "ref": "53.00 - 1560.00",
      "ref_min": 53,
      "ref_max": 1560,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4118,7 +4118,7 @@
      "ref": "10.00 - 79.00",
      "ref_min": 10,
      "ref_max": 79,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4195,7 +4195,7 @@
      "ref": "106.00 - 464.00",
      "ref_min": 106,
      "ref_max": 464,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4215,7 +4215,7 @@
      "ref": "< 32.0",
      "ref_min": null,
      "ref_max": 32,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -4266,7 +4266,7 @@
      "ref": "4.40 - 46.10",
      "ref_min": 4.4,
      "ref_max": 46.1,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4286,7 +4286,7 @@
      "ref": "0 - 1.40",
      "ref_min": 0,
      "ref_max": 1.4,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4306,7 +4306,7 @@
      "ref": "241.0 - 827.0",
      "ref_min": 241,
      "ref_max": 827,
-     "s": "fora_do_otimo"
+     "s": "otimo"
     },
     {
      "data": "2026-08-25",
@@ -4315,7 +4315,7 @@
      "ref": "250.00 - 1110.00",
      "ref_min": 250,
      "ref_max": 1110,
-     "s": "aceitavel"
+     "s": "otimo"
     }
    ]
   },
@@ -4335,7 +4335,7 @@
      "ref": "4.81 - 22.42 (quimioluminescência; novos valores de referência)",
      "ref_min": 4.81,
      "ref_max": 22.42,
-     "s": "aceitavel",
+     "s": "otimo",
      "ref_en": "4.81 - 22.42 (chemiluminescence; new reference values)",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim). Alvo nesta data: 13.62–22.42 (relativo ao intervalo deste boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range). Target on this date: 13.62–22.42 (relative to this report's range)."
@@ -4359,7 +4359,7 @@
      "ref": "4.81 - 22.42 (quimioluminescência; novos valores de referência)",
      "ref_min": 4.81,
      "ref_max": 22.42,
-     "s": "fora_do_otimo",
+     "s": "otimo",
      "ref_en": "4.81 - 22.42 (chemiluminescence; new reference values)",
      "nota": "Alvo nesta data: 13.62–22.42 (relativo ao intervalo deste boletim).",
      "nota_en": "Target on this date: 13.62–22.42 (relative to this report's range)."
@@ -4371,7 +4371,7 @@
      "ref": "8.70 - 25.10",
      "ref_min": 8.7,
      "ref_max": 25.1,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4391,7 +4391,7 @@
      "ref": "11.54 - 54.49",
      "ref_min": 11.54,
      "ref_max": 54.49,
-     "s": "otimo"
+     "s": "perfeito"
     },
     {
      "data": "2026-08-25",
@@ -4400,7 +4400,7 @@
      "ref": "10.00 - 50.00",
      "ref_min": 10,
      "ref_max": 50,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4420,7 +4420,7 @@
      "ref": "0 - 114.00",
      "ref_min": 0,
      "ref_max": 114,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4440,7 +4440,7 @@
      "ref": "2.5 - 4.9 (Fosfatémia)",
      "ref_min": 2.5,
      "ref_max": 4.9,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "2.5 - 4.9 (serum phosphate)"
     },
     {
@@ -4450,7 +4450,7 @@
      "ref": "2.50 - 4.50",
      "ref_min": 2.5,
      "ref_max": 4.5,
-     "s": "aceitavel"
+     "s": "otimo"
     }
    ]
   },
@@ -4510,7 +4510,7 @@
      "ref": "1.50 - 2.50",
      "ref_min": 1.5,
      "ref_max": 2.5,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4530,7 +4530,7 @@
      "ref": "0 - 6.10",
      "ref_min": 0,
      "ref_max": 6.1,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4550,7 +4550,7 @@
      "ref": "0 - 5.00",
      "ref_min": 0,
      "ref_max": 5,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4570,7 +4570,7 @@
      "ref": "0 - 34.00",
      "ref_min": 0,
      "ref_max": 34,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4590,7 +4590,7 @@
      "ref": "0 - 5.00",
      "ref_min": 0,
      "ref_max": 5,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4610,7 +4610,7 @@
      "ref": "0 - 4.00",
      "ref_min": 0,
      "ref_max": 4,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4630,7 +4630,7 @@
      "ref": "0 - 0.50",
      "ref_min": 0,
      "ref_max": 0.5,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4650,7 +4650,7 @@
      "ref": "20.00 - 320.00",
      "ref_min": 20,
      "ref_max": 320,
-     "s": "aceitavel"
+     "s": "otimo"
     }
    ]
   },
@@ -4692,7 +4692,7 @@
      "ref": "0 - 20.00",
      "ref_min": 0,
      "ref_max": 20,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4712,7 +4712,7 @@
      "ref": "1.00 - 1.03",
      "ref_min": 1,
      "ref_max": 1.03,
-     "s": "aceitavel"
+     "s": "otimo"
     }
    ]
   },
@@ -4732,7 +4732,7 @@
      "ref": "0.20 - 1.00",
      "ref_min": 0.2,
      "ref_max": 1,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4752,7 +4752,7 @@
      "ref": "0 - 3.00",
      "ref_min": 0,
      "ref_max": 3,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4772,7 +4772,7 @@
      "ref": "5.00 - 8.00",
      "ref_min": 5,
      "ref_max": 8,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4792,7 +4792,7 @@
      "ref": "CLEAR",
      "ref_min": null,
      "ref_max": null,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4812,7 +4812,7 @@
      "ref": "ABSENT",
      "ref_min": null,
      "ref_max": null,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4832,7 +4832,7 @@
      "ref": "ABSENT",
      "ref_min": null,
      "ref_max": null,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4852,7 +4852,7 @@
      "ref": "NEGATIVE",
      "ref_min": null,
      "ref_max": null,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4872,7 +4872,7 @@
      "ref": "ABSENT",
      "ref_min": null,
      "ref_max": null,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4892,7 +4892,7 @@
      "ref": "NEGATIVE",
      "ref_min": null,
      "ref_max": null,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4912,7 +4912,7 @@
      "ref": "ABSENT",
      "ref_min": null,
      "ref_max": null,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4932,7 +4932,7 @@
      "ref": "CLEAR, PALE YELLOW",
      "ref_min": null,
      "ref_max": null,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4952,7 +4952,7 @@
      "ref": "ABSENT",
      "ref_min": null,
      "ref_max": null,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -4992,7 +4992,7 @@
      "ref": "NEGATIVE",
      "ref_min": null,
      "ref_max": null,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -5012,7 +5012,7 @@
      "ref": "NEGATIVE",
      "ref_min": null,
      "ref_max": null,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -5032,7 +5032,7 @@
      "ref": "ABSENT",
      "ref_min": null,
      "ref_max": null,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -5052,7 +5052,7 @@
      "ref": "ABSENT",
      "ref_min": null,
      "ref_max": null,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -5512,7 +5512,7 @@
      "ref": "136 - 309",
      "ref_min": 136,
      "ref_max": 309,
-     "s": "aceitavel"
+     "s": "otimo"
     }
    ]
   },
@@ -5532,7 +5532,7 @@
      "ref": "85 - 231",
      "ref_min": 85,
      "ref_max": 231,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -5574,7 +5574,7 @@
      "ref": "29 - 77",
      "ref_min": 29,
      "ref_max": 77,
-     "s": "fora_do_otimo"
+     "s": "otimo"
     }
    ]
   },
@@ -5594,7 +5594,7 @@
      "ref": "31 - 90",
      "ref_min": 31,
      "ref_max": 90,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -5614,7 +5614,7 @@
      "ref": "< 28",
      "ref_min": null,
      "ref_max": 28,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -5634,7 +5634,7 @@
      "ref": "38 - 130",
      "ref_min": 38,
      "ref_max": 130,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -5654,7 +5654,7 @@
      "ref": "35 - 80",
      "ref_min": 35,
      "ref_max": 80,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -5674,7 +5674,7 @@
      "ref": "97 - 368",
      "ref_min": 97,
      "ref_max": 368,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -5694,7 +5694,7 @@
      "ref": "< 5",
      "ref_min": null,
      "ref_max": 5,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -5714,7 +5714,7 @@
      "ref": "63 - 187",
      "ref_min": 63,
      "ref_max": 187,
-     "s": "fora_do_otimo"
+     "s": "otimo"
     }
    ]
   },
@@ -5734,7 +5734,7 @@
      "ref": "< 2",
      "ref_min": null,
      "ref_max": 2,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -5754,7 +5754,7 @@
      "ref": "4 - 29",
      "ref_min": 4,
      "ref_max": 29,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -5774,7 +5774,7 @@
      "ref": "36 - 107",
      "ref_min": 36,
      "ref_max": 107,
-     "s": "fora_do_otimo"
+     "s": "otimo"
     }
    ]
   },
@@ -5794,7 +5794,7 @@
      "ref": "68 - 183",
      "ref_min": 68,
      "ref_max": 183,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -5814,7 +5814,7 @@
      "ref": "103 - 255",
      "ref_min": 103,
      "ref_max": 255,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -5834,7 +5834,7 @@
      "ref": "4 - 44",
      "ref_min": 4,
      "ref_max": 44,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -5854,7 +5854,7 @@
      "ref": "3 - 95",
      "ref_min": 3,
      "ref_max": 95,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -5874,7 +5874,7 @@
      "ref": "< 2",
      "ref_min": null,
      "ref_max": 2,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -5894,7 +5894,7 @@
      "ref": "371 - 957",
      "ref_min": 371,
      "ref_max": 957,
-     "s": "fora_do_otimo"
+     "s": "otimo"
     }
    ]
   },
@@ -5914,7 +5914,7 @@
      "ref": "13 - 113",
      "ref_min": 13,
      "ref_max": 113,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -5934,7 +5934,7 @@
      "ref": "126 - 490",
      "ref_min": 126,
      "ref_max": 490,
-     "s": "fora_do_otimo"
+     "s": "otimo"
     }
    ]
   },
@@ -5954,7 +5954,7 @@
      "ref": "39 - 123",
      "ref_min": 39,
      "ref_max": 123,
-     "s": "fora_do_otimo"
+     "s": "otimo"
     }
    ]
   },
@@ -5974,7 +5974,7 @@
      "ref": "37 - 92",
      "ref_min": 37,
      "ref_max": 92,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -5994,7 +5994,7 @@
      "ref": "< 7",
      "ref_min": null,
      "ref_max": 7,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -6014,7 +6014,7 @@
      "ref": "< 5",
      "ref_min": null,
      "ref_max": 5,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -6034,7 +6034,7 @@
      "ref": "< 29",
      "ref_min": null,
      "ref_max": 29,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -6054,7 +6054,7 @@
      "ref": "17 - 46",
      "ref_min": 17,
      "ref_max": 46,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -6074,7 +6074,7 @@
      "ref": "< 5",
      "ref_min": null,
      "ref_max": 5,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -6094,7 +6094,7 @@
      "ref": "< 3",
      "ref_min": null,
      "ref_max": 3,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -6114,7 +6114,7 @@
      "ref": "9 - 37",
      "ref_min": 9,
      "ref_max": 37,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -6134,7 +6134,7 @@
      "ref": "200 - 579",
      "ref_min": 200,
      "ref_max": 579,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -6154,7 +6154,7 @@
      "ref": "< 1",
      "ref_min": null,
      "ref_max": 1,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -6174,7 +6174,7 @@
      "ref": "32 - 120",
      "ref_min": 32,
      "ref_max": 120,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -6194,7 +6194,7 @@
      "ref": "< 2",
      "ref_min": null,
      "ref_max": 2,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ]
   },
@@ -6211,7 +6211,7 @@
      "ref": "70 - 110 (Glicémia; jejum não indicado no relatório)",
      "ref_min": 70,
      "ref_max": 110,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "70 - 110 (serum glucose; fasting not stated in the report)",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
@@ -6223,7 +6223,7 @@
      "ref": "70 - 110 (Glicémia; jejum não indicado no relatório)",
      "ref_min": 70,
      "ref_max": 110,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "70 - 110 (serum glucose; fasting not stated in the report)"
     }
    ],
@@ -6243,7 +6243,7 @@
      "ref": "< 42",
      "ref_min": null,
      "ref_max": 42,
-     "s": "fora_do_otimo",
+     "s": "otimo",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -6254,7 +6254,7 @@
      "ref": "< 42",
      "ref_min": null,
      "ref_max": 42,
-     "s": "otimo",
+     "s": "perfeito",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -6265,7 +6265,7 @@
      "ref": "< 42",
      "ref_min": null,
      "ref_max": 42,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ],
    "m_en": "HbA1c (IFCC)",
@@ -6284,7 +6284,7 @@
      "ref": "0.05 - 1.00 (imunoturbidimetria reforçada com látex)",
      "ref_min": 0.05,
      "ref_max": 1,
-     "s": "aceitavel",
+     "s": "otimo",
      "ref_en": "0.05 - 1.00 (latex-enhanced immunoturbidimetry)",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
@@ -6296,7 +6296,7 @@
      "ref": "0.05 - 1.00 (imunoturbidimetria reforçada com látex)",
      "ref_min": 0.05,
      "ref_max": 1,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "0.05 - 1.00 (latex-enhanced immunoturbidimetry)",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
@@ -6308,7 +6308,7 @@
      "ref": "0.05 - 1.00 (imunoturbidimetria reforçada com látex)",
      "ref_min": 0.05,
      "ref_max": 1,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "0.05 - 1.00 (latex-enhanced immunoturbidimetry)"
     }
    ],
@@ -6328,7 +6328,7 @@
      "ref": "< 50 (Urémia; ureia, não BUN)",
      "ref_min": null,
      "ref_max": 50,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "< 50 (serum urea; urea, not BUN)",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
@@ -6340,7 +6340,7 @@
      "ref": "< 50 (Urémia; ureia, não BUN)",
      "ref_min": null,
      "ref_max": 50,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "< 50 (serum urea; urea, not BUN)"
     }
    ],
@@ -6360,7 +6360,7 @@
      "ref": "1.4 - 18.1 (homens 13-70 anos)",
      "ref_min": 1.4,
      "ref_max": 18.1,
-     "s": "otimo",
+     "s": "perfeito",
      "ref_en": "1.4 - 18.1 (men 13-70 years)"
     }
    ],
@@ -6380,7 +6380,7 @@
      "ref": "1.50 - 9.30",
      "ref_min": 1.5,
      "ref_max": 9.3,
-     "s": "otimo"
+     "s": "perfeito"
     }
    ],
    "m_en": "LH",
