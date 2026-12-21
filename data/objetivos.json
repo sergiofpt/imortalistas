@@ -1771,8 +1771,8 @@
         "en": "Lipid panel."
        },
        "otimo": {
-        "pt": "< 100 mg/dL",
-        "en": "< 100 mg/dL"
+        "pt": "< 50 mg/dL",
+        "en": "< 50 mg/dL"
        },
        "fonte": "analises.html",
        "resultado": {
@@ -1780,7 +1780,7 @@
         "unidade": "mg/dL",
         "data": "2026-08-25"
        },
-       "estado": "otimo"
+       "estado": "fora"
       },
       {
        "nome": {
@@ -1825,7 +1825,7 @@
        "estado": "otimo"
       }
      ],
-     "estado": "quase_otimo"
+     "estado": "fora"
     },
     {
      "id": "resistencia-a-insulina",

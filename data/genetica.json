@@ -1853,8 +1853,8 @@
      "longevidade-maxima-sintese-genetica"
     ],
     "analise": {
-     "pt": "Análise de 25-08-2026: HDL 41 mg/dL (abaixo do ótimo) e ApoA1 155 mg/dL; triglicéridos 68 mg/dL.",
-     "en": "Test of 25-08-2026: HDL 41 mg/dL (below optimal) and ApoA1 155 mg/dL; triglycerides 68 mg/dL."
+     "pt": "Análise de 25-08-2026: HDL 41 mg/dL (abaixo do ótimo) e ApoA1 155 mg/dL; triglicéridos 68 mg/dL (acima do ótimo).",
+     "en": "Test of 25-08-2026: HDL 41 mg/dL (below optimal) and ApoA1 155 mg/dL; triglycerides 68 mg/dL (above optimal)."
     }
    },
    {

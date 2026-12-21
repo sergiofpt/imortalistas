@@ -1932,9 +1932,9 @@
    "m_en": "Triglycerides",
    "c": "Lípidos",
    "c_en": "Lipids",
-   "alvo": "< 100",
+   "alvo": "< 50",
    "otimo_min": null,
-   "otimo_max": 100,
+   "otimo_max": 50,
    "resultados": [
     {
      "data": "2024-01-12",
@@ -1954,7 +1954,7 @@
      "ref": "< 150",
      "ref_min": null,
      "ref_max": 150,
-     "s": "aceitavel",
+     "s": "fora_do_otimo",
      "nota": "Resultado anterior citado no boletim de 21-03-2026 (referência desse boletim).",
      "nota_en": "Previous result quoted in the 21-03-2026 report (that report's reference range)."
     },
@@ -1965,7 +1965,7 @@
      "ref": "< 150",
      "ref_min": null,
      "ref_max": 150,
-     "s": "otimo"
+     "s": "fora_do_otimo"
     },
     {
      "data": "2026-08-25",
@@ -1974,7 +1974,7 @@
      "ref": "0 - 150.00",
      "ref_min": 0,
      "ref_max": 150,
-     "s": "otimo"
+     "s": "fora_do_otimo"
     }
    ]
   },
