@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-20T01:28:57Z",
+ "atualizado_em": "2026-12-21T00:40:23Z",
  "desde": "2026-10-01",
  "descarregados_desde": "2026-10-03",
  "total": {
@@ -9,7 +9,7 @@
   "visitas_90d": 87,
   "aberturas_pdf": 672,
   "visitas_hoje": 0,
-  "visitas_7d": 6,
+  "visitas_7d": 5,
   "aberturas_hoje": 0,
   "aberturas_7d": 3,
   "aberturas_30d": 31,
@@ -421,6 +421,11 @@
   },
   {
    "dia": "2026-12-20",
+   "visitas": 0,
+   "aberturas": 0
+  },
+  {
+   "dia": "2026-12-21",
    "visitas": 0,
    "aberturas": 0
   }
@@ -5967,6 +5972,11 @@
      "dia": "2026-12-20",
      "visitas": 0,
      "aberturas": 0
+    },
+    {
+     "dia": "2026-12-21",
+     "visitas": 0,
+     "aberturas": 0
     }
    ],
    "paginas": [
@@ -6719,6 +6729,11 @@
     },
     {
      "dia": "2026-12-20",
+     "visitas": 0,
+     "aberturas": 0
+    },
+    {
+     "dia": "2026-12-21",
      "visitas": 0,
      "aberturas": 0
     }
@@ -10180,7 +10195,7 @@
     "visitas_90d": 60,
     "aberturas_pdf": 646,
     "visitas_hoje": 0,
-    "visitas_7d": 6,
+    "visitas_7d": 5,
     "aberturas_hoje": 0,
     "aberturas_7d": 3,
     "aberturas_30d": 31,
@@ -10587,6 +10602,7 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ]
 }
