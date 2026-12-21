@@ -1,5 +1,5 @@
 {
- "_leia_me": "Protocolo de suplementos e medicação. Cada item tem nome, dose exacta e um parágrafo PT/EN (mecanismo, genética verificada ou via universal, e justificação da dose com análises quando existem). Não acrescentar nem remover itens.",
+ "_leia_me": "Protocolo de suplementos e medicação. Cada item tem nome, dose exacta e um texto curto PT/EN: o que faz e, quando existe, o cruzamento genético verificado. Não acrescentar nem remover itens.",
  "atualizado_em": "2026-12-21",
  "seccoes": [
   {
@@ -12,32 +12,32 @@
      "name": "Creatine",
      "dose": "5g",
      "why": {
-      "pt": "A creatina aumenta a fosfocreatina muscular e cerebral, apoiando força, massa magra e reserva energética. A massa magra genética está no percentil 27, pelo que 5 g/dia é a dose de manutenção padrão ligada ao treino de força. Não há SNP pessoal que altere esta dose; o alvo é a via universal da creatina-cinase e o perfil de massa magra.",
-      "en": "Creatine raises muscle and brain phosphocreatine, supporting strength, lean mass and energy reserve. Genetic lean mass is at percentile 27, so 5 g/day is the standard maintenance dose tied to strength training. No personal SNP changes this dose; the target is the universal creatine-kinase pathway and the lean-mass profile."
+      "pt": "Aumenta a fosfocreatina muscular e cerebral, apoiando força e massa magra. Massa magra genética no percentil 27.",
+      "en": "Raises muscle and brain phosphocreatine, supporting strength and lean mass. Genetic lean mass at percentile 27."
      }
     },
     {
      "name": "Taurine",
      "dose": "6g",
      "why": {
-      "pt": "A taurina estabiliza membranas, apoia a conjugação biliar e a função mitocondrial e cardiovascular. Não há variante pessoal de taurina em registo; o alvo é uma via universal de longevidade e o perfil metabólico. Os 6 g/dia são a dose diária listada neste protocolo, sem análise sanguínea de taurina que a recalibre.",
-      "en": "Taurine stabilises membranes and supports bile conjugation plus mitochondrial and cardiovascular function. No personal taurine variant is on record; the target is a universal longevity pathway and the metabolic profile. The 6 g/day figure is the daily dose listed in this protocol, with no blood taurine assay to retitrate it."
+      "pt": "Estabiliza membranas e apoia a conjugação biliar, as mitocôndrias e o sistema cardiovascular.",
+      "en": "Stabilises cell membranes and supports bile conjugation, mitochondria and daily cardiovascular function."
      }
     },
     {
      "name": "Collagen Peptides (Bovine)",
      "dose": "20g",
      "why": {
-      "pt": "Os péptidos de colagénio fornecem glicina, prolina e hidroxiprolina para matriz extracelular, tendão e cartilagem. O COL5A1 rs12722 T/T e a artrose da mão no percentil 97,6 aumentam a relevância desta via de tecido conjuntivo. Os 20 g/dia são a dose de protocolo já ligada ao treino de força e ao osso.",
-      "en": "Collagen peptides supply glycine, proline and hydroxyproline for extracellular matrix, tendon and cartilage. COL5A1 rs12722 T/T and hand osteoarthritis at percentile 97.6 make this connective-tissue pathway more relevant. The 20 g/day dose is the protocol amount already tied to strength training and bone."
+      "pt": "Fornece glicina, prolina e hidroxiprolina para tendão, cartilagem e matriz. COL5A1 rs12722 T/T e artrose da mão no percentil 97,6.",
+      "en": "Supplies glycine, proline and hydroxyproline for tendon, cartilage and matrix. COL5A1 rs12722 T/T and hand osteoarthritis at percentile 97.6."
      }
     },
     {
      "name": "Glycine",
      "dose": "3g",
      "why": {
-      "pt": "A glicina é percursor de glutatião, colagénio e conjugação hepática, e baixa o tónus noturno. A 25-08-2026 a glicina plasmática estava em 179,46 µmol/L, abaixo do alvo 308–490; não há SNP pessoal de glicina. Os 3 g/dia são a dose listada para repor essa via e apoiar o GlyNAC com a NAC.",
-      "en": "Glycine is a precursor for glutathione, collagen and hepatic conjugation, and it lowers night-time tone. On 25-08-2026 plasma glycine was 179.46 µmol/L, below the 308–490 target; no personal glycine SNP is on record. The 3 g/day dose is the listed amount to support that pathway and GlyNAC with NAC."
+      "pt": "Precursor de glutatião, colagénio e conjugação hepática; baixa o tónus noturno e apoia o GlyNAC.",
+      "en": "Precursor for glutathione, collagen and hepatic conjugation; lowers night-time tone and supports GlyNAC."
      }
     }
    ]
@@ -52,80 +52,80 @@
      "name": "Vitamin C (Liposomal)",
      "dose": "500mg",
      "why": {
-      "pt": "A vitamina C lipossómica regenera antioxidantes e apoia a síntese de colagénio. O SLC23A1 V264M está ausente (C/C), pelo que a genética de vitamina C é favorável e não há défice de transporte. Os 500 mg ficam como dose diária de protocolo; a ferritina a 310 ng/mL (alvo < 100) e o HFE H63D pedem que a vitamina C não acompanhe as refeições, porque aumenta a absorção de ferro.",
-      "en": "Liposomal vitamin C regenerates antioxidants and supports collagen synthesis. SLC23A1 V264M is absent (C/C), so vitamin C genetics are favourable and there is no transport deficit. The 500 mg dose remains the daily protocol amount; ferritin at 310 ng/mL (target < 100) and HFE H63D mean vitamin C should stay away from meals, because it raises iron absorption."
+      "pt": "Regenera antioxidantes e apoia a síntese de colagénio. HFE H63D: tomar longe das refeições, porque aumenta a absorção de ferro.",
+      "en": "Regenerates antioxidants and supports collagen synthesis. HFE H63D: take away from meals, because it raises iron absorption."
      }
     },
     {
      "name": "Vitamin D + K2 [MK-7]",
      "dose": "10000iu + 240mcg",
      "why": {
-      "pt": "A D3 mantém a 25(OH)D e a imunidade; a K2 MK-7 dirige o cálcio para o osso e longe dos tecidos moles. A vitamina D genética está alta (percentis 84 a 91), mas a 25-08-2026 a 25(OH)D total estava em 37,39 ng/mL (alvo 40–60) com esta dose, e as análises prevalecem sobre a genética. Por isso mantêm-se 10 000 UI + 240 mcg, com cálcio sérico 9,58 mg/dL no alvo e K1 em 0,18 ng/mL.",
-      "en": "D3 maintains 25(OH)D and immunity; K2 MK-7 steers calcium into bone and away from soft tissue. Genetic vitamin D is high (percentiles 84 to 91), but on 25-08-2026 total 25(OH)D was 37.39 ng/mL (target 40–60) on this dose, and blood tests take precedence over genetics. That is why 10,000 IU + 240 mcg stay in place, with serum calcium 9.58 mg/dL on target and K1 at 0.18 ng/mL."
+      "pt": "Mantém a vitamina D e a imunidade; a K2 MK-7 dirige o cálcio para o osso. Vitamina D genética alta, percentis 84 a 91.",
+      "en": "Maintains vitamin D and immunity; K2 MK-7 steers calcium into bone. Genetically high vitamin D, percentiles 84 to 91."
      }
     },
     {
      "name": "Vitamin B2 (Riboflavin-5’-phosphate sodium)",
      "dose": "25mg",
      "why": {
-      "pt": "A riboflavina-5-fosfato é cofator da MTHFR e da cadeia respiratória, necessária para gerar 5-MTHF. O MTHFR é heterozigoto composto (C677T + A1298C, ~50–60% da atividade) e a homocisteína estava em 18,4 µmol/L a 25-08-2026. Os 25 mg são a dose listada de B2 ativa; na mesma data a B2 sérica estava em 39,33 ng/mL, acima da referência, e as análises prevalecem para qualquer ajuste futuro.",
-      "en": "Riboflavin-5-phosphate is a cofactor for MTHFR and the respiratory chain, needed to generate 5-MTHF. MTHFR is compound heterozygous (C677T + A1298C, ~50–60% of activity) and homocysteine was 18.4 µmol/L on 25-08-2026. The 25 mg dose is the listed active B2 amount; on the same date serum B2 was 39.33 ng/mL, above the reference range, and blood tests take precedence for any future adjustment."
+      "pt": "Cofator da MTHFR, necessário para gerar 5-MTHF. Heterozigoto composto na MTHFR, cerca de 50–60% da atividade.",
+      "en": "MTHFR cofactor, needed to generate 5-MTHF. Compound heterozygous MTHFR, about 50–60% of activity."
      }
     },
     {
      "name": "Vitamin B6 (pyridoxal-5’-phosphate)",
      "dose": "15mg",
      "why": {
-      "pt": "O P5P é a forma ativa da B6 nas transaminações e no metabolismo da homocisteína. O ALPL rs4654748 C/T associa-se a PLP circulante ligeiramente mais baixo, mas a 25-08-2026 o P5P estava em 53,83 ng/mL, acima do alvo 5–30. Os 15 mg são a dose listada; as análises prevalecem sobre a genética e o protocolo genético aponta para ≤ 5 mg se houver revisão.",
-      "en": "P5P is the active B6 form used in transamination and homocysteine metabolism. ALPL rs4654748 C/T is linked to slightly lower circulating PLP, but on 25-08-2026 P5P was 53.83 ng/mL, above the 5–30 target. The 15 mg dose is the listed amount; blood tests take precedence over genetics, and the genetic protocol points to ≤ 5 mg if the dose is reviewed."
+      "pt": "Forma ativa da B6 nas transaminações e na homocisteína. ALPL rs4654748 C/T associa-se a PLP ligeiramente mais baixo.",
+      "en": "Active B6 form in transamination and homocysteine metabolism. ALPL rs4654748 C/T is linked to slightly lower PLP."
      }
     },
     {
      "name": "Vitamin B9 (5-MTHF)",
      "dose": "800mcg",
      "why": {
-      "pt": "O 5-MTHF é o folato já reduzido, que contorna a MTHFR e baixa a homocisteína sem ácido fólico. O MTHFR é heterozigoto composto e o DHFR CC deixa o ácido fólico por metabolizar; a 25-08-2026 a homocisteína estava em 18,4 µmol/L e o folato sérico em 9,1 ng/mL (alvo 12–20). Os 800 mcg são a dose de protocolo, sem subir, porque a carga de loci de folato está no percentil 96,5 mas a homocisteína continua alta.",
-      "en": "5-MTHF is already-reduced folate, bypassing MTHFR and lowering homocysteine without folic acid. MTHFR is compound heterozygous and DHFR CC leaves folic acid unmetabolised; on 25-08-2026 homocysteine was 18.4 µmol/L and serum folate 9.1 ng/mL (target 12–20). The 800 mcg dose is the protocol amount, not to be increased, because the folate loci burden is at percentile 96.5 while homocysteine remains high."
+      "pt": "Folato já reduzido, contorna a MTHFR baixando a homocisteína. Heterozigoto composto na MTHFR e DHFR CC deixa o ácido fólico por metabolizar.",
+      "en": "Already-reduced folate, bypasses MTHFR and lowers homocysteine. Compound heterozygous MTHFR and DHFR CC leave folic acid unmetabolised."
      }
     },
     {
      "name": "Vitamin B12",
      "dose": "1000mcg",
      "why": {
-      "pt": "A B12 mantém a metionina sintase, a mielina e a eritropoiese, em conjunto com o folato. O TCN2 P259R é heterozigoto (menos B12 ativa nas células) e o score de B12 está no percentil 34; a 25-08-2026 a B12 sérica estava em 829 pg/mL, acima do alvo 200–700. Os 1000 mcg são a dose listada de reposição; as análises prevalecem para qualquer descida futura.",
-      "en": "B12 maintains methionine synthase, myelin and erythropoiesis, together with folate. TCN2 P259R is heterozygous (less active cellular B12) and the B12 score is at percentile 34; on 25-08-2026 serum B12 was 829 pg/mL, above the 200–700 target. The 1000 mcg dose is the listed repletion amount; blood tests take precedence for any future reduction."
+      "pt": "Mantém a metionina sintase, a mielina e a eritropoiese com o folato. TCN2 P259R heterozigoto reduz a B12 ativa nas células.",
+      "en": "Maintains methionine synthase, myelin and erythropoiesis with folate. Heterozygous TCN2 P259R lowers active cellular B12."
      }
     },
     {
      "name": "Trace Minerals (Iodine 50mcg, Zinc 11mg, Selenium 55mcg, Copper 0.9mg, Manganese 2.3mg, Chromium 35mcg, Molybdenum 45mcg, Boron 1mg)",
      "dose": "",
      "why": {
-      "pt": "Este complexo cobre iodo tiroideu, zinco/cobre antioxidantes, selénio da glutationa peroxidase e cofatores enzimáticos menores. A 25-08-2026 o zinco estava em 42,41 µg/dL e o cobre em 62,28 µg/dL (ambos abaixo de 80–120), o selénio em 134,55 µg/L (alvo 120–140) e o TSH em 1,35 µIU/mL; a DAO é heterozigota, pelo que o zinco não deve subir sem cobre. As doses listadas (zinco 11 mg + cobre 0,9 mg, selénio 55 mcg, iodo 50 mcg) são as do protocolo atual, calibradas por estes minerais e pela tiroide.",
-      "en": "This complex covers thyroid iodine, antioxidant zinc/copper, glutathione-peroxidase selenium and minor enzyme cofactors. On 25-08-2026 zinc was 42.41 µg/dL and copper 62.28 µg/dL (both below 80–120), selenium 134.55 µg/L (target 120–140) and TSH 1.35 µIU/mL; DAO is heterozygous, so zinc should not rise without copper. The listed amounts (zinc 11 mg + copper 0.9 mg, selenium 55 mcg, iodine 50 mcg) are the current protocol doses, calibrated to these minerals and thyroid labs."
+      "pt": "Cobre iodo tiroideu, zinco, cobre, selénio e cofatores enzimáticos menores. DAO heterozigota: o zinco não deve subir sem cobre.",
+      "en": "Covers thyroid iodine, zinc, copper, selenium and minor enzyme cofactors. Heterozygous DAO: zinc should not rise without copper."
      }
     },
     {
      "name": "TMG",
      "dose": "1500mg",
      "why": {
-      "pt": "A trimetilglicina doa grupos metilo pela via BHMT, alternativa à MTHFR, e ajuda a baixar a homocisteína. O MTHFR é heterozigoto composto e a homocisteína estava em 18,4 µmol/L a 25-08-2026; não há SNP pessoal de BHMT em registo. Os 1500 mg/dia são a dose listada; o protocolo genético não ultrapassa 3 g/dia porque doses ≥ 4 g podem subir a LDL.",
-      "en": "Trimethylglycine donates methyl groups via the BHMT pathway, an alternative to MTHFR, and helps lower homocysteine. MTHFR is compound heterozygous and homocysteine was 18.4 µmol/L on 25-08-2026; no personal BHMT SNP is on record. The 1500 mg/day dose is the listed amount; the genetic protocol does not exceed 3 g/day because doses ≥ 4 g can raise LDL."
+      "pt": "Doa grupos metilo pela via BHMT, alternativa à MTHFR, e baixa a homocisteína. Heterozigoto composto na MTHFR.",
+      "en": "Donates methyl groups via BHMT, an alternative to MTHFR, and lowers homocysteine. Compound heterozygous MTHFR."
      }
     },
     {
      "name": "Magnesium Glycinate",
      "dose": "500mg",
      "why": {
-      "pt": "O glicinato de magnésio fornece magnésio bem tolerado para ATP, sono e função neuromuscular. O magnésio genético tende para o lado baixo (MUC1, DCDC5, ATP2B1; carga de loci no percentil 2,1), mas a 25-08-2026 o magnésio sérico estava em 2,15 mg/dL, dentro do alvo 2–2,5, e as análises prevalecem. Os 500 mg são a dose listada desta forma, em conjunto com o acetil-taurato.",
-      "en": "Magnesium glycinate supplies well-tolerated magnesium for ATP, sleep and neuromuscular function. Genetic magnesium leans low (MUC1, DCDC5, ATP2B1; loci burden at percentile 2.1), but on 25-08-2026 serum magnesium was 2.15 mg/dL, within the 2–2.5 target, and blood tests take precedence. The 500 mg dose is the listed amount of this form, together with the acetyl-taurate."
+      "pt": "Magnésio bem tolerado para ATP, sono e função neuromuscular. Magnésio genético baixo: MUC1, DCDC5 e ATP2B1.",
+      "en": "Well-tolerated magnesium for ATP, sleep and neuromuscular function. Genetically low magnesium: MUC1, DCDC5 and ATP2B1."
      }
     },
     {
      "name": "Magnesium Acetyl-Taurate",
      "dose": "750mg – 45mg",
      "why": {
-      "pt": "O acetil-taurato de magnésio combina magnésio com taurina, com melhor penetração no sistema nervoso. Aplica-se o mesmo perfil: magnésio genético baixo e magnésio sérico 2,15 mg/dL a 25-08-2026, dentro do alvo. A linha 750 mg – 45 mg é a dose listada desta forma, complementar ao glicinato, sem SNP adicional.",
-      "en": "Magnesium acetyl-taurate combines magnesium with taurine, with better nervous-system penetration. The same profile applies: genetically low magnesium and serum magnesium 2.15 mg/dL on 25-08-2026, within target. The 750 mg – 45 mg line is the listed dose of this form, complementary to the glycinate, with no additional SNP."
+      "pt": "Combina magnésio com taurina, com melhor penetração no sistema nervoso. Magnésio genético baixo: MUC1, DCDC5 e ATP2B1.",
+      "en": "Combines magnesium with taurine, with better nervous-system penetration. Genetically low magnesium: MUC1, DCDC5 and ATP2B1."
      }
     }
    ]
@@ -140,136 +140,136 @@
      "name": "NAC (N-Acetylcysteine)",
      "dose": "1800mg – 3h após treino",
      "why": {
-      "pt": "A NAC fornece cisteína para o glutatião e apoia a via redox hepática e cerebral. A destoxificação de fase II é fraca (GSTM1 nulo provável, GSTA1 *B/*B) e a defesa NRF2/GCLC é geneticamente forte; a glicina plasmática estava baixa a 25-08-2026. Os 1800 mg, 3 h após o treino, são a dose e o horário listados, longe do treino para não anular o sinal redox do exercício.",
-      "en": "NAC supplies cysteine for glutathione and supports hepatic and brain redox balance. Phase II detoxification is weak (probable GSTM1 null, GSTA1 *B/*B) while NRF2/GCLC defence is genetically strong; plasma glycine was low on 25-08-2026. The 1800 mg dose, 3 h after training, is the listed amount and timing, kept away from training so the exercise redox signal is not cancelled."
+      "pt": "Fornece cisteína para o glutatião; 1800 mg, 3 h após o treino. Fase II fraca: GSTM1 nulo provável e GSTA1 *B/*B.",
+      "en": "Supplies cysteine for glutathione; 1800 mg, 3 h after training. Weak phase II: probable GSTM1 null and GSTA1 *B/*B."
      }
     },
     {
      "name": "Astaxanthin",
      "dose": "12mg",
      "why": {
-      "pt": "A astaxantina é um carotenoide lipossolúvel que protege membranas e mitocôndrias do stress oxidativo. Não é pró-vitamina A, o que importa porque a BCO1 R267S reduz a conversão de betacaroteno e o retinol sérico estava em 926,52 ng/mL a 25-08-2026 (alvo 400–800), com isotretinoína no protocolo. Os 12 mg/dia são a dose listada desta via antioxidante universal.",
-      "en": "Astaxanthin is a fat-soluble carotenoid that protects membranes and mitochondria from oxidative stress. It is not a vitamin A precursor, which matters because BCO1 R267S lowers beta-carotene conversion and serum retinol was 926.52 ng/mL on 25-08-2026 (target 400–800), with isotretinoin on the protocol. The 12 mg/day dose is the listed amount for this universal antioxidant pathway."
+      "pt": "Carotenoide lipossolúvel que protege membranas e mitocôndrias; não é pró-vitamina A. BCO1 R267S reduz a conversão de betacaroteno.",
+      "en": "Fat-soluble carotenoid that protects membranes and mitochondria; not a vitamin A precursor. BCO1 R267S lowers beta-carotene conversion."
      }
     },
     {
      "name": "Lycopene",
      "dose": "35mg",
      "why": {
-      "pt": "O licopeno é um carotenoide lipofílico associado a proteção oxidativa da próstata e do endotélio. O PSA genético está baixo (percentis 1,3 e 6,5) e o PSA total medido era 0,48 ng/mL a 25-08-2026; não há SNP pessoal de licopeno. Os 35 mg são a dose listada; o protocolo genético sugere ≤ 10 mg, e as análises prevalecem se a dose for revista.",
-      "en": "Lycopene is a lipophilic carotenoid linked to oxidative protection of prostate and endothelium. Genetic PSA is low (percentiles 1.3 and 6.5) and measured total PSA was 0.48 ng/mL on 25-08-2026; no personal lycopene SNP is on record. The 35 mg dose is the listed amount; the genetic protocol suggests ≤ 10 mg, and blood tests take precedence if the dose is reviewed."
+      "pt": "Carotenoide lipofílico com proteção oxidativa da próstata, da pele e do endotélio.",
+      "en": "Lipophilic carotenoid with oxidative protection of the prostate, the skin and the endothelium."
      }
     },
     {
      "name": "Lutein + Zeaxanthin",
      "dose": "20mg + 4mg",
      "why": {
-      "pt": "A luteína e a zeaxantina concentram-se na mácula e filtram a luz azul de alta energia. Há CFH Y402H, C3 R102G e CFI heterozigotos (complemento macular ligeiramente desfavorável), miopia alta e glaucoma no percentil 85; estes carotenoides não são pró-vitamina A. Os 20 mg + 4 mg são as doses listadas para esta via ocular.",
-      "en": "Lutein and zeaxanthin concentrate in the macula and filter high-energy blue light. CFH Y402H, C3 R102G and CFI are heterozygous (slightly unfavourable macular complement), with high myopia and glaucoma at percentile 85; these carotenoids are not vitamin A precursors. The 20 mg + 4 mg doses are the listed amounts for this ocular pathway."
+      "pt": "Concentram-se na mácula e filtram a luz azul. Glaucoma no percentil 85 e complemento macular com CFH, C3 e CFI heterozigotos.",
+      "en": "Concentrate in the macula and filter blue light. Glaucoma at percentile 85 and macular complement with heterozygous CFH, C3 and CFI."
      }
     },
     {
      "name": "Sulforaphane Glucosinolate",
      "dose": "100mg",
      "why": {
-      "pt": "A glucorafanina gera sulforafano, que ativa o NRF2 e induz enzimas de fase II. A destoxificação de fase II é fraca (GSTM1 nulo provável, GSTA1 *B/*B, PON1 de baixa expressão), enquanto o NRF2 −617C/C é favorável. Os 100 mg/dia são a dose listada de glucosinolato, de manhã, para essa via de defesa.",
-      "en": "Glucoraphanin yields sulforaphane, which activates NRF2 and induces phase II enzymes. Phase II detoxification is weak (probable GSTM1 null, GSTA1 *B/*B, low-expression PON1), while NRF2 −617C/C is favourable. The 100 mg/day dose is the listed glucosinolate amount, taken in the morning, for that defence pathway."
+      "pt": "Gera sulforafano, ativa o NRF2 e induz enzimas de fase II. Fase II fraca: GSTM1 nulo provável, GSTA1 *B/*B e PON1 baixa.",
+      "en": "Yields sulforaphane, activates NRF2 and induces phase II enzymes. Weak phase II: probable GSTM1 null, GSTA1 *B/*B and low PON1."
      }
     },
     {
      "name": "Luteolin",
      "dose": "100mg",
      "why": {
-      "pt": "A luteolina é um flavonoide que modula mastócitos, NF-κB e neuroinflamação. Não há SNP pessoal de luteolina; a DAO/HNMT são heterozigotas e a inflamação de baixo grau (GlycA) está no percentil 90,4. Os 100 mg são a dose listada; a 25-08-2026 a ALT estava em 67,9 U/L, e o protocolo genético pausa flavonoides concentrados enquanto a ALT estiver alta.",
-      "en": "Luteolin is a flavonoid that modulates mast cells, NF-κB and neuroinflammation. No personal luteolin SNP is on record; DAO/HNMT are heterozygous and low-grade inflammation (GlycA) is at percentile 90.4. The 100 mg dose is the listed amount; on 25-08-2026 ALT was 67.9 U/L, and the genetic protocol pauses concentrated flavonoids while ALT is high."
+      "pt": "Flavonoide que modula mastócitos, NF-κB e neuroinflamação de baixo grau. DAO e HNMT heterozigotas.",
+      "en": "Flavonoid that modulates mast cells, NF-κB and neuroinflammation. Heterozygous DAO and HNMT."
      }
     },
     {
      "name": "R-Lipoic Acid",
      "dose": "240mg",
      "why": {
-      "pt": "O ácido R-lipóico é um cofator mitocondrial redox que apoia a sensibilidade à insulina e a reciclagem de antioxidantes. A 25-08-2026 a insulina em jejum estava em 11,6 µU/mL e o HOMA-IR em 2,1; o TCF7L2 rs7903146 é C/T. Os 240 mg/dia são a dose listada desta via metabólica, sem SNP pessoal de ácido lipóico.",
-      "en": "R-lipoic acid is a mitochondrial redox cofactor that supports insulin sensitivity and antioxidant recycling. On 25-08-2026 fasting insulin was 11.6 µU/mL and HOMA-IR 2.1; TCF7L2 rs7903146 is C/T. The 240 mg/day dose is the listed amount for this metabolic pathway, with no personal lipoic-acid SNP."
+      "pt": "Cofator mitocondrial redox; apoia a sensibilidade à insulina e recicla antioxidantes. TCF7L2 rs7903146 C/T.",
+      "en": "Mitochondrial redox cofactor; supports insulin sensitivity and recycles antioxidants. TCF7L2 rs7903146 C/T."
      }
     },
     {
      "name": "Acetylcarnitine",
      "dose": "500mg",
      "why": {
-      "pt": "A acetilcarnitina transporta ácidos gordos para a mitocôndria e apoia a acetilcolina cerebral. Não há SNP pessoal de carnitina; o perfil mitocondrial inclui SIRT3, UCP1 e PPARA com 1 alelo cada, e o BDNF é Val66Met. Os 500 mg/dia são a dose listada desta via energética universal.",
-      "en": "Acetylcarnitine shuttles fatty acids into mitochondria and supports brain acetylcholine. No personal carnitine SNP is on record; the mitochondrial profile includes SIRT3, UCP1 and PPARA with 1 allele each, and BDNF is Val66Met. The 500 mg/day dose is the listed amount for this universal energy pathway."
+      "pt": "Transporta ácidos gordos para a mitocôndria e apoia a acetilcolina e a energia cerebral.",
+      "en": "Shuttles fatty acids into mitochondria and supports acetylcholine plus brain energy metabolism."
      }
     },
     {
      "name": "Ergothioneine",
      "dose": "10mg",
      "why": {
-      "pt": "A ergotioneína é um antioxidante alimentar captado pelo OCTN1, concentrado em tecidos com stress oxidativo. Não há variante pessoal de OCTN1 em registo; o alvo é uma via universal de longevidade e o perfil redox (fase II fraca). Os 10 mg/dia são a dose listada.",
-      "en": "Ergothioneine is a dietary antioxidant taken up by OCTN1 and concentrated in tissues under oxidative stress. No personal OCTN1 variant is on record; the target is a universal longevity pathway and the redox profile (weak phase II). The 10 mg/day dose is the listed amount."
+      "pt": "Antioxidante alimentar captado pelo OCTN1 e concentrado em tecidos sob stress oxidativo crónico.",
+      "en": "Dietary antioxidant taken up by OCTN1 and concentrated in tissues under oxidative stress."
      }
     },
     {
      "name": "EPA + DHA",
      "dose": "1.800mg + 1.200mg",
      "why": {
-      "pt": "O EPA e o DHA baixam triglicéridos, resolvem inflamação e protegem cérebro, retina e fígado. O FADS1 rs174561 está imputado T/T (alta atividade, sem alelo C) e o relatório de vitaminas mostra FADS1 rs174537 G/G e ELOVL2 G/G, pelo que não há base genética para passar de 3 g/dia; o APOE é ε3/ε3. A 25-08-2026 o índice de ómega-3 estava em 5,4% (alvo 8–12) e os triglicéridos em 68 mg/dL (alvo < 50); as análises prevalecem, e a dose listada 1.800 mg + 1.200 mg totaliza exatamente 3 g de EPA+DHA.",
-      "en": "EPA and DHA lower triglycerides, resolve inflammation and protect brain, retina and liver. FADS1 rs174561 is imputed T/T (high activity, no C allele) and the vitamin report shows FADS1 rs174537 G/G and ELOVL2 G/G, so there is no genetic basis to exceed 3 g/day; APOE is ε3/ε3. On 25-08-2026 the omega-3 index was 5.4% (target 8–12) and triglycerides 68 mg/dL (target < 50); blood tests take precedence, and the listed 1,800 mg + 1,200 mg dose totals exactly 3 g of EPA+DHA."
+      "pt": "Baixam triglicéridos, resolvem inflamação e protegem cérebro, retina e fígado. FADS1 rs174561 T/T: alta atividade, sem base genética para passar de 3 g/dia.",
+      "en": "Lower triglycerides, resolve inflammation and protect brain, retina and liver. FADS1 rs174561 T/T: high activity, no genetic basis to exceed 3 g/day."
      }
     },
     {
      "name": "Melatonin",
      "dose": "300mcg",
      "why": {
-      "pt": "A melatonina em dose fisiológica marca o início do sono e tem efeito antioxidante mitocondrial. O MTNR1B é C/G, pelo que refeições tardias e melatonina em dose alta pioram a tolerância à glicose; a diabetes tipo 2 está no percentil 58. Os 300 mcg são a dose listada, dentro da janela 0,3–1 mg e longe de doses altas.",
-      "en": "Physiological-dose melatonin marks sleep onset and has a mitochondrial antioxidant effect. MTNR1B is C/G, so late meals and high-dose melatonin worsen glucose tolerance; type 2 diabetes is at percentile 58. The 300 mcg dose is the listed amount, inside the 0.3–1 mg window and away from high doses."
+      "pt": "Dose fisiológica de 300 mcg marca o início do sono. MTNR1B C/G: evitar doses altas e refeições tardias.",
+      "en": "Physiological 300 mcg dose marks sleep onset. MTNR1B C/G: avoid high doses and late meals."
      }
     },
     {
      "name": "Lithium",
      "dose": "5mg",
      "why": {
-      "pt": "O lítio em microdose inibe a GSK-3 e associa-se a neuroproteção e estabilidade de humor. A depressão genética está no percentil 85 e o Alzheimer no 75, apesar de APOE ε3/ε3; não há SNP pessoal de resposta ao lítio. Os 5 mg/dia são a dose elementar listada neste protocolo.",
-      "en": "Microdose lithium inhibits GSK-3 and is linked to neuroprotection and mood stability. Genetic depression is at percentile 85 and Alzheimer’s at 75, despite APOE ε3/ε3; no personal lithium-response SNP is on record. The 5 mg/day dose is the elemental amount listed in this protocol."
+      "pt": "Microdose inibe a GSK-3, com neuroproteção e estabilidade de humor. Depressão genética no percentil 85.",
+      "en": "Microdose inhibits GSK-3, with neuroprotection and mood stability. Genetic depression at percentile 85."
      }
     },
     {
      "name": "Apigenin",
      "dose": "100mg",
      "why": {
-      "pt": "A apigenina é um flavonoide da camomila com ação GABAérgica ligeira e efeito anti-inflamatório. A insónia genética está no percentil 80; não há SNP pessoal de apigenina. Os 100 mg são a dose listada; a ALT a 67,9 U/L a 25-08-2026 faz o protocolo genético pausar apigenina concentrada enquanto a ALT estiver alta.",
-      "en": "Apigenin is a chamomile flavonoid with mild GABAergic and anti-inflammatory effects. Genetic insomnia is at percentile 80; no personal apigenin SNP is on record. The 100 mg dose is the listed amount; ALT at 67.9 U/L on 25-08-2026 leads the genetic protocol to pause concentrated apigenin while ALT is high."
+      "pt": "Flavonoide da camomila, GABAérgico ligeiro e anti-inflamatório. Insónia genética no percentil 80.",
+      "en": "Chamomile flavonoid, mildly GABAergic and anti-inflammatory. Genetic insomnia score at percentile 80."
      }
     },
     {
      "name": "Ca-AKG",
      "dose": "2g",
      "why": {
-      "pt": "O alfa-cetoglutarato de cálcio apoia o ciclo de Krebs, a sinalização de longevidade e a quelação intestinal de ferro às refeições. A ferritina estava em 310 ng/mL a 25-08-2026 (alvo sempre < 100), com HFE H63D e score de ferritina no percentil 80. Os 2 g/dia são a dose listada, de preferência às refeições para travar a absorção de ferro.",
-      "en": "Calcium alpha-ketoglutarate supports the Krebs cycle, longevity signalling and intestinal iron binding with meals. Ferritin was 310 ng/mL on 25-08-2026 (always target < 100), with HFE H63D and a ferritin score at percentile 80. The 2 g/day dose is the listed amount, preferably with meals to blunt iron absorption."
+      "pt": "Apoia o ciclo de Krebs e, às refeições, trava a absorção intestinal de ferro. HFE H63D e score de ferritina no percentil 80.",
+      "en": "Supports the Krebs cycle and, with meals, blunts intestinal iron absorption. HFE H63D and ferritin score at percentile 80."
      }
     },
     {
      "name": "L-Carnosine",
      "dose": "2g – quelante específico de AGEs / glycation pathway",
      "why": {
-      "pt": "A L-carnosina quela metais e aldeídos e trava a glicação (AGEs). A HbA1c genética está baixa (percentis 6,6 e 8,4) e a 25-08-2026 a HbA1c medida era 4,8%; não há SNP pessoal de carnosinase em registo. Os 2 g/dia são a dose listada desta via universal de glicação.",
-      "en": "L-carnosine chelates metals and aldehydes and slows glycation (AGEs). Genetic HbA1c is low (percentiles 6.6 and 8.4) and on 25-08-2026 measured HbA1c was 4.8%; no personal carnosinase SNP is on record. The 2 g/day dose is the listed amount for this universal glycation pathway."
+      "pt": "Quela metais e aldeídos e trava a glicação, os AGEs e o dano oxidativo.",
+      "en": "Chelates metals and aldehydes and slows glycation, AGE formation and oxidative damage."
      }
     },
     {
      "name": "Pycnogenol",
      "dose": "100mg/dia – elasticidade vascular e inibição de MMP",
      "why": {
-      "pt": "O picnogenol (extrato de casca de pinheiro) apoia a elasticidade vascular e inibe metaloproteinases da matriz. O NOS3 Glu298Asp e −786T>C são heterozigotos e o 9p21 é homozigoto de risco; não há SNP pessoal de picnogenol. Os 100 mg/dia são a dose listada desta via vascular.",
-      "en": "Pycnogenol (pine-bark extract) supports vascular elasticity and inhibits matrix metalloproteinases. NOS3 Glu298Asp and −786T>C are heterozygous and 9p21 is homozygous risk; no personal pycnogenol SNP is on record. The 100 mg/day dose is the listed amount for this vascular pathway."
+      "pt": "Apoia a elasticidade vascular e inibe metaloproteinases da matriz. NOS3 heterozigoto e 9p21 homozigoto de risco.",
+      "en": "Supports vascular elasticity and inhibits matrix metalloproteinases. Heterozygous NOS3 and homozygous risk 9p21."
      }
     },
     {
      "name": "Fisetin + Quercetin Phytosome",
      "dose": "2.5g + 250mg, 3x por mês",
      "why": {
-      "pt": "A fisetina e a quercetina em pulso são senolíticos que limpam células senescentes e reduzem o SASP. Não há SNP pessoal destes flavonoides; a COMT é Val/Val, pelo que catecóis diários gastam SAM e sobem a homocisteína (18,4 µmol/L a 25-08-2026). A pauta 2.5 g + 250 mg, 3x por mês, é o pulso listado, fora da janela da rapamicina; a ALT a 67,9 U/L pede ALT normal antes do pulso.",
-      "en": "Pulsed fisetin and quercetin are senolytics that clear senescent cells and reduce the SASP. No personal SNP for these flavonoids is on record; COMT is Val/Val, so daily catechols consume SAM and raise homocysteine (18.4 µmol/L on 25-08-2026). The 2.5 g + 250 mg, 3×/month schedule is the listed pulse, kept outside the rapamycin window; ALT at 67.9 U/L means a normal ALT is required before the pulse."
+      "pt": "Pulso senolítico 3x por mês: limpa células senescentes e reduz o SASP. COMT Val/Val: evitar catecóis concentrados diários.",
+      "en": "Senolytic pulse 3×/month: clears senescent cells and reduces the SASP. COMT Val/Val: avoid daily concentrated catechols."
      }
     }
    ]
@@ -284,32 +284,32 @@
      "name": "Renew Life, Ultimate Flora",
      "dose": "150B, 41 Probiotic strains",
      "why": {
-      "pt": "Este probiótico multi-estirpe apoia a barreira intestinal, a fibra fermentável e a exclusão competitiva de patogénios. A doença diverticular tem carga de loci no percentil 97,8; não há SNP pessoal de estirpe probiótica. A dose 150 mil milhões UFC / 41 estirpes é a do produto listado neste protocolo.",
-      "en": "This multi-strain probiotic supports the gut barrier, fermentable fibre and competitive exclusion of pathogens. Diverticular disease has a loci burden at percentile 97.8; no personal probiotic-strain SNP is on record. The 150 billion CFU / 41-strain dose is the listed product strength in this protocol."
+      "pt": "Apoia a barreira intestinal e a exclusão competitiva de patogénios. Doença diverticular: carga de loci no percentil 97,8.",
+      "en": "Supports the gut barrier and competitive exclusion of pathogens. Diverticular disease: loci burden at percentile 97.8."
      }
     },
     {
      "name": "Partially Hydrolyzed Guar Gum",
      "dose": "6g",
      "why": {
-      "pt": "A goma de guar parcialmente hidrolisada é uma fibra solúvel que aumenta o bolo fecal, alimenta o butirato e ajuda a baixar a LDL. A LDL e a ApoB seguem a regra de quanto mais baixo melhor (21,76 mg/dL e 30 mg/dL a 25-08-2026); a doença diverticular está no percentil 97,8. Os 6 g/dia são a dose listada desta fibra, sem máximo de fibra no protocolo.",
-      "en": "Partially hydrolysed guar gum is a soluble fibre that increases stool bulk, feeds butyrate production and helps lower LDL. LDL and ApoB follow the lower-the-better rule (21.76 mg/dL and 30 mg/dL on 25-08-2026); diverticular disease is at percentile 97.8. The 6 g/day dose is the listed amount of this fibre, with no fibre maximum in the protocol."
+      "pt": "Fibra solúvel que aumenta o bolo fecal, alimenta o butirato e ajuda a baixar a LDL. Doença diverticular no percentil 97,8.",
+      "en": "Soluble fibre that increases stool bulk, feeds butyrate and helps lower LDL. Diverticular disease at percentile 97.8."
      }
     },
     {
      "name": "Psyllium",
      "dose": "10g",
      "why": {
-      "pt": "O psyllium é fibra solúvel viscosa que liga ácidos biliares, baixa a LDL e regulariza o trânsito. A 25-08-2026 a LDL estava em 21,76 mg/dL e a ApoB em 30 mg/dL; a genética de LDL é baixa, mas a regra clínica é quanto mais baixo melhor, sem mínimo. Os 10 g/dia são a dose listada; os fármacos ficam ≥ 1 h antes ou 2–4 h depois desta fibra.",
-      "en": "Psyllium is a viscous soluble fibre that binds bile acids, lowers LDL and regularises transit. On 25-08-2026 LDL was 21.76 mg/dL and ApoB 30 mg/dL; LDL genetics are low, but the clinical rule is lower-the-better with no floor. The 10 g/day dose is the listed amount; drugs stay ≥ 1 h before or 2–4 h after this fibre."
+      "pt": "Fibra solúvel viscosa: liga ácidos biliares, baixa a LDL e regulariza o trânsito. LDL e ApoB: quanto mais baixos, melhor.",
+      "en": "Viscous soluble fibre: binds bile acids, lowers LDL and regularises transit. LDL and ApoB: the lower the better."
      }
     },
     {
      "name": "Tributyrin",
      "dose": "500mg",
      "why": {
-      "pt": "A tributirina liberta butirato, combustível dos colonócitos e sinal anti-inflamatório da barreira intestinal. Não há SNP pessoal de butirato; a doença diverticular (percentil 97,8) e o perfil inflamatório de baixo grau justificam esta via universal. Os 500 mg/dia são a dose listada.",
-      "en": "Tributyrin releases butyrate, the colonocyte fuel and an anti-inflammatory signal for the gut barrier. No personal butyrate SNP is on record; diverticular disease (percentile 97.8) and the low-grade inflammatory profile justify this universal pathway. The 500 mg/day dose is the listed amount."
+      "pt": "Liberta butirato, combustível dos colonócitos e sinal anti-inflamatório da barreira. Doença diverticular no percentil 97,8.",
+      "en": "Releases butyrate, colonocyte fuel and an anti-inflammatory barrier signal. Diverticular disease at percentile 97.8."
      }
     }
    ]
@@ -324,48 +324,48 @@
      "name": "Aged Black Garlic",
      "dose": "10g",
      "why": {
-      "pt": "O alho negro envelhecido fornece S-alilcisteína e outros organossulfurados com efeito vascular e antioxidante. Não há SNP pessoal de alho; o NOS3 é heterozigoto e a PON1 é de baixa expressão. Os 10 g/dia são a dose alimentar-suplementar listada.",
-      "en": "Aged black garlic supplies S-allylcysteine and other organosulfur compounds with vascular and antioxidant effects. No personal garlic SNP is on record; NOS3 is heterozygous and PON1 is low-expression. The 10 g/day dose is the listed food-supplement amount."
+      "pt": "Fornece S-alilcisteína e organossulfurados com efeito vascular e antioxidante. NOS3 heterozigoto e PON1 de baixa expressão.",
+      "en": "Supplies S-allylcysteine and organosulfur compounds with vascular and antioxidant effects. Heterozygous NOS3 and low-expression PON1."
      }
     },
     {
      "name": "Aged Garlic Extract",
      "dose": "1.2g",
      "why": {
-      "pt": "O extrato de alho envelhecido concentra S-alilcisteína, com dados de rigidez arterial e pressão. Aplica-se o mesmo perfil vascular (NOS3 heterozigoto, 9p21 de risco); não há variante pessoal de alho. Os 1.2 g/dia são a dose listada, complementar ao alho negro.",
-      "en": "Aged garlic extract concentrates S-allylcysteine, with data on arterial stiffness and blood pressure. The same vascular profile applies (heterozygous NOS3, 9p21 risk); no personal garlic variant is on record. The 1.2 g/day dose is the listed amount, complementary to black garlic."
+      "pt": "Concentra S-alilcisteína, com efeito na rigidez arterial e na pressão. NOS3 heterozigoto e 9p21 de risco.",
+      "en": "Concentrates S-allylcysteine, with effects on arterial stiffness and blood pressure. Heterozygous NOS3 and 9p21 risk."
      }
     },
     {
      "name": "Hydroxytyrosol",
      "dose": "25mg",
      "why": {
-      "pt": "O hidroxitirosol é o polifenol principal do azeite, que protege a LDL da oxidação e apoia a PON1. A PON1 é de baixa expressão; a 25-08-2026 a LDL estava em 21,76 mg/dL e a ApoB em 30 mg/dL. Os 25 mg/dia são a dose baixa listada, alinhada com o azeite virgem extra do plano.",
-      "en": "Hydroxytyrosol is the main olive-oil polyphenol, protecting LDL from oxidation and supporting PON1. PON1 is low-expression; on 25-08-2026 LDL was 21.76 mg/dL and ApoB 30 mg/dL. The 25 mg/day dose is the listed low dose, aligned with extra-virgin olive oil in the plan."
+      "pt": "Polifenol do azeite: protege a LDL da oxidação e apoia a PON1. PON1 de baixa expressão.",
+      "en": "Olive-oil polyphenol: protects LDL from oxidation and supports PON1 activity. Low-expression PON1."
      }
     },
     {
      "name": "Olive Leaf (Oleuropein)",
      "dose": "250mg",
      "why": {
-      "pt": "A oleuropeína da folha de oliveira tem ação antioxidante e de óxido nítrico vascular. O NOS3 é heterozigoto; não há SNP pessoal de oleuropeína. Os 250 mg/dia são a dose listada desta via polifenólica.",
-      "en": "Olive-leaf oleuropein has antioxidant and vascular nitric-oxide effects. NOS3 is heterozygous; no personal oleuropein SNP is on record. The 250 mg/day dose is the listed amount for this polyphenol pathway."
+      "pt": "Oleuropeína com ação antioxidante e de óxido nítrico na parede vascular. NOS3 heterozigoto.",
+      "en": "Oleuropein with antioxidant and nitric-oxide effects on the vascular wall. Heterozygous NOS3."
      }
     },
     {
      "name": "Longvida Curcumin",
      "dose": "1g",
      "why": {
-      "pt": "A curcumina Longvida é uma forma de maior exposição, usada como anti-inflamatório e modulador de NF-κB. A PCR de alta sensibilidade estava em 0,44 mg/L a 25-08-2026; não há SNP pessoal de curcumina. O 1 g/dia é a dose listada; a ALT a 67,9 U/L faz o protocolo genético pausar curcumina concentrada enquanto a ALT estiver alta, e a janela da rapamicina exclui polifenóis concentrados.",
-      "en": "Longvida curcumin is a higher-exposure form used as an anti-inflammatory and NF-κB modulator. hs-CRP was 0.44 mg/L on 25-08-2026; no personal curcumin SNP is on record. The 1 g/day dose is the listed amount; ALT at 67.9 U/L leads the genetic protocol to pause concentrated curcumin while ALT is high, and the rapamycin window excludes concentrated polyphenols."
+      "pt": "Forma de maior exposição, anti-inflamatória e moduladora de NF-κB. Evitar na janela da rapamicina.",
+      "en": "Higher-exposure form, anti-inflammatory and an NF-κB modulator. Avoid in the rapamycin window."
      }
     },
     {
      "name": "Ginger Root Extract (20% gingerols)",
      "dose": "400mg",
      "why": {
-      "pt": "O extrato de gengibre (20% gingeróis) tem ação antiemética, anti-inflamatória e de motilidade gástrica. Não há SNP pessoal de gengibre; o refluxo genético é discordante e o alvo aqui é uma via clínica universal. Os 400 mg/dia são a dose listada.",
-      "en": "Ginger extract (20% gingerols) has anti-emetic, anti-inflammatory and gastric-motility effects. No personal ginger SNP is on record; genetic reflux is discordant and the target here is a universal clinical pathway. The 400 mg/day dose is the listed amount."
+      "pt": "Extrato de gengibre com ação antiemética, anti-inflamatória e de motilidade do estômago.",
+      "en": "Ginger root extract eases nausea, inflammation and slow gastric motility after meals."
      }
     }
    ]
@@ -380,40 +380,40 @@
      "name": "Retatrutide",
      "dose": "8mg/6 dias",
      "why": {
-      "pt": "O retatrutide é um agonista triplo GIP/GLP-1/glucagon que reduz a gordura visceral e hepática e melhora a resistência à insulina. O PNPLA3 I148M é heterozigoto, com Pi*MZ e MBOAT7; a 25-08-2026 a insulina em jejum estava em 11,6 µU/mL, o HOMA-IR em 2,1 e a ALT em 67,9 U/L, enquanto a HbA1c estava em 4,8%. Os 8 mg a cada 6 dias são a dose e o intervalo listados; a genética responde pior a um agonista só de GLP-1.",
-      "en": "Retatrutide is a triple GIP/GLP-1/glucagon agonist that reduces visceral and liver fat and improves insulin resistance. PNPLA3 I148M is heterozygous, with Pi*MZ and MBOAT7; on 25-08-2026 fasting insulin was 11.6 µU/mL, HOMA-IR 2.1 and ALT 67.9 U/L, while HbA1c was 4.8%. The 8 mg every 6 days dose and interval are the listed schedule; genetics predict a poorer response to a GLP-1-only agonist."
+      "pt": "Agonista triplo GIP/GLP-1/glucagon: reduz gordura visceral e hepática. PNPLA3 I148M heterozigoto, com Pi*MZ e MBOAT7.",
+      "en": "Triple GIP/GLP-1/glucagon agonist: reduces visceral and liver fat. Heterozygous PNPLA3 I148M, with Pi*MZ and MBOAT7."
      }
     },
     {
      "name": "Epitalon",
      "dose": "500mcg – 10 days on / 20 days off",
      "why": {
-      "pt": "O epitalon é um tetrapéptido estudado como modulador da pineal e da telomerase. Os alelos TERT de risco estão em registo (rs10069690 TT; glioma no percentil 90,8; hematopoiese clonal), e o protocolo genético desaconselha ativadores da telomerase. A pauta 500 mcg, 10 dias on / 20 days off, é a do protocolo atual, que se mantém sem alteração de itens.",
-      "en": "Epitalon is a tetrapeptide studied as a pineal and telomerase modulator. TERT risk alleles are on record (rs10069690 TT; glioma at percentile 90.8; clonal haematopoiesis), and the genetic protocol advises against telomerase activators. The 500 mcg, 10 days on / 20 days off schedule is the current protocol, kept without adding or removing items."
+      "pt": "Tetrapéptido da pineal e da telomerase; 10 dias on / 20 off. TERT rs10069690 TT: glioma no percentil 90,8.",
+      "en": "Pineal and telomerase tetrapeptide; 10 days on / 20 off. TERT rs10069690 TT: glioma at percentile 90.8."
      }
     },
     {
      "name": "Pinealon",
      "dose": "1mg – 10 days on / 20 days off",
      "why": {
-      "pt": "O pinealon é um tripéptido estudado para proteção neuronal e stress oxidativo cerebral. Não há SNP pessoal de pinealon; o Alzheimer está no percentil 75 e o défice cognitivo ligeiro no 98,6 (fiabilidade baixa). A pauta 1 mg, 10 days on / 20 days off, é a listada neste protocolo.",
-      "en": "Pinealon is a tripeptide studied for neuronal protection and brain oxidative stress. No personal pinealon SNP is on record; Alzheimer’s is at percentile 75 and mild cognitive impairment at 98.6 (low reliability). The 1 mg, 10 days on / 20 days off schedule is the one listed in this protocol."
+      "pt": "Tripéptido estudado para proteção neuronal e stress oxidativo cerebral. Alzheimer genómico no percentil 75.",
+      "en": "Tripeptide studied for neuronal protection and brain oxidative stress. Genomic Alzheimer’s at percentile 75."
      }
     },
     {
      "name": "Oxytocin",
      "dose": "160mcg – 75 days on / 42 days off",
      "why": {
-      "pt": "A oxitocina modula vinculação, stress e tónus autonómico. A solidão genética está no percentil 8 e a sociabilidade no 94; não há SNP pessoal de oxitocina. A pauta 160 mcg, 75 days on / 42 days off, é a listada.",
-      "en": "Oxytocin modulates bonding, stress and autonomic tone. Genetic loneliness is at percentile 8 and sociability at 94; no personal oxytocin SNP is on record. The 160 mcg, 75 days on / 42 days off schedule is the listed one."
+      "pt": "Modula vinculação, stress e tónus autonómico; 75 dias on / 42 off.",
+      "en": "Modulates bonding, stress and autonomic tone; 75 days on / 42 off."
      }
     },
     {
      "name": "Glutathione",
      "dose": "100mg – 1x/semana – sábado",
      "why": {
-      "pt": "O glutatião é o principal antioxidante intracelular e substrato da fase II. A fase II é fraca (GSTM1 nulo provável) e a glicina plasmática estava baixa a 25-08-2026; a NAC + glicina cobrem a síntese endógena. Os 100 mg, 1x/semana ao sábado, são a dose e o dia listados.",
-      "en": "Glutathione is the main intracellular antioxidant and a phase II substrate. Phase II is weak (probable GSTM1 null) and plasma glycine was low on 25-08-2026; NAC + glycine cover endogenous synthesis. The 100 mg, once weekly on Saturday dose and day are the listed schedule."
+      "pt": "Principal antioxidante intracelular e substrato da fase II; 100 mg ao sábado. Fase II fraca: GSTM1 nulo provável.",
+      "en": "Main intracellular antioxidant and phase II substrate; 100 mg on Saturday. Weak phase II: probable GSTM1 null."
      }
     }
    ]
@@ -428,40 +428,40 @@
      "name": "SS-31 + 5-AMINO-1Q",
      "dose": "25mg everyday for 21 days + 100mg",
      "why": {
-      "pt": "O SS-31 (elamipretide) estabiliza a cardiolipina mitocondrial; o 5-amino-1MQ inibe a NNMT e altera o NAD+/metilação. Não há SNP pessoal destes compostos; o perfil mitocondrial tem SIRT3/UCP1/PPARA ligeiros e a ALT estava em 67,9 U/L a 25-08-2026. A pauta 25 mg/dia durante 21 dias + 100 mg é o ciclo listado, 2x por ano.",
-      "en": "SS-31 (elamipretide) stabilises mitochondrial cardiolipin; 5-amino-1MQ inhibits NNMT and shifts NAD+/methylation. No personal SNP for these compounds is on record; the mitochondrial profile has mild SIRT3/UCP1/PPARA findings and ALT was 67.9 U/L on 25-08-2026. The 25 mg daily for 21 days + 100 mg schedule is the listed cycle, twice a year."
+      "pt": "SS-31 estabiliza a cardiolipina; o 5-amino-1MQ inibe a NNMT. Ciclo de 21 dias, duas vezes por ano.",
+      "en": "SS-31 stabilises cardiolipin; 5-amino-1MQ inhibits NNMT. Listed 21-day cycle, twice a year."
      }
     },
     {
      "name": "MOTS-C",
      "dose": "5mg every 5 days for 21 days",
      "why": {
-      "pt": "O MOTS-C é um péptido mitocondrial que ativa a AMPK e a homeostase metabólica. A 25-08-2026 o HOMA-IR estava em 2,1 e a insulina em jejum em 11,6 µU/mL; não há SNP pessoal de MOTS-C. A pauta 5 mg a cada 5 dias durante 21 dias é o ciclo listado.",
-      "en": "MOTS-C is a mitochondrial peptide that activates AMPK and metabolic homeostasis. On 25-08-2026 HOMA-IR was 2.1 and fasting insulin 11.6 µU/mL; no personal MOTS-C SNP is on record. The 5 mg every 5 days for 21 days schedule is the listed cycle."
+      "pt": "Péptido mitocondrial que ativa a AMPK e a homeostase metabólica. Ciclo de 21 dias, duas vezes por ano.",
+      "en": "Mitochondrial peptide that activates AMPK and metabolic homeostasis. 21-day cycle, twice a year."
      }
     },
     {
      "name": "Humanin",
      "dose": "5mg 2x week for 21 days",
      "why": {
-      "pt": "A humanina é um péptido mitocondrial citoprotetor, estudado em stress neuronal e metabólico. Não há SNP pessoal de humanina; o Alzheimer está no percentil 75 apesar de APOE ε3/ε3. A pauta 5 mg 2x/semana durante 21 dias é o ciclo listado.",
-      "en": "Humanin is a cytoprotective mitochondrial peptide studied in neuronal and metabolic stress. No personal humanin SNP is on record; Alzheimer’s is at percentile 75 despite APOE ε3/ε3. The 5 mg twice weekly for 21 days schedule is the listed cycle."
+      "pt": "Péptido mitocondrial citoprotetor em stress neuronal e metabólico. Alzheimer genómico no percentil 75.",
+      "en": "Cytoprotective mitochondrial peptide in neuronal and metabolic stress. Genomic Alzheimer’s at percentile 75."
      }
     },
     {
      "name": "Thymosin Alpha-1 & Thymalin",
      "dose": "1.6 mg 2x week for 20 days & 10 days 10mg a day",
      "why": {
-      "pt": "A timosina alfa-1 e a timalina modulam a maturação de células T e a imunossenescência. As infeções genéticas estão acima da média (pneumonia no percentil 84, infeção urinária no 93,8); não há SNP pessoal destes péptidos. A pauta 1.6 mg 2x/semana durante 20 dias e 10 mg/dia durante 10 dias é o ciclo listado.",
-      "en": "Thymosin alpha-1 and thymalin modulate T-cell maturation and immunosenescence. Genetic infection risk is above average (pneumonia at percentile 84, urinary infection at 93.8); no personal SNP for these peptides is on record. The 1.6 mg twice weekly for 20 days and 10 mg/day for 10 days schedule is the listed cycle."
+      "pt": "Modulam células T e a imunossenescência. Pneumonia no percentil 84 e infeção urinária no 93,8.",
+      "en": "Modulate T cells and immunosenescence. Pneumonia at percentile 84 and urinary infection at 93.8."
      }
     },
     {
      "name": "FOX04-DRI",
      "dose": "3mg EOD for 5 days",
      "why": {
-      "pt": "O FOXO4-DRI é um péptido senolítico que interrompe a sobrevivência de células senescentes via FOXO4–p53. Não há SNP pessoal de FOXO4; o alvo é uma via universal de senescência. A pauta 3 mg em dias alternados durante 5 dias é o ciclo listado, sem sobreposição com a rapamicina.",
-      "en": "FOXO4-DRI is a senolytic peptide that disrupts senescent-cell survival via FOXO4–p53. No personal FOXO4 SNP is on record; the target is a universal senescence pathway. The 3 mg every other day for 5 days schedule is the listed cycle, without overlapping rapamycin."
+      "pt": "Senolítico que interrompe a sobrevivência de células senescentes via FOXO4–p53. 3 mg em dias alternados, 5 dias.",
+      "en": "Senolytic that disrupts senescent-cell survival via FOXO4–p53. 3 mg every other day, for 5 days."
      }
     }
    ]
@@ -476,120 +476,120 @@
      "name": "Dapagliflozin",
      "dose": "10mg",
      "why": {
-      "pt": "A dapagliflozina inibe o SGLT2, aumenta a glicosúria e protege rim e coração, com efeito na ferritina. O rim genético é favorável (DRC no percentil 13), mas a 25-08-2026 o rácio albumina/creatinina urinária estava em 66,7 µg/mg e a glicose urinária 2+; a ferritina estava em 310 ng/mL. Os 10 mg/dia são a dose listada; a PGx de 632 fármacos não pede alteração de dose.",
-      "en": "Dapagliflozin inhibits SGLT2, increases glycosuria and protects kidney and heart, with an effect on ferritin. Genetic kidney risk is favourable (CKD at percentile 13), but on 25-08-2026 the urine albumin/creatinine ratio was 66.7 µg/mg and urine glucose 2+; ferritin was 310 ng/mL. The 10 mg/day dose is the listed amount; the 632-drug PGx report asks for no dose change."
+      "pt": "Inibe o SGLT2, aumenta a glicosúria e protege rim e coração. HFE H63D: efeito útil na sobrecarga de ferro.",
+      "en": "Inhibits SGLT2, increases glycosuria and protects kidney and heart. HFE H63D: useful effect on iron overload."
      }
     },
     {
      "name": "Acarbose",
      "dose": "200mg, 1-2x dia",
      "why": {
-      "pt": "A acarbose inibe a alfa-glucosidase intestinal, achata os picos pós-prandiais e é um fármaco de longevidade no ITP. O TCF7L2 é C/T e o MTNR1B C/G, com ponto fraco nos picos e nas refeições tardias; a 25-08-2026 a glicose em jejum estava em 73,3 mg/dL e a HbA1c em 4,8%. A pauta 200 mg, 1–2x/dia, é a listada; a hipoglicemia, se ocorrer, corrige-se com dextrose.",
-      "en": "Acarbose inhibits intestinal alpha-glucosidase, flattens post-prandial peaks and is an ITP longevity drug. TCF7L2 is C/T and MTNR1B C/G, with a weak point at peaks and late meals; on 25-08-2026 fasting glucose was 73.3 mg/dL and HbA1c 4.8%. The 200 mg, 1–2×/day schedule is the listed one; hypoglycaemia, if it occurs, is treated with dextrose."
+      "pt": "Inibe a alfa-glucosidase intestinal e achata os picos pós-prandiais. TCF7L2 C/T e MTNR1B C/G.",
+      "en": "Inhibits intestinal alpha-glucosidase and flattens post-prandial peaks. TCF7L2 C/T and MTNR1B C/G."
      }
     },
     {
      "name": "Imeglimin",
      "dose": "1000mg, 2x dia",
      "why": {
-      "pt": "A imeglimina melhora a função mitocondrial da célula beta e a sensibilidade à insulina, sem o perfil da metformina. A célula beta tem TCF7L2 C/T, SLC30A8 e KCNJ11 em homozigotia de risco; a 25-08-2026 o HOMA-IR estava em 2,1. Os 1000 mg, 2x/dia, são a dose listada; a metformina é considerada redundante com a imeglimina.",
-      "en": "Imeglimin improves beta-cell mitochondrial function and insulin sensitivity, without the metformin profile. The beta cell has TCF7L2 C/T plus homozygous risk SLC30A8 and KCNJ11; on 25-08-2026 HOMA-IR was 2.1. The 1000 mg, 2×/day dose is the listed amount; metformin is considered redundant with imeglimin."
+      "pt": "Melhora a mitocôndria da célula beta e a sensibilidade à insulina. TCF7L2 C/T, SLC30A8 e KCNJ11 em homozigotia de risco.",
+      "en": "Improves beta-cell mitochondria and insulin sensitivity. TCF7L2 C/T, plus homozygous risk SLC30A8 and KCNJ11."
      }
     },
     {
      "name": "Telmisartan",
      "dose": "20mg",
      "why": {
-      "pt": "O telmisartan bloqueia o recetor AT1 e tem ação PPAR-γ parcial, baixando a pressão e protegendo rim e vaso. Não há SNP pessoal de resposta ao telmisartan; o 9p21 é homozigoto de risco e a 25-08-2026 o rácio albumina/creatinina urinária estava em 66,7 µg/mg. Os 20 mg/dia são a dose listada; o potássio estava em 3,97 mmol/L e o protocolo evita potássio em comprimido com este fármaco.",
-      "en": "Telmisartan blocks the AT1 receptor and has partial PPAR-γ activity, lowering blood pressure and protecting kidney and vessels. No personal telmisartan-response SNP is on record; 9p21 is homozygous risk and on 25-08-2026 the urine albumin/creatinine ratio was 66.7 µg/mg. The 20 mg/day dose is the listed amount; potassium was 3.97 mmol/L and the protocol avoids potassium tablets with this drug."
+      "pt": "Bloqueia o recetor AT1, baixa a pressão e protege rim e vaso. 9p21 homozigoto de risco.",
+      "en": "Blocks the AT1 receptor, lowers blood pressure and protects kidney and vessels. Homozygous risk 9p21."
      }
     },
     {
      "name": "Bempedoic acid",
      "dose": "180mg",
      "why": {
-      "pt": "O ácido bempedoico inibe a ATP-citrato liase hepática e baixa a síntese de colesterol a montante da HMG-CoA redutase. A regra clínica é LDL e ApoB quanto mais baixos melhor, sem mínimo; a 25-08-2026 a LDL estava em 21,76 mg/dL e a ApoB em 30 mg/dL. Os 180 mg/dia são a dose listada; a PGx não pede alteração, e o ácido úrico estava em 5,1 mg/dL.",
-      "en": "Bempedoic acid inhibits hepatic ATP-citrate lyase and lowers cholesterol synthesis upstream of HMG-CoA reductase. The clinical rule is LDL and ApoB lower-the-better with no floor; on 25-08-2026 LDL was 21.76 mg/dL and ApoB 30 mg/dL. The 180 mg/day dose is the listed amount; PGx asks for no change, and uric acid was 5.1 mg/dL."
+      "pt": "Inibe a ATP-citrato liase hepática e baixa a síntese de colesterol. LDL e ApoB: quanto mais baixos, melhor.",
+      "en": "Inhibits hepatic ATP-citrate lyase and lowers cholesterol synthesis. LDL and ApoB: the lower the better."
      }
     },
     {
      "name": "Ezetimibe",
      "dose": "10mg",
      "why": {
-      "pt": "A ezetimiba bloqueia o NPC1L1 e reduz a absorção intestinal de colesterol. A mesma regra de LDL/ApoB aplica-se; a 25-08-2026 a LDL estava em 21,76 mg/dL. Os 10 mg/dia são a dose listada, em combinação com a restante terapêutica hipolipemiante.",
-      "en": "Ezetimibe blocks NPC1L1 and reduces intestinal cholesterol absorption. The same LDL/ApoB rule applies; on 25-08-2026 LDL was 21.76 mg/dL. The 10 mg/day dose is the listed amount, combined with the rest of the lipid-lowering therapy."
+      "pt": "Bloqueia o NPC1L1 e reduz a absorção intestinal de colesterol. LDL e ApoB: quanto mais baixos, melhor.",
+      "en": "Blocks NPC1L1 and reduces intestinal cholesterol absorption. LDL and ApoB: the lower the better."
      }
     },
     {
      "name": "Pitavastatin",
      "dose": "4mg",
      "why": {
-      "pt": "A pitavastatina inibe a HMG-CoA redutase e baixa a LDL e a ApoB. O SLCO1B1 não tem *5, pelo que as estatinas podem usar-se na dose desejada; a 25-08-2026 a LDL estava em 21,76 mg/dL e a ApoB em 30 mg/dL, e a regra é quanto mais baixo melhor. Os 4 mg/dia são a dose listada.",
-      "en": "Pitavastatin inhibits HMG-CoA reductase and lowers LDL and ApoB. SLCO1B1 has no *5, so statins can be used at the desired dose; on 25-08-2026 LDL was 21.76 mg/dL and ApoB 30 mg/dL, and the rule is lower-the-better. The 4 mg/day dose is the listed amount."
+      "pt": "Inibe a HMG-CoA redutase e baixa a LDL e a ApoB. SLCO1B1 sem *5: estatina na dose desejada.",
+      "en": "Inhibits HMG-CoA reductase and lowers LDL and ApoB. SLCO1B1 without *5: statin at the desired dose."
      }
     },
     {
      "name": "Inclisiran (PCSK9)",
      "dose": "",
      "why": {
-      "pt": "O inclisiran é um siRNA que silencia a PCSK9 hepática e aumenta a reciclagem do recetor da LDL. A regra clínica é LDL e ApoB quanto mais baixos melhor, sem mínimo; a 25-08-2026 a LDL estava em 21,76 mg/dL e a ApoB em 30 mg/dL. A linha listada não traz dose numérica; o protocolo genético pede para discutir retomar inclisiran ou um anti-PCSK9.",
-      "en": "Inclisiran is an siRNA that silences hepatic PCSK9 and increases LDL-receptor recycling. The clinical rule is LDL and ApoB lower-the-better with no floor; on 25-08-2026 LDL was 21.76 mg/dL and ApoB 30 mg/dL. The listed line has no numeric dose; the genetic protocol asks to discuss restarting inclisiran or an anti-PCSK9."
+      "pt": "siRNA que silencia a PCSK9 hepática e aumenta a reciclagem do recetor da LDL. LDL e ApoB: quanto mais baixos, melhor.",
+      "en": "siRNA that silences hepatic PCSK9 and increases LDL-receptor recycling. LDL and ApoB: the lower the better."
      }
     },
     {
      "name": "Isotretinoin",
      "dose": "40mg, 1x semana – quarta",
      "why": {
-      "pt": "A isotretinoína reduz a atividade sebácea e é usada aqui em dose baixa intermitente. O melanoma está no percentil 18 (baixo), mas o número de nevos está no 88 e a pele inflamatória no 90,4; a PGx pede só monitorizar fígado e lípidos (CYP2C8 normal; CYP2C9*3 pode subir ligeiramente a exposição). Os 40 mg, 1x/semana à quarta, são a dose e o dia listados; a ALT a 67,9 U/L e o retinol a 926,52 ng/mL a 25-08-2026 pedem vigilância hepática e zero retinol extra.",
-      "en": "Isotretinoin reduces sebaceous activity and is used here at a low intermittent dose. Melanoma is at percentile 18 (low), but naevus count is at 88 and inflammatory skin at 90.4; PGx asks only to monitor liver and lipids (normal CYP2C8; CYP2C9*3 may slightly raise exposure). The 40 mg, once weekly on Wednesday dose and day are the listed schedule; ALT at 67.9 U/L and retinol at 926.52 ng/mL on 25-08-2026 call for liver monitoring and no extra retinol."
+      "pt": "Reduz a atividade sebácea; 40 mg à quarta, uma vez por semana. Melanoma no percentil 18; nevos no percentil 88.",
+      "en": "Reduces sebaceous activity; 40 mg on Wednesday, once weekly. Melanoma at percentile 18; naevi at percentile 88."
      }
     },
     {
      "name": "Rapamycin",
      "dose": "2mg, 1x/6 semanas",
      "why": {
-      "pt": "A rapamicina inibe o mTORC1, induz autofagia e é o fármaco de longevidade com maior evidência em mamíferos. O CYP3A5 é expressor (*1/*3), pelo que a exposição por mg é menor e o protocolo pede doseamento de sirolimus 24–48 h após a toma. Os 2 mg, 1x/6 semanas, ao sábado de manhã, são a dose, o intervalo e o dia listados; a PGx não pede mudança de dose, só monitorização por níveis.",
-      "en": "Rapamycin inhibits mTORC1, induces autophagy and is the longevity drug with the strongest mammalian evidence. CYP3A5 is an expresser (*1/*3), so exposure per mg is lower and the protocol asks for a sirolimus level 24–48 h after the dose. The 2 mg, every 6 weeks, Saturday-morning schedule is the listed dose, interval and day; PGx asks for no dose change, only level monitoring."
+      "pt": "Inibe o mTORC1 e induz autofagia; 2 mg a cada 6 semanas, sábado de manhã. CYP3A5 *1/*3 expressor.",
+      "en": "Inhibits mTORC1 and induces autophagy; 2 mg every 6 weeks, Saturday morning. CYP3A5 *1/*3 expresser."
      }
     },
     {
      "name": "Cialis",
      "dose": "5mg",
      "why": {
-      "pt": "O tadalafil (Cialis) inibe a PDE5, melhora a função endotelial e o fluxo, e tem uso contínuo em dose baixa. A disfunção erétil genética está no percentil 15; o glaucoma está no percentil 85, pelo que a pressão intraocular e o nervo ótico merecem vigilância. Os 5 mg/dia são a dose listada; a PGx de 632 fármacos não pede alteração.",
-      "en": "Tadalafil (Cialis) inhibits PDE5, improves endothelial function and flow, and is used continuously at a low dose. Genetic erectile dysfunction is at percentile 15; glaucoma is at percentile 85, so intraocular pressure and the optic nerve warrant monitoring. The 5 mg/day dose is the listed amount; the 632-drug PGx report asks for no change."
+      "pt": "Inibe a PDE5 e melhora o fluxo endotelial, em dose baixa contínua. Glaucoma no percentil 85: vigiar o nervo ótico.",
+      "en": "Inhibits PDE5 and improves endothelial flow, at a continuous low dose. Glaucoma at percentile 85: watch the optic nerve."
      }
     },
     {
      "name": "Trazodone",
      "dose": "25mg",
      "why": {
-      "pt": "A trazodona em dose baixa antagoniza 5-HT2A e H1 e consolida o sono. A insónia genética está no percentil 80 e a depressão no 85; o CYP2D6 é *1/*2 provável e o CYP3A4 *1/*1. Os 25 mg são a dose listada para o sono, sem alteração PGx de dose.",
-      "en": "Low-dose trazodone antagonises 5-HT2A and H1 and consolidates sleep. Genetic insomnia is at percentile 80 and depression at 85; CYP2D6 is probable *1/*2 and CYP3A4 *1/*1. The 25 mg dose is the listed sleep amount, with no PGx dose change."
+      "pt": "Dose baixa antagoniza 5-HT2A e H1 e consolida o sono. Insónia genética no percentil 80.",
+      "en": "Low dose antagonises 5-HT2A and H1 and consolidates sleep. Genetic insomnia at percentile 80."
      }
     },
     {
      "name": "LDN",
      "dose": "4.5mg",
      "why": {
-      "pt": "A naltrexona em dose baixa (LDN) modula de forma transitória os recetores opioides e a micróglia, com efeito imunomodulador. Não há SNP pessoal de naltrexona; a PGx de 632 fármacos considera a naltrexona em dose baixa compatível, sem mudança de dose. Os 4.5 mg são a dose listada.",
-      "en": "Low-dose naltrexone (LDN) transiently modulates opioid receptors and microglia, with an immunomodulatory effect. No personal naltrexone SNP is on record; the 632-drug PGx report treats low-dose naltrexone as compatible, with no dose change. The 4.5 mg dose is the listed amount."
+      "pt": "Modula de forma transitória os recetores opioides e a micróglia, com efeito imunomodulador.",
+      "en": "Low-dose naltrexone transiently modulates opioid receptors and microglia, with an immunomodulatory effect."
      }
     },
     {
      "name": "17-alfa estradiol",
      "dose": "0.5mg",
      "why": {
-      "pt": "O 17-alfa estradiol é um estereoisómero com pouca atividade estrogénica clássica, usado por via tópica/protocolo de longevidade e de folículo. A 25-08-2026 o estradiol estava em 51 pg/mL (alvo 20–35) e a SHBG em 40,9 nmol/L; não há SNP pessoal de 17α-estradiol. Os 0.5 mg são a dose listada; as análises de estradiol prevalecem para vigilância.",
-      "en": "17-alpha estradiol is a stereoisomer with little classical oestrogenic activity, used in a topical/longevity and follicle protocol. On 25-08-2026 oestradiol was 51 pg/mL (target 20–35) and SHBG 40.9 nmol/L; no personal 17α-estradiol SNP is on record. The 0.5 mg dose is the listed amount; oestradiol labs take precedence for monitoring."
+      "pt": "Esteroisómero com pouca atividade estrogénica clássica, no protocolo de longevidade e folículo.",
+      "en": "Stereoisomer with little classical oestrogenic activity, in the longevity and follicle protocol."
      }
     },
     {
      "name": "Tafero-EM [Emtricitabina (200 mg) Tenofovir Alafenamida (25 mg)]",
      "dose": "12 semanas por ano",
      "why": {
-      "pt": "A emtricitabina + tenofovir alafenamida é um esquema antirretroviral de inibição da transcriptase reversa, usado aqui em ciclos anuais. Não há SNP pessoal destes antirretrovirais em registo; o VIH ELISA a 25-08-2026 estava negativo (0,21). A pauta 12 semanas por ano, com 200 mg + 25 mg, é a listada; a creatinina estava em 0,8 mg/dL e a cistatina C em 0,66 mg/L.",
-      "en": "Emtricitabine + tenofovir alafenamide is a reverse-transcriptase inhibitor antiretroviral regimen, used here in yearly cycles. No personal SNP for these antiretrovirals is on record; HIV ELISA on 25-08-2026 was negative (0.21). The 12 weeks per year schedule, with 200 mg + 25 mg, is the listed one; creatinine was 0.8 mg/dL and cystatin C 0.66 mg/L."
+      "pt": "Inibe a transcriptase reversa da emtricitabina e do tenofovir; ciclo de 12 semanas por ano.",
+      "en": "Emtricitabine plus tenofovir alafenamide inhibit reverse transcriptase in a 12-week yearly cycle."
      }
     }
    ]
