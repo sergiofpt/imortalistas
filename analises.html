@@ -11,7 +11,7 @@
 <script>(function(){var d=document.documentElement,t=null,l=null,q=/[?&]lang=(en|pt)(?:&|#|$)/i.exec(location.search);q=q&&q[1].toLowerCase();try{if(q)localStorage.setItem('lang',q);l=localStorage.getItem('lang');t=localStorage.getItem('theme')}catch(e){}if(q)l=q;if(l==='en')d.lang='en';if(t!=='dark'&&t!=='light')t='dark';d.setAttribute('data-theme',t)})()</script>
 <script src="sf.js"></script>
 <style>
-:root{--bg:#f5f7fa;--card:#fff;--ink:#14202e;--mut:#5b6b7d;--line:#e3e8ef;--acc:#1f5eff;--ok:#12a150;--okb:#e6f6ec;--warn:#d98a00;--warnb:#fff4dc;--bad:#d93636;--badb:#fde9e9;--na:#8a97a8;--nab:#eef1f5;--r:14px;--head:rgba(255,255,255,.94);--th:#fafbfd;--hov:#fafcff;--okt:#0b7a3b;--warnt:#9a5f00;--badt:#b02020;--nat:#56657a;--infob:#e8efff;--infot:#1f45b5;--noteb:#f0f5ff;--notel:#d7e3ff;--vok:#eefaf2;--vwarn:#fff6e3;--vwarnt:#8f5800;--vbad:#fdeeee;--vna:#3b4a5c;--open:#f3f7ff;--det:#fbfcfe;--grid:#eef1f5;--chok:#e6f6ec;--actfg:#fff;--hero1:#0f2747;--hero2:#1f5eff;color-scheme:light}
+:root{--bg:#f5f7fa;--card:#fff;--ink:#14202e;--mut:#5b6b7d;--line:#e3e8ef;--acc:#1f5eff;--perf:#0b6f86;--perfb:#d4f3f8;--perft:#075868;--ok:#12a150;--okb:#e6f6ec;--warn:#d98a00;--warnb:#fff4dc;--bad:#d93636;--badb:#fde9e9;--na:#8a97a8;--nab:#eef1f5;--r:14px;--head:rgba(255,255,255,.94);--th:#fafbfd;--hov:#fafcff;--okt:#0b7a3b;--warnt:#9a5f00;--badt:#b02020;--nat:#56657a;--infob:#e8efff;--infot:#1f45b5;--noteb:#f0f5ff;--notel:#d7e3ff;--vperf:#e5f7fa;--vok:#eefaf2;--vwarn:#fff6e3;--vwarnt:#8f5800;--vbad:#fdeeee;--vna:#3b4a5c;--open:#f3f7ff;--det:#fbfcfe;--grid:#eef1f5;--chperf:#c9eef4;--chok:#e6f6ec;--actfg:#fff;--hero1:#0f2747;--hero2:#1f5eff;color-scheme:light}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:78px}
 body{margin:0;font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
@@ -47,7 +47,7 @@ h3{font-size:16px;margin:18px 0 8px}
 
 
 .pill{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:999px;white-space:nowrap}
-.pill.ok{background:var(--okb);color:var(--okt)}.pill.warn{background:var(--warnb);color:var(--warnt)}.pill.bad{background:var(--badb);color:var(--badt)}.pill.na{background:var(--nab);color:var(--nat)}.pill.info{background:var(--infob);color:var(--infot)}
+.pill.perf{background:var(--perfb);color:var(--perft);box-shadow:inset 0 0 0 1px var(--perf)}.pill.ok{background:var(--okb);color:var(--okt)}.pill.warn{background:var(--warnb);color:var(--warnt)}.pill.bad{background:var(--badb);color:var(--badt)}.pill.na{background:var(--nab);color:var(--nat)}.pill.info{background:var(--infob);color:var(--infot)}
 table{width:100%;border-collapse:collapse;font-size:13.5px}
 th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.3px;color:var(--mut);font-weight:700;padding:9px 10px;border-bottom:2px solid var(--line);background:var(--th);position:sticky;top:0}
 td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
@@ -94,7 +94,7 @@ footer{max-width:1240px;margin:0 auto;padding:0 20px 40px;color:var(--mut);font-
 .await{display:inline-flex;gap:6px;align-items:center;background:var(--nab);color:var(--vna);border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:600}
 th.dcol,td.v,td.dl{text-align:right}
 td.v{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
-td.v.ok{background:var(--vok);color:var(--okt)}td.v.warn{background:var(--vwarn);color:var(--vwarnt)}td.v.bad{background:var(--vbad);color:var(--badt)}td.v.na{color:var(--vna)}
+td.v.perf{background:var(--vperf);color:var(--perft);font-weight:700}td.v.ok{background:var(--vok);color:var(--okt)}td.v.warn{background:var(--vwarn);color:var(--vwarnt)}td.v.bad{background:var(--vbad);color:var(--badt)}td.v.na{color:var(--vna)}
 td.v.miss{color:var(--na);font-weight:500}
 th.dcol small{display:block;font-weight:500;text-transform:none;letter-spacing:0;color:var(--mut)}
 th.dcol.a{color:var(--ink)}
@@ -113,8 +113,8 @@ tr.det:hover td{background:var(--det)}
 .det .msg{margin:8px 0 0}
 @media(max-width:640px){.ctrl select{flex:1 1 100%}}
 @media print{header.top{position:static}.tw.tall{max-height:none}}
-html[data-theme="dark"]{color-scheme:dark;--bg:#0e141d;--card:#161e2a;--ink:#e5eaf1;--mut:#9aa7b8;--line:#2a3545;--acc:#7a9dff;--ok:#34c47a;--okb:#11321f;--warn:#e8a63f;--warnb:#36290f;--bad:#f06464;--badb:#3b1a1d;--na:#7f8c9e;--nab:#222b39;
---head:rgba(16,22,32,.92);--th:#1b2431;--hov:#1b2432;--okt:#63d99a;--warnt:#f2bf6b;--badt:#ff8f8f;--nat:#aeb9c8;--infob:#1d2a4a;--infot:#a3bcff;--noteb:#152038;--notel:#2a3b63;--vok:#13301f;--vwarn:#33280f;--vwarnt:#f2bf6b;--vbad:#3a1b1e;--vna:#c5cedb;--open:#1a2640;--det:#121923;--grid:#263142;--chok:#143524;--actfg:#0e141d;--hero1:#0b1a31;--hero2:#1c3f9e}
+html[data-theme="dark"]{color-scheme:dark;--bg:#0e141d;--card:#161e2a;--ink:#e5eaf1;--mut:#9aa7b8;--line:#2a3545;--acc:#7a9dff;--perf:#3ec9dc;--perfb:#0e3340;--perft:#8ae4f0;--ok:#34c47a;--okb:#11321f;--warn:#e8a63f;--warnb:#36290f;--bad:#f06464;--badb:#3b1a1d;--na:#7f8c9e;--nab:#222b39;
+--head:rgba(16,22,32,.92);--th:#1b2431;--hov:#1b2432;--okt:#63d99a;--warnt:#f2bf6b;--badt:#ff8f8f;--nat:#aeb9c8;--infob:#1d2a4a;--infot:#a3bcff;--noteb:#152038;--notel:#2a3b63;--vperf:#12343c;--vok:#13301f;--vwarn:#33280f;--vwarnt:#f2bf6b;--vbad:#3a1b1e;--vna:#c5cedb;--open:#1a2640;--det:#121923;--grid:#263142;--chperf:#123f4a;--chok:#143524;--actfg:#0e141d;--hero1:#0b1a31;--hero2:#1c3f9e}
 html[data-theme="dark"] .filters input::placeholder{color:#7f8c9e}
 main a{color:var(--acc)}
 .secnav{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 16px}.secnav a{padding:5px 11px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);text-decoration:none;font-size:13px}.secnav a:hover{background:var(--nab)}
@@ -171,12 +171,12 @@ html[lang="en"] .l-pt{display:none}html:not([lang="en"]) .l-en{display:none}
 <div class="filters">
 <input id="q" type="search" placeholder="Procurar marcador…" data-ph-en="Search marker…" aria-label="Procurar marcador" data-al-en="Search marker">
 <select id="cat" aria-label="Categoria" data-al-en="Category"><option value="">Todas as categorias</option></select>
-<select id="st" aria-label="Estado" data-al-en="Status"><option value="" data-en="All statuses">Todos os estados</option><option value="bad" data-en="Out of range">Fora da referência</option><option value="warn" data-en="Outside optimal / acceptable">Fora do ótimo / aceitável</option><option value="ok" data-en="Optimal">Ótimo</option><option value="na" data-en="No target">Sem alvo</option></select>
+<select id="st" aria-label="Estado" data-al-en="Status"><option value="" data-en="All statuses">Todos os estados</option><option value="perfeito" data-en="Perfect">Perfeito</option><option value="otimo" data-en="Optimal">Ótimo</option><option value="fora_de_referencia" data-en="Out of reference">Fora da referência</option><option value="sem_alvo" data-en="No target">Sem alvo</option></select>
 <select id="sTr" aria-label="Tendência" data-al-en="Trend"><option value="" data-en="All trends">Todas as tendências</option><option value="good" data-en="Improved">Melhoraram</option><option value="bad" data-en="Worsened">Pioraram</option><option value="chg" data-en="Changed status">Mudaram de estado</option></select>
-<label><input type="checkbox" id="flagged"> <span class="l-pt">Só os que não estão no ótimo</span><span class="l-en">Only those not optimal</span></label>
+<label><input type="checkbox" id="flagged"> <span class="l-pt">Só os que não estão perfeitos</span><span class="l-en">Only those not perfect</span></label>
 <span class="mut small" id="count"></span>
 </div>
-<div class="legend" style="margin-bottom:10px"><span class="pill ok"><span class="l-pt">Ótimo</span><span class="l-en">Optimal</span></span><span class="pill warn"><span class="l-pt">Aceitável</span><span class="l-en">Acceptable</span></span><span class="pill warn"><span class="l-pt">Fora do ótimo</span><span class="l-en">Outside optimal</span></span><span class="pill bad"><span class="l-pt">Fora da referência</span><span class="l-en">Out of range</span></span><span class="pill na"><span class="l-pt">Sem alvo</span><span class="l-en">No target</span></span><span><span class="l-pt">· “Alvo” = alvo ótimo de longevidade · Δ = data principal vs data de comparação, quando escolhida (verde = aproxima-se do ótimo) · clique num marcador para ver a evolução</span><span class="l-en">· “Target” = optimal longevity target · Δ = main date vs comparison date, when one is chosen (green = moving towards optimal) · click a marker to see its trend</span></span></div>
+<div class="legend" style="margin-bottom:10px"><span class="pill perf"><span class="l-pt">Perfeito</span><span class="l-en">Perfect</span></span><span class="pill ok"><span class="l-pt">Ótimo</span><span class="l-en">Optimal</span></span><span class="pill bad"><span class="l-pt">Fora da referência</span><span class="l-en">Out of reference</span></span><span class="pill na"><span class="l-pt">Sem alvo</span><span class="l-en">No target</span></span><span><span class="l-pt">· “Alvo” = alvo Perfeito de longevidade · Ótimo = dentro da referência do laboratório · Δ = data principal vs data de comparação, quando escolhida (verde = aproxima-se do alvo) · clique num marcador para ver a evolução</span><span class="l-en">· “Target” = Perfect longevity target · Optimal = within the laboratory reference range · Δ = main date vs comparison date, when one is chosen (green = moving towards the target) · click a marker to see its trend</span></span></div>
 <div class="tw tall"><table id="bt"><thead></thead><tbody><tr><td class="mut"><span class="l-pt">A carregar…</span><span class="l-en">Loading…</span></td></tr></tbody></table></div>
 <p class="small mut"><span class="l-pt">Sem resultado no painel de 25-08-2026: bicarbonato, VDRL, lítio. As intolerâncias alimentares estão na secção própria, abaixo.</span><span class="l-en">No result in the 25-08-2026 panel: bicarbonate, VDRL, lithium. Food intolerances are in their own section, below.</span></p>
 </section>
@@ -216,7 +216,7 @@ html[lang="en"] .l-pt{display:none}html:not([lang="en"]) .l-en{display:none}
 let LANG='pt';try{if(localStorage.getItem('lang')==='en')LANG='en'}catch(e){}
 {const q=/[?&]lang=(en|pt)(?:&|#|$)/i.exec(location.search);if(q)LANG=q[1].toLowerCase()}  // ?lang=en|pt na URL (link para partilhar): manda e fica gravado (o <head> já o guardou em localStorage)
 const L=(p,e)=>LANG==='en'?e:p;
-const SL={otimo:['ok','Ótimo','Optimal'],aceitavel:['warn','Aceitável','Acceptable'],fora_do_otimo:['warn','Fora do ótimo','Outside optimal'],fora_de_referencia:['bad','Fora da referência','Out of range'],sem_alvo:['na','Sem alvo','No target'],intolerante:['bad','Intolerante','Intolerant'],nao_intolerante:['ok','Não intolerante','Not intolerant']};
+const SL={perfeito:['perf','Perfeito','Perfect'],otimo:['ok','Ótimo','Optimal'],fora_de_referencia:['bad','Fora da referência','Out of reference'],sem_alvo:['na','Sem alvo','No target'],intolerante:['bad','Intolerante','Intolerant'],nao_intolerante:['ok','Não intolerante','Not intolerant']};
 const lab=s=>SL[s][LANG==='en'?2:1];
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const pt=s=>LANG==='en'?s:(/^-?\d+(\.\d+)?$/.test(s)?s.replace('.',','):s);
@@ -234,11 +234,12 @@ const fv=v=>typeof v==='number'?(LANG==='en'?String(v):String(v).replace('.',','
 function estado(v,rmin,rmax,omin,omax,regras){regras=regras||[];if(!isNum(v))return 'sem_alvo';v=toNum(v);
  if(regras.includes('acima_do_otimo_fora')&&has(omax)&&v>=omax)return 'fora_de_referencia';
  if(regras.includes('sem_limite_inferior'))rmin=null;
- if(!has(omin)&&!has(omax)&&!has(rmin)&&!has(rmax))return 'sem_alvo';
- if((!has(omin)||v>=omin)&&(!has(omax)||v<=omax))return 'otimo';
- if(!((!has(rmin)||v>=rmin)&&(!has(rmax)||v<=rmax)))return 'fora_de_referencia';
- const lo=has(omin)?omin:0,marg=has(omax)?0.25*(omax-lo):0.10*Math.abs(omin),dist=(has(omin)&&v<omin)?omin-v:v-omax;
- return dist<=marg?'aceitavel':'fora_do_otimo';}
+ const hasO=has(omin)||has(omax),hasR=has(rmin)||has(rmax);
+ if(!hasO&&!hasR)return 'sem_alvo';
+ if(hasO&&(!has(omin)||v>=omin)&&(!has(omax)||v<=omax))return 'perfeito';
+ if(hasR&&!((!has(rmin)||v>=rmin)&&(!has(rmax)||v<=rmax)))return 'fora_de_referencia';
+ if(!hasR)return hasO?'otimo':'sem_alvo';
+ return 'otimo';}
 // intolerâncias alimentares: limite = ref_max do laboratório; acima = intolerante (inclui limítrofe), igual/abaixo = não intolerante (mesma regra de adicionar_colheita.py)
 function intolSt(r){const t=String(r.v??'').trim();if(/neg|n[ãa]o detet|not detect/i.test(t))return 'nao_intolerante';if(/pos|elev|lim[ií]tr|border|equ[ií]v|duvid|d[uú]bi/i.test(t))return 'intolerante';
  let cut=has(r.ref_max)?r.ref_max:null;if(cut===null&&r.ref){const m=String(r.ref).match(/(?:normal|negativ\w*)\s*(≤|<=|<)\s*(\d+(?:[.,]\d+)?)/i);if(m)cut=parseFloat(m[2].replace(',','.'))-(m[1]==='<'?1e-9:0)}
@@ -275,10 +276,12 @@ function chartSVG(row,cols){const pts=cols.slice().sort((a,b)=>a.data<b.data?-1:
  const cl=v=>Math.max(T,Math.min(H-B,Y(v)));let g='';const boxes=[];// caixas ocupadas [x1,y1,x2,y2]
  const hit=(b)=>boxes.some(o=>b[0]<o[2]&&b[2]>o[0]&&b[1]<o[3]&&b[3]>o[1]);
  const txt=(x,y,t,fs,anc,sty,bold)=>{const w=tw(t,fs,bold),x1=anc==='end'?x-w:anc==='middle'?x-w/2:x;boxes.push([x1-1,y-fs*0.8,x1+w+1,y+fs*0.25]);return `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}"${anc!=='start'?` text-anchor="${anc}"`:''} font-size="${fs}"${bold?' font-weight="700"':''} style="fill:var(${sty})">${esc(t)}</text>`};
- // faixa ótima / não intolerante + legenda no topo (fora da área dos pontos)
+ // faixa da referência do laboratório (Ótimo) e faixa Perfeito + legendas no topo
+ if(!iI&&!semAlvo&&(has(rr.ref_min)||has(rr.ref_max))){const y1=cl(has(rr.ref_max)?rr.ref_max:hi),y2=cl(has(rr.ref_min)?rr.ref_min:lo);if(y2-y1>1){g+=`<rect x="${Lm}" y="${y1.toFixed(1)}" width="${W-Lm-R}" height="${(y2-y1).toFixed(1)}" style="fill:var(--chok);opacity:.85"/>`;
+  const rg=has(rr.ref_min)&&has(rr.ref_max)?fv(rr.ref_min)+'–'+fv(rr.ref_max):has(rr.ref_max)?'≤ '+fv(rr.ref_max):'≥ '+fv(rr.ref_min);g+=`<rect x="${Lm}" y="5" width="12" height="9" rx="2" style="fill:var(--chok);stroke:var(--okt)" stroke-width="0.8"/>`+txt(Lm+16,13,L('ótimo','optimal')+' '+rg,10,'start','--okt')}}
  const bmax=iI?rr.ref_max:row.omax,bmin=iI?null:row.omin;
- if(has(bmin)||has(bmax)){const y1=cl(has(bmax)?bmax:hi),y2=cl(has(bmin)?bmin:lo);if(y2-y1>1){g+=`<rect x="${Lm}" y="${y1.toFixed(1)}" width="${W-Lm-R}" height="${(y2-y1).toFixed(1)}" style="fill:var(--chok)"/>`;
-  const rg=iI?'≤ '+fv(bmax):has(bmin)&&has(bmax)?fv(bmin)+'–'+fv(bmax):has(bmax)?'≤ '+fv(bmax):'≥ '+fv(bmin);const lt=(iI?L('não intolerante','not intolerant'):L('ótimo','optimal'))+' '+rg;g+=`<rect x="${Lm}" y="5" width="12" height="9" rx="2" style="fill:var(--chok);stroke:var(--okt)" stroke-width="0.8"/>`+txt(Lm+16,13,lt,10,'start','--okt')}}
+ if(has(bmin)||has(bmax)){const y1=cl(has(bmax)?bmax:hi),y2=cl(has(bmin)?bmin:lo);if(y2-y1>1){g+=`<rect x="${Lm}" y="${y1.toFixed(1)}" width="${W-Lm-R}" height="${(y2-y1).toFixed(1)}" style="fill:var(${iI?'--chok':'--chperf'})"/>`;
+  const rg=iI?'≤ '+fv(bmax):has(bmin)&&has(bmax)?fv(bmin)+'–'+fv(bmax):has(bmax)?'≤ '+fv(bmax):'≥ '+fv(bmin);const lt=(iI?L('não intolerante','not intolerant'):L('perfeito','perfect'))+' '+rg;const lx=(!iI&&!semAlvo&&(has(rr.ref_min)||has(rr.ref_max)))?Lm+150:Lm;g+=`<rect x="${lx}" y="5" width="12" height="9" rx="2" style="fill:var(${iI?'--chok':'--chperf'});stroke:var(${iI?'--okt':'--perft'})" stroke-width="0.8"/>`+txt(lx+16,13,lt,10,'start',iI?'--okt':'--perft')}}
  // eixo y: valores redondos
  for(let v=lo;v<=hi+st*1e-6;v+=st){const yy=Y(v);g+=`<line x1="${Lm}" x2="${W-R}" y1="${yy.toFixed(1)}" y2="${yy.toFixed(1)}" style="stroke:var(--grid)"/>`+txt(Lm-6,yy+3.5,fnum(v,sd),10,'end','--mut')}
  // linhas de referência: rótulo na margem direita (sem colisão com os valores do eixo, que estão à esquerda)
@@ -287,14 +290,14 @@ function chartSVG(row,cols){const pts=cols.slice().sort((a,b)=>a.data<b.data?-1:
  if(refs.length===2&&refs[1].ly-refs[0].ly<12)refs[0].ly=refs[1].ly-12;
  refs.forEach(r=>{boxes.push([Lm,r.y-2,W-R,r.y+2]);g+=`<line x1="${Lm}" x2="${W-R}" y1="${r.y.toFixed(1)}" y2="${r.y.toFixed(1)}" style="stroke:var(--bad)" stroke-dasharray="4 3" stroke-width="1"/>`+txt(W-R+5,r.ly,(iI?L('limite','cut-off'):'ref.')+' '+fv(r.b),9.5,'start','--badt')});
  if(n>1)g+=`<polyline fill="none" style="stroke:var(--acc)" stroke-width="2" points="${pts.map((p,i)=>X(i).toFixed(1)+','+Y(p.y).toFixed(1)).join(' ')}"/>`;
- const col={ok:'var(--ok)',warn:'var(--warn)',bad:'var(--bad)',na:'var(--na)'};
+ const col={perf:'var(--perf)',ok:'var(--ok)',warn:'var(--warn)',bad:'var(--bad)',na:'var(--na)'};
  // datas por baixo de cada ponto (2 linhas alternadas se não couberem)
  const dw=tw('00-00-0000',10),two=n>1&&(W-Lm-R-2*PX)/(n-1)<dw+6;
  pts.forEach((p,i)=>{g+=txt(X(i),H-B+16+(two&&i%2?13:0),fdate(p.c.data),10,'middle','--mut')});
  pts.forEach((p,i)=>{boxes.push([X(i)-6,Y(p.y)-6,X(i)+6,Y(p.y)+6])});
  // valores: acima, abaixo, mais acima/abaixo ou ao lado; o primeiro sítio livre dentro do gráfico
  let pg='';pts.forEach((p,i)=>{const k=kOf(stOf(row,p.r)),x=X(i),y=Y(p.y),t=fv(p.r.v),w=tw(t,11,1);
-  pg+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5" style="fill:${col[k]};stroke:var(--card)" stroke-width="1.5"><title>${esc(fdate(p.r.data_real||p.c.data))}: ${esc(t)}</title></circle>`;
+  pg+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5" style="fill:${col[k]};stroke:var(--card)" stroke-width="1.5"><title>${esc(fdate(p.r.data_real||p.c.data))}: ${esc(t)} · ${esc(labR(row,stOf(row,p.r)))}</title></circle>`;
   const cand=[[0,-9],[0,17]].concat([[0,-23],[0,31],[w/2+9,4],[-w/2-9,4]]);let pick=null;
   for(const [dx,dy] of cand){const bx=[x+dx-w/2-1,y+dy-11*0.8,x+dx+w/2+1,y+dy+11*0.25];if(bx[1]<0||bx[3]>H-B+2||bx[0]<Lm-2||bx[2]>W-R+2)continue;if(!hit(bx)){pick=[dx,dy];break}}
   if(!pick)pick=[0,-9];pg+=txt(x+pick[0],y+pick[1],t,11,'middle','--ink',1)});
@@ -316,7 +319,7 @@ function Series(o){const cols=o.colheitas.slice().sort((a,b)=>a.data<b.data?1:-1
  function shown(){if(All.checked)return cols;return cols.filter(c=>c.data===A.value||(Bs.value&&c.data===Bs.value))}
  function render(){const sc=shown(),a=A.value,b=Bs.value,bef=o.before(),aft=o.after(),ncol=bef.length+sc.length+(b?1:0)+aft.length;
   th.innerHTML='<tr>'+bef.map(h=>`<th>${h}</th>`).join('')+sc.map(c=>`<th class="dcol${c.data===a?' a':''}">${esc(fdate(c.data))}<small>${c.data===a?L('principal','main'):c.data===b?L('comparação','comparison'):esc(tx(c,'rotulo'))}</small></th>`).join('')+(b?`<th class="dcol dl" title="${L('Data principal vs data de comparação','Main date vs comparison date')}">Δ<small>${esc(fdate(a))} vs ${esc(fdate(b))}</small></th>`:'')+aft.map(h=>`<th>${h}</th>`).join('')+'</tr>';
-  const rs=o.rows.filter(r=>o.filter(r,a,b));let h='';
+  const rs=o.rows.filter(r=>o.filter(r,a,b));if(o.rank)rs.sort((x,y)=>o.rank(x,a)-o.rank(y,a)||Number(x.key)-Number(y.key));let h='';
   rs.forEach(r=>{const ra=r.res[a],rb=b?r.res[b]:null;h+=`<tr class="mk${isOpen(r.key)?' open':''}" data-k="${esc(r.key)}" tabindex="0" aria-expanded="${isOpen(r.key)}">`+o.cellsBefore(r,ra)+sc.map(c=>{const x=r.res[c.data];if(!x)return `<td class="v miss" title="${L('Sem resultado nesta data','No result on this date')}">—</td>`;const st=stOf(r,x);return `<td class="v ${kOf(st)}" title="${esc(labR(r,st))}">${esc(fv(x.v))}</td>`}).join('')+(b?`<td class="dl">${deltaHtml(delta(r,ra,rb))}</td>`:'')+o.cellsAfter(r,ra)+'</tr>';
    if(isOpen(r.key))h+=`<tr class="det"><td colspan="${ncol}">${detailHtml(r,cols)}</td></tr>`});
   tb.innerHTML=h||`<tr><td colspan="${ncol}" class="mut">${L('Nenhum resultado com estes filtros.','No results with these filters.')}</td></tr>`;
@@ -345,8 +348,9 @@ loadJSON('data/'+'sangue'+'.json').then(D=>{SD=D;const rows=mkRows(D.marcadores,
  fillCats();srcTxt();const cs=document.getElementById('cat');
   SS=Series({colheitas:D.colheitas,rows,ids:{A:'sA',B:'sB',all:'sAll',await:'sAwait',table:'bt',count:'count'},inputs:['q','cat','st','flagged','sTr'],
   before:()=>[L('Marcador','Marker')],after:()=>[L('Unidade','Unit'),L('Referência do lab.','Lab reference'),L('Alvo','Target'),L('Estado','Status'),L('Categoria','Category'),L('Nota','Note')],
+  rank:(r,a)=>{const st=stOf(r,r.res[a]);return st==='perfeito'?0:st==='otimo'?1:st==='fora_de_referencia'?2:st==='sem_alvo'?3:4},
   filter:(r,a,b)=>{const q=document.getElementById('q').value.trim().toLowerCase(),c=cs.value,s=document.getElementById('st').value,f=document.getElementById('flagged').checked,t=document.getElementById('sTr').value;const ra=r.res[a],st=stOf(r,ra);
-   if(q&&!(r.label.toLowerCase().includes(q)||r.label_en.toLowerCase().includes(q)))return false;if(c&&r.c!==c)return false;if(s&&(!st||SL[st][0]!==s))return false;if(f&&!(st==='fora_do_otimo'||st==='fora_de_referencia'||st==='aceitavel'))return false;
+   if(q&&!(r.label.toLowerCase().includes(q)||r.label_en.toLowerCase().includes(q)))return false;if(c&&r.c!==c)return false;if(s&&st!==s)return false;if(f&&st==='perfeito')return false;
    if(t&&b){const rb=r.res[b];if(t==='chg')return !!(ra&&rb&&stOf(r,ra)!==stOf(r,rb));const d=delta(r,ra,rb);if(!d)return false;return t==='good'?d.dir>0:d.dir<0}return true},
   cellsBefore:(r,ra)=>`<td><b>${esc(nm(r))}</b>${ra&&ra.data_real?`<div class="small mut">${esc(fdate(ra.data_real))}</div>`:''}</td>`,
   cellsAfter:(r,ra)=>{const al=LANG==='en'&&r.alvo_en?r.alvo_en:r.alvo,ct=LANG==='en'&&r.c_en?r.c_en:r.c;if(!ra)return `<td></td><td></td><td class="small">${esc(ptr(al))}</td><td><span class="mut small">${L('sem resultado','no result')}</span></td><td class="small mut">${esc(ct)}</td><td></td>`;const st=stOf(r,ra);return `<td class="mut small">${esc(ra.u||'')}</td><td class="small">${esc(ptr(tx(ra,'ref')))}</td><td class="small">${esc(ptr(al))}</td><td><span class="pill ${kOf(st)}">${lab(st)}</span></td><td class="small mut">${esc(ct)}</td><td class="small">${esc(tx(ra,'nota'))}</td>`},
@@ -365,11 +369,11 @@ function intol(D){const list=D.intolerancias||[];IROWS=mkRows(list,m=>({c:m.c,c_
 function iCounts(a){const c={intolerante:[],nao_intolerante:[],sem_alvo:[]};(IROWS||[]).forEach(r=>{const x=r.res[a];if(x)c[stOf(r,x)].push(r)});return c}
 function iSummary(a){const c=iCounts(a),el=document.getElementById('iSum');if(!el)return;
  el.innerHTML=`<span class="pill bad">${c.intolerante.length} ${L('intolerante','intolerant')}</span><span class="pill ok">${c.nao_intolerante.length} ${L('não intolerante','not intolerant')}</span>`+(c.sem_alvo.length?`<span class="pill na">${c.sem_alvo.length} ${L('sem classificação','unclassified')}</span>`:'')+`<span>${L('em','on')} ${esc(fdate(a))}</span>`}
-function summary(rows,a,b,cols){const c={ok:0,warn:0,bad:0,na:0};let t=0,good=0,bad=0,chg=0;rows.forEach(r=>{const ra=r.res[a];if(!ra)return;t++;c[kOf(stOf(r,ra))]++;if(b){const rb=r.res[b],d=delta(r,ra,rb);if(d&&d.dir>0)good++;if(d&&d.dir<0)bad++;if(rb&&stOf(r,ra)!==stOf(r,rb))chg++}});
- const col={ok:'var(--ok)',warn:'var(--warn)',bad:'var(--bad)',na:'var(--na)'};const ca=cols.find(x=>x.data===a);
+function summary(rows,a,b,cols){const c={perf:0,ok:0,bad:0,na:0};let t=0,good=0,bad=0,chg=0;rows.forEach(r=>{const ra=r.res[a];if(!ra)return;t++;c[kOf(stOf(r,ra))]++;if(b){const rb=r.res[b],d=delta(r,ra,rb);if(d&&d.dir>0)good++;if(d&&d.dir<0)bad++;if(rb&&stOf(r,ra)!==stOf(r,rb))chg++}});
+ const col={perf:'var(--perf)',ok:'var(--ok)',bad:'var(--bad)',na:'var(--na)'};const ca=cols.find(x=>x.data===a);
  document.getElementById('bsTitle').textContent=L('Análises de '+fdate(a)+' em números','Tests of '+fdate(a)+' in numbers');
- document.getElementById('bloodSummary').innerHTML=`<div><span class="num" style="font-size:22px">${t}</span> <span class="mut small">${L('marcadores','markers')} · ${esc(tx(ca,'descricao')||fdate(a))}</span></div><div class="bar">`+['ok','warn','bad','na'].map(k=>`<span style="width:${t?c[k]/t*100:0}%;background:${col[k]}"></span>`).join('')+'</div>'+
- `<div class="legend"><span class="pill ok">${c.ok} ${L('ótimo','optimal')}</span><span class="pill warn">${c.warn} ${L('aceitável/fora do ótimo','acceptable/outside optimal')}</span><span class="pill bad">${c.bad} ${L('fora da referência','out of range')}</span><span class="pill na">${c.na} ${L('sem alvo','no target')}</span></div>`+
+ document.getElementById('bloodSummary').innerHTML=`<div><span class="num" style="font-size:22px">${t}</span> <span class="mut small">${L('marcadores','markers')} · ${esc(tx(ca,'descricao')||fdate(a))}</span></div><div class="bar">`+['perf','ok','bad','na'].map(k=>`<span style="width:${t?c[k]/t*100:0}%;background:${col[k]}"></span>`).join('')+'</div>'+
+ `<div class="legend"><span class="pill perf">${c.perf} ${L('perfeito','perfect')}</span><span class="pill ok">${c.ok} ${L('ótimo','optimal')}</span><span class="pill bad">${c.bad} ${L('fora da referência','out of reference')}</span><span class="pill na">${c.na} ${L('sem alvo','no target')}</span></div>`+
  (b?`<div class="legend" style="margin-top:8px"><span>vs ${esc(fdate(b))}:</span><span class="pill ok">${good} ${L('melhoraram','improved')}</span><span class="pill bad">${bad} ${L('pioraram','worsened')}</span><span class="pill info">${chg} ${L('mudaram de estado','changed status')}</span></div>`:cols.length<2?`<div style="margin-top:10px"><span class="await">⏳ ${L('Aguarda próximo exame para comparar com esta data','Awaiting next test to compare with this date')}</span></div>`:'')+
  (IROWS&&IROWS.length?(()=>{const ia=IS?IS.cols[0].data:a,ic=iCounts(ia);return `<div class="small mut" style="margin-top:10px">${L('Estas contagens não incluem as','These counts exclude the')} ${IROWS.length} ${L('análises de intolerâncias alimentares, que têm secção própria','food intolerance tests, which have their own section')} (<a href="#intolerancias">${L('Intolerâncias Alimentares','Food Intolerances')}</a>: ${ic.intolerante.length} ${L('intolerante','intolerant')}, ${ic.nao_intolerante.length} ${L('não intolerante','not intolerant')}).</div>`})():'')}
 // ---- relógio biológico (só a diferença; data/relogio.json) ----
