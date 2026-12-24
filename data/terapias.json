@@ -2,8 +2,8 @@
   "_leia_me": "Catálogo bilingue de terapias de longevidade (dezembro 2026). Cada campo de texto tem pt e en.",
   "atualizado_em": "2026-12-24",
   "titulo": {
-    "pt": "Mapa de terapias para longevidade radical (2026)",
-    "en": "Map of therapies for radical longevity (2026)"
+    "pt": "Terapias",
+    "en": "Therapies"
   },
   "resumo": {
     "pt": "Catálogo de intervenções em 9 pilares — do que já é acionável hoje em Portugal e na Europa até à reprogramação epigenética humana, xenotransplante e biostase — atualizado a dezembro de 2026 e cruzado com o perfil genético e clínico do Sérgio F.",
@@ -37,10 +37,6 @@
     "panoramaCap": {
       "pt": "Estado consolidado a 24 de dezembro de 2026 nos 9 pilares de longevidade radical.",
       "en": "Consolidated status on 24 December 2026 across the 9 pillars of radical longevity."
-    },
-    "panoramaTexto": {
-      "pt": "2025 e 2026 marcaram a transição da longevidade radical da teoria pré-clínica para provas de conceito humanas concretas: a primeira terapia de reprogramação epigenética parcial entrou em fase 1 e apresentou sinais visuais em humanos com glaucoma (ER-100, outubro de 2026), a plasmaférese com IVIG demonstrou redução de 2,6 anos na idade biológica multi-ómica, a FDA aprovou o primeiro peptídeo mitocondrial estabilizador de cardiolipina (elamipretide), um rim suíno geneticamente editado superou 1 ano sem diálise e a ARPA-H financiou ensaios humanos de NRTIs anti-LINE-1 e regeneração do neocórtex.",
-      "en": "2025 and 2026 marked the shift of radical longevity from preclinical theory to concrete human proof of concept: the first partial epigenetic reprogramming therapy entered phase 1 and showed visual signals in humans with glaucoma (ER-100, October 2026), plasma exchange with IVIG showed a 2.6-year reduction in multi-omic biological age, the FDA approved the first mitochondrial cardiolipin-stabilising peptide (elamipretide), a genetically edited pig kidney passed 1 year without dialysis, and ARPA-H funded human trials of anti-LINE-1 NRTIs and neocortex regeneration."
     },
     "kpiTerapias": {
       "pt": "Terapias catalogadas",

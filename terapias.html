@@ -197,7 +197,7 @@ function renderPanorama(){
     const tot=Math.max(items.length,1);
     return '<div class="barrow"><span class="lab">'+bi(p.short)+'</span><span class="track"><i style="width:'+Math.round(a/tot*100)+'%;background:var(--bar2)"></i><i style="width:'+Math.round(b/tot*100)+'%;background:var(--bar3)"></i><i style="width:'+Math.round(d/tot*100)+'%;background:var(--bar4)"></i></span><span class="n">'+items.length+'</span></div>';
   }).join('');
-  return '<section id="panorama" class="card"><h2>'+bi(ui('panorama'))+'</h2><p class="cap">'+bi(ui('panoramaCap'))+'</p><p>'+bi(ui('panoramaTexto'))+'</p>'+
+  return '<section id="panorama" class="card"><h2>'+bi(ui('panorama'))+'</h2><p class="cap">'+bi(ui('panoramaCap'))+'</p>'+
     '<div class="kpis">'+
       kpi(c.total,ui('kpiTerapias'))+
       kpi(c.pilares,ui('kpiPilares'))+
