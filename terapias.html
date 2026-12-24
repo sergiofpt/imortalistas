@@ -11,7 +11,7 @@
 <script>(function(){var d=document.documentElement,t=null,l=null,q=/[?&]lang=(en|pt)(?:&|#|$)/i.exec(location.search);q=q&&q[1].toLowerCase();try{if(q)localStorage.setItem('lang',q);l=localStorage.getItem('lang');t=localStorage.getItem('theme')}catch(e){}if(q)l=q;if(l==='en')d.lang='en';if(t!=='dark'&&t!=='light')t='dark';d.setAttribute('data-theme',t)})()</script>
 <script src="sf.js"></script>
 <style>
-:root{--bg:#f5f7fa;--card:#fff;--ink:#14202e;--mut:#5b6b7d;--line:#e3e8ef;--acc:#1f5eff;--ok:#12a150;--okb:#e6f6ec;--na:#8a97a8;--nab:#eef1f5;--r:14px;--head:rgba(255,255,255,.94);--actfg:#fff;--hero1:#0f2747;--hero2:#1f5eff;color-scheme:light}
+:root{--bg:#f5f7fa;--card:#fff;--ink:#14202e;--mut:#5b6b7d;--line:#e3e8ef;--acc:#1f5eff;--ok:#12a150;--okb:#e6f6ec;--okt:#0b7a3b;--warn:#d98a00;--warnb:#fff4dc;--warnt:#9a5f00;--bad:#d93636;--badb:#fde9e9;--badt:#b02020;--na:#8a97a8;--nab:#eef1f5;--nat:#56657a;--infob:#e8efff;--infot:#1f45b5;--noteb:#f0f5ff;--notel:#d7e3ff;--r:14px;--head:rgba(255,255,255,.94);--actfg:#fff;--hero1:#0f2747;--hero2:#1f5eff;--bar1:#1f5eff;--bar2:#12a150;--bar3:#d98a00;--bar4:#8a97a8;--bar5:#7a4dff;color-scheme:light}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:78px}
 body{margin:0;font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
@@ -32,21 +32,81 @@ nav.main a.active{background:var(--ink);color:var(--actfg)}
 .dd[open]>summary:after{content:" ▴"}
 .ddmenu{position:absolute;top:calc(100% + 6px);right:0;min-width:210px;padding:6px;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 14px 36px rgba(15,30,50,.18);z-index:80;display:flex;flex-direction:column;gap:2px}@media(max-width:640px){nav.main .ddmenu{position:fixed;left:8px;right:8px;top:auto;width:auto;min-width:0;margin-top:6px;max-height:70vh;overflow:auto}}
 .ddmenu a{display:block;border-radius:10px}
-main{max-width:980px;margin:0 auto;padding:22px 20px 72px}
-h1{margin:0 0 16px;font-size:28px;letter-spacing:-.3px}
+main{max-width:1240px;margin:0 auto;padding:22px 20px 72px}
+h1{margin:0 0 8px;font-size:28px;letter-spacing:-.3px}
 .lead{margin:0 0 16px;color:var(--mut)}
 .secnav{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 22px}
 .secnav a{padding:5px 11px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);text-decoration:none;font-size:13px}
-.secnav a:hover{background:var(--nab)}.secnav:empty{display:none}
-section{margin:0 0 18px}
+.secnav a:hover{background:var(--nab)}
+section{margin:0 0 22px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px}
-h2{font-size:20px;margin:0 0 12px;letter-spacing:-.2px}
-.stack{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.stack li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
-.nm{font-weight:650}
+h2{font-size:20px;margin:0 0 8px;letter-spacing:-.2px}
+h3{font-size:16px;margin:0 0 8px}
+.cap{margin:0 0 14px;color:var(--mut);font-size:13.5px}
+.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;border-radius:20px;padding:26px 28px;margin-bottom:18px}
+.hero h1{margin:0 0 8px;font-size:28px;letter-spacing:-.3px}
+.hero p{margin:0;opacity:.9}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 14px}
+.kpi{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.kpi b{display:block;font-size:26px;letter-spacing:-.4px;font-variant-numeric:tabular-nums;line-height:1.15}
+.kpi span{display:block;color:var(--mut);font-size:13px;margin-top:4px}
+.kpi.ok b{color:var(--okt)}
+.bars{display:grid;gap:8px}
+.barrow{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,2fr) auto;gap:10px;align-items:center}
+.barrow .lab{font-size:13px;min-width:0}
+.track{height:10px;border-radius:999px;background:var(--nab);overflow:hidden;display:flex}
+.track i{display:block;height:100%}
+.barrow .n{font-variant-numeric:tabular-nums;font-weight:650;font-size:13px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 12px}
+.filters input,.filters select{font:inherit;font-size:14px;padding:8px 11px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);max-width:100%}
+.filters input[type=search]{flex:1 1 220px;min-width:0}
+.filters label{font-size:13.5px;color:var(--mut);display:flex;gap:6px;align-items:center;cursor:pointer}
+.filters button{font:inherit;font-size:13.5px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
+.filters button:hover{background:var(--nab)}
+.count{color:var(--mut);font-size:13px}
+.list{display:grid;gap:10px}
+.th{border:1px solid var(--line);border-radius:12px;background:var(--bg);min-width:0}
+.th summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:12px 14px}
+.th summary::-webkit-details-marker{display:none}
+.th summary::marker{content:""}
+.th summary:hover{background:var(--nab)}
+.th .nm{flex:1 1 220px;min-width:0;font-weight:650;overflow-wrap:anywhere}
 .sub{display:block;font-weight:500;color:var(--mut);font-size:13px;margin-top:2px}
-.dose{flex:0 0 auto;color:var(--mut);font-variant-numeric:tabular-nums;text-align:right;font-weight:600}
-html[data-theme="dark"]{color-scheme:dark;--bg:#0e141d;--card:#161e2a;--ink:#e5eaf1;--mut:#9aa7b8;--line:#2a3545;--acc:#7a9dff;--nab:#222b39;--head:rgba(16,22,32,.92);--actfg:#0e141d}
+.k{display:block;font-size:11px;font-weight:700;letter-spacing:.3px;text-transform:uppercase;color:var(--mut);margin:0 0 2px}
+.th[open]{background:var(--card)}
+.panel{padding:0 14px 14px;display:grid;gap:10px}
+.field p{margin:0;overflow-wrap:anywhere}
+.note{background:var(--noteb);border:1px solid var(--notel);border-radius:12px;padding:11px 14px;font-size:13.5px}
+.note.warn{background:var(--warnb);border-color:var(--warn);color:var(--ink)}
+.pill{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:999px;white-space:nowrap}
+.pill.ok{background:var(--okb);color:var(--okt)}.pill.warn{background:var(--warnb);color:var(--warnt)}.pill.bad{background:var(--badb);color:var(--badt)}.pill.na{background:var(--nab);color:var(--nat)}.pill.info{background:var(--infob);color:var(--infot)}
+.pill.hoje{background:var(--okb);color:var(--okt)}.pill.clinicas{background:var(--infob);color:var(--infot)}.pill.ensaios{background:var(--warnb);color:var(--warnt)}.pill.preclinica{background:var(--nab);color:var(--nat)}.pill.fronteira{background:var(--badb);color:var(--badt)}
+.acc{display:grid;gap:10px}
+.acc details{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:0}
+.acc summary{list-style:none;cursor:pointer;padding:12px 14px;font-weight:650}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary::marker{content:""}
+.acc summary:after{content:" ▾";color:var(--mut);font-weight:500}
+.acc details[open] summary:after{content:" ▴"}
+.acc .in{padding:0 14px 14px}
+.rows{display:grid;gap:8px;margin:10px 0 0}
+.rowi{border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:10px 12px}
+.rowi .lead{display:block;font-size:12px;font-weight:700;letter-spacing:.3px;text-transform:uppercase;color:var(--mut);margin:0 0 2px}
+.rowi b{display:block}
+.rowi p{margin:4px 0 0;color:var(--mut);font-size:13.5px}
+.chk{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.chk li{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.chk .mk{flex:0 0 auto;font-weight:700}
+.chk .mk.on{color:var(--okt)}
+.chk .mk.off{color:var(--warnt)}
+.links{display:grid;gap:8px}
+.links a{display:block;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);text-decoration:none;color:var(--acc)}
+.links a:hover{background:var(--nab)}
+.links .meta{display:block;color:var(--mut);font-size:13px;margin-top:3px}
+.empty{color:var(--mut);padding:8px 0}
+html[data-theme="dark"]{color-scheme:dark;--bg:#0e141d;--card:#161e2a;--ink:#e5eaf1;--mut:#9aa7b8;--line:#2a3545;--acc:#7a9dff;--ok:#34c47a;--okb:#11321f;--okt:#63d99a;--warn:#e8a63f;--warnb:#36290f;--warnt:#f2bf6b;--bad:#f06464;--badb:#3b1a1d;--badt:#ff8f8f;--na:#7f8c9e;--nab:#222b39;--nat:#aeb9c8;--infob:#1d2a4a;--infot:#a3bcff;--noteb:#152038;--notel:#2a3b63;--head:rgba(16,22,32,.92);--actfg:#0e141d;--hero1:#0b1a31;--hero2:#1c3f9e;--bar1:#7a9dff;--bar2:#34c47a;--bar3:#e8a63f;--bar4:#7f8c9e;--bar5:#b39bff}
+html[data-theme="dark"] .filters input::placeholder{color:#7f8c9e}
 html[lang="en"] .l-pt{display:none}html:not([lang="en"]) .l-en{display:none}
 .tools{display:flex;align-items:center;gap:14px;margin-left:auto;flex:0 0 auto}
 .lang{display:flex;align-items:center;gap:4px;font-size:13.5px;white-space:nowrap}
@@ -54,15 +114,8 @@ html[lang="en"] .l-pt{display:none}html:not([lang="en"]) .l-en{display:none}
 .lang button:hover{background:var(--nab);color:var(--ink)}.lang button.on{color:var(--ink);font-weight:700}
 .lang .sep{color:var(--na,#8a97a8)}
 main a{color:var(--acc)}
-@media(max-width:640px){html{scroll-padding-top:148px}.topin{gap:4px 8px;padding:6px 12px;flex-wrap:wrap}.tools{order:-1;margin-left:auto;gap:10px}nav.main{flex:1 1 100%;order:2;flex-wrap:wrap;gap:2px}nav.main a,.dd summary{padding:6px 10px}.stack li{flex-direction:column;gap:2px}.dose{text-align:left}h1{font-size:24px}}
-
-.cal{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
-.cal article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
-.cal h3{margin:0 0 8px;font-size:14px;letter-spacing:.04em}
-.cal ul{margin:0;padding-left:18px}
-.cal li{margin:2px 0}
-.solo{margin:0;font-weight:650}
-.tot{font-weight:700}
+@media(max-width:1000px){.kpis{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr}}
+@media(max-width:640px){html{scroll-padding-top:148px}.topin{gap:4px 8px;padding:6px 12px;flex-wrap:wrap}.tools{order:-1;margin-left:auto;gap:10px}nav.main{flex:1 1 100%;order:2;flex-wrap:wrap;gap:2px}nav.main a,.dd summary{padding:6px 10px}h1,.hero h1{font-size:24px}.hero{padding:18px 16px}.card{padding:16px 14px}.kpis{grid-template-columns:1fr 1fr}.barrow{grid-template-columns:1fr auto}.barrow .track{grid-column:1/-1}.filters input[type=search],.filters select{flex:1 1 100%}.pill{white-space:normal;max-width:100%}}
 </style>
 <link rel="stylesheet" href="assets/mobile.css">
 </head>
@@ -76,58 +129,261 @@ main a{color:var(--acc)}
 </div>
 </div></header>
 <main>
-<h1>Terapias</h1>
-<div id="out"></div>
+<div class="hero">
+<h1 id="heroTitle"><span class="l-pt">Terapias</span><span class="l-en">Therapies</span></h1>
+<p id="heroLead"><span class="l-pt">A carregar o catálogo…</span><span class="l-en">Loading the catalogue…</span></p>
+</div>
+<nav class="secnav" id="secnav" hidden>
+<a href="#panorama"><span class="l-pt">Panorama</span><span class="l-en">Overview</span></a>
+<a href="#catalogo"><span class="l-pt">Catálogo</span><span class="l-en">Catalogue</span></a>
+<a href="#pilares"><span class="l-pt">Pilares</span><span class="l-en">Pillars</span></a>
+<a href="#mapa"><span class="l-pt">Mapa pessoal</span><span class="l-en">Personal map</span></a>
+<a href="#fontes"><span class="l-pt">Fontes</span><span class="l-en">Sources</span></a>
+</nav>
+<div id="out"><p class="lead"><span class="l-pt">A carregar o catálogo…</span><span class="l-en">Loading the catalogue…</span></p></div>
 </main>
 <script>
 (function(){
-const KEY='sf-terapias-notepad';
-const FILE='data/terapias.txt';
-function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function slug(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40)||'sec'}
-function render(text){
-  const lines=String(text||'').replace(/\r\n/g,'\n').split('\n');
-  const secs=[];
-  let cur=null;
-  lines.forEach(function(raw){
-    const line=raw.trim();
-    if(!line) return;
-    if(line.charAt(0)==='#'){
-      cur={title:line.replace(/^#+\s*/,''),items:[]};
-      secs.push(cur);
-      return;
-    }
-    if(!cur){cur={title:'',items:[]};secs.push(cur)}
-    const i=line.indexOf(' — ');
-    if(i===-1) cur.items.push({name:line,dose:''});
-    else cur.items.push({name:line.slice(0,i).trim(),dose:line.slice(i+3).trim()});
-  });
-  const used={};
-  function nid(title){
-    let base=slug(title), id=base, n=2;
-    while(used[id]||document.getElementById(id)){id=base+'-'+(n++);}
-    used[id]=1;
-    return id;
-  }
-  secs.forEach(function(s){if(s.title) s.id=nid(s.title)});
-  document.getElementById('out').innerHTML=secs.map(function(s){
-    const lis=s.items.map(function(it){return '<li><span class="nm">'+esc(it.name)+'</span>'+(it.dose?'<span class="dose">'+esc(it.dose)+'</span>':'')+'</li>'}).join('');
-    return '<section'+(s.id?' id="'+s.id+'"':'')+' class="card">'+(s.title?'<h2>'+esc(s.title)+'</h2>':'')+'<ul class="stack">'+lis+'</ul></section>';
-  }).join('');
+const MAT_ORDER={hoje:0,clinicas:1,ensaios:2,preclinica:3,fronteira:4};
+const REL_TONE={alta:'ok',media:'info',cautela:'warn',monitorizar:'na'};
+let DATA=null;
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function bi(o){
+  if(!o) return '';
+  if(typeof o==='string') return esc(o);
+  const pt=o.pt||o.en||'';
+  const en=o.en||o.pt||'';
+  return '<span class="l-pt">'+esc(pt)+'</span><span class="l-en">'+esc(en)+'</span>';
 }
-let saved=null; try{saved=localStorage.getItem(KEY)}catch(e){}
-if(saved&&saved.trim()) render(saved);
-else fetch(FILE,{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(render).catch(function(){document.getElementById('out').innerHTML='<p class="lead">Não foi possível ler a lista.</p>'});
+function ui(key){return DATA&&DATA.ui&&DATA.ui[key]?DATA.ui[key]:{pt:'',en:''}}
+function pillarById(id){return (DATA.pilares||[]).find(function(p){return p.id===id})||{short:{pt:id,en:id},label:{pt:id,en:id}}}
+function matById(id){return (DATA.maturidades||[]).find(function(m){return m.id===id})||{label:{pt:id,en:id}}}
+function relLabel(id){return (DATA.relevancia&&DATA.relevancia[id])||{pt:id,en:id}}
+function hay(t){
+  const p=pillarById(t.pilar);
+  return [t.nome,t.mecanismo,t.estado2026,t.acesso,t.evidencia,t.riscos,t.nota,p.label,p.short,matById(t.maturidade).label,relLabel(t.relevancia)]
+    .map(function(x){return typeof x==='string'?x:((x&&x.pt)||'')+' '+((x&&x.en)||'')}).join(' ').toLowerCase();
+}
+function counts(){
+  const t=DATA.terapias||[];
+  const by=function(id){return t.filter(function(x){return x.maturidade===id}).length};
+  return {
+    total:t.length,
+    pilares:(DATA.pilares||[]).length,
+    hoje:by('hoje'),
+    clinicas:by('clinicas'),
+    ensaios:by('ensaios'),
+    preclinica:by('preclinica'),
+    fronteira:by('fronteira'),
+    alta:t.filter(function(x){return x.relevancia==='alta'}).length
+  };
+}
+function kpi(n,label,cls){return '<div class="kpi'+(cls?' '+cls:'')+'"><b>'+esc(n)+'</b><span>'+bi(label)+'</span></div>'}
+function renderPanorama(){
+  const c=counts();
+  const max=Math.max(c.hoje,c.clinicas,c.ensaios,c.preclinica,c.fronteira,1);
+  const mats=DATA.maturidades||[];
+  const bars=mats.map(function(m){
+    const n=c[m.id]||0;
+    const pct=Math.round((n/Math.max(c.total,1))*100);
+    const w=Math.round((n/max)*100);
+    return '<div class="barrow"><span class="lab">'+bi(m.label)+'</span><span class="track"><i style="width:'+w+'%;background:var(--bar'+(MAT_ORDER[m.id]+1)+')"></i></span><span class="n">'+n+' · '+pct+bi(ui('pct'))+'</span></div>';
+  }).join('');
+  const stacked=(DATA.pilares||[]).map(function(p){
+    const items=(DATA.terapias||[]).filter(function(t){return t.pilar===p.id});
+    const a=items.filter(function(t){return t.maturidade==='hoje'||t.maturidade==='clinicas'}).length;
+    const b=items.filter(function(t){return t.maturidade==='ensaios'}).length;
+    const d=items.filter(function(t){return t.maturidade==='preclinica'||t.maturidade==='fronteira'}).length;
+    const tot=Math.max(items.length,1);
+    return '<div class="barrow"><span class="lab">'+bi(p.short)+'</span><span class="track"><i style="width:'+Math.round(a/tot*100)+'%;background:var(--bar2)"></i><i style="width:'+Math.round(b/tot*100)+'%;background:var(--bar3)"></i><i style="width:'+Math.round(d/tot*100)+'%;background:var(--bar4)"></i></span><span class="n">'+items.length+'</span></div>';
+  }).join('');
+  return '<section id="panorama" class="card"><h2>'+bi(ui('panorama'))+'</h2><p class="cap">'+bi(ui('panoramaCap'))+'</p><p>'+bi(ui('panoramaTexto'))+'</p>'+
+    '<div class="kpis">'+
+      kpi(c.total,ui('kpiTerapias'))+
+      kpi(c.pilares,ui('kpiPilares'))+
+      kpi(c.hoje,ui('kpiHoje'))+
+      kpi(c.clinicas,ui('kpiClinicas'))+
+      kpi(c.ensaios,ui('kpiEnsaios'))+
+      kpi(c.preclinica,ui('kpiPre'))+
+      kpi(c.fronteira,ui('kpiFront'))+
+      kpi(c.alta,ui('kpiAlta'),'ok')+
+    '</div>'+
+    '<div class="split"><div><h3>'+bi(ui('distMat'))+'</h3><div class="bars">'+bars+'</div></div>'+
+    '<div><h3>'+bi(ui('distPilar'))+'</h3><p class="cap">'+bi(ui('distPilarCap'))+'</p><div class="bars">'+stacked+'</div><p class="cap"><span class="pill ok">'+bi(ui('serieHoje'))+'</span> <span class="pill warn">'+bi(ui('serieEnsaios'))+'</span> <span class="pill na">'+bi(ui('serieFront'))+'</span></p></div></div></section>';
+}
+function field(label,val){return '<div class="field"><span class="k">'+bi(label)+'</span><p>'+bi(val)+'</p></div>'}
+function card(t){
+  const p=pillarById(t.pilar);
+  return '<details class="th" data-id="'+esc(t.id)+'" data-pilar="'+esc(t.pilar)+'" data-mat="'+esc(t.maturidade)+'" data-rel="'+esc(t.relevancia)+'">'+
+    '<summary><span class="nm">'+bi(t.nome)+'<span class="sub">'+bi(p.short)+'</span></span>'+
+    '<span class="pill '+esc(t.maturidade)+'">'+bi(matById(t.maturidade).label)+'</span>'+
+    '<span class="pill '+(REL_TONE[t.relevancia]||'na')+'">'+bi(relLabel(t.relevancia))+'</span></summary>'+
+    '<div class="panel">'+
+      field(ui('mecanismo'),t.mecanismo)+
+      field(ui('estado'),t.estado2026)+
+      field(ui('acesso'),t.acesso)+
+      field(ui('evidencia'),t.evidencia)+
+      field(ui('riscos'),t.riscos)+
+      '<div class="note"><span class="k">'+bi(ui('nota'))+'</span>'+bi(t.nota)+'</div>'+
+    '</div></details>';
+}
+function currentFilters(){
+  return {
+    q:(document.getElementById('q')||{}).value||'',
+    pilar:(document.getElementById('pilar')||{}).value||'',
+    mat:(document.getElementById('mat')||{}).value||'',
+    alta:!!((document.getElementById('alta')||{}).checked)
+  };
+}
+function filtered(){
+  const f=currentFilters();
+  const q=f.q.trim().toLowerCase();
+  return (DATA.terapias||[]).filter(function(t){
+    if(f.pilar && t.pilar!==f.pilar) return false;
+    if(f.mat && t.maturidade!==f.mat) return false;
+    if(f.alta && t.relevancia!=='alta') return false;
+    if(q && hay(t).indexOf(q)===-1) return false;
+    return true;
+  }).sort(function(a,b){return (MAT_ORDER[a.maturidade]??9)-(MAT_ORDER[b.maturidade]??9)});
+}
+function renderCatalogList(){
+  const items=filtered();
+  const box=document.getElementById('lista');
+  const count=document.getElementById('count');
+  if(count) count.innerHTML=bi(ui('aMostrar'))+' '+items.length+' '+bi(ui('de'))+' '+(DATA.terapias||[]).length+' '+bi(ui('terapias'));
+  if(!box) return;
+  box.innerHTML=items.length?items.map(card).join(''):'<p class="empty">'+bi(ui('semResultados'))+'</p>';
+}
+function fillSelects(){
+  const pilar=document.getElementById('pilar');
+  const mat=document.getElementById('mat');
+  if(pilar){
+    const cur=pilar.value;
+    pilar.innerHTML='<option value="">'+esc((document.documentElement.lang||'').indexOf('en')===0?ui('todosPilares').en:ui('todosPilares').pt)+'</option>'+
+      (DATA.pilares||[]).map(function(p){return '<option value="'+esc(p.id)+'">'+esc((document.documentElement.lang||'').indexOf('en')===0?p.label.en:p.label.pt)+'</option>'}).join('');
+    pilar.value=cur;
+  }
+  if(mat){
+    const cur=mat.value;
+    mat.innerHTML='<option value="">'+esc((document.documentElement.lang||'').indexOf('en')===0?ui('todasMat').en:ui('todasMat').pt)+'</option>'+
+      (DATA.maturidades||[]).map(function(m){return '<option value="'+esc(m.id)+'">'+esc((document.documentElement.lang||'').indexOf('en')===0?m.label.en:m.label.pt)+'</option>'}).join('');
+    mat.value=cur;
+  }
+  const q=document.getElementById('q');
+  if(q){
+    const en=(document.documentElement.lang||'').indexOf('en')===0;
+    q.placeholder=en?ui('pesquisarPh').en:ui('pesquisarPh').pt;
+    q.setAttribute('aria-label',en?ui('pesquisar').en:ui('pesquisar').pt);
+  }
+}
+function renderCatalogShell(){
+  return '<section id="catalogo" class="card"><h2>'+bi(ui('catalogo'))+'</h2><p class="cap">'+bi(ui('catalogoCap'))+'</p>'+
+    '<div class="filters" id="filtros">'+
+      '<input id="q" type="search" placeholder="Pesquisar…" aria-label="Pesquisar">'+
+      '<select id="pilar" aria-label="Pilar"></select>'+
+      '<select id="mat" aria-label="Maturidade"></select>'+
+      '<label><input type="checkbox" id="alta"> <span>'+bi(ui('soAlta'))+'</span></label>'+
+      '<button type="button" id="limpar">'+bi(ui('limpar'))+'</button>'+
+      '<span class="count" id="count"></span>'+
+    '</div><div class="list" id="lista"></div></section>';
+}
+function renderPilares(){
+  const blocks=(DATA.analisePilares||[]).map(function(b){
+    const rows=(b.itens||[]).map(function(it){
+      return '<div class="rowi"><span class="lead">'+bi(it.lead)+'</span><b>'+bi(it.titulo)+'</b><p>'+bi(it.detalhe)+'</p>'+
+        (it.meta?'<p>'+bi(it.meta)+(it.estado?' · <span class="pill '+(it.tom||'na')+'">'+bi(it.estado)+'</span>':'')+'</p>':'')+
+        '</div>';
+    }).join('');
+    const list=(b.lista||[]).map(function(x){return '<li>'+bi(x)+'</li>'}).join('');
+    return '<details'+(b.aberto?' open':'')+'><summary>'+bi(b.titulo)+'</summary><div class="in"><p>'+bi(b.texto)+'</p>'+
+      (rows?'<div class="rows">'+rows+'</div>':'')+
+      (list?'<ul>'+list+'</ul>':'')+
+      '</div></details>';
+  }).join('');
+  return '<section id="pilares" class="card"><h2>'+bi(ui('pilaresTitulo'))+'</h2><p class="cap">'+bi(ui('pilaresCap'))+'</p><div class="acc">'+blocks+'</div></section>';
+}
+function renderMapa(){
+  const m=DATA.mapa||{};
+  const chk=(m.ativas||[]).map(function(it){
+    return '<li><span class="mk '+(it.feito?'on':'off')+'">'+(it.feito?'✓':'○')+'</span><span><b>'+bi(it.texto)+'</b><span class="sub">'+bi(it.meta)+'</span></span></li>';
+  }).join('');
+  const syn=(m.sinergias||[]).map(function(it){
+    return '<div class="rowi"><span class="lead">'+bi(it.lead)+'</span><b>'+bi(it.titulo)+'</b><p>'+bi(it.detalhe)+'</p>'+
+      (it.estado?'<p><span class="pill '+(it.tom||'ok')+'">'+bi(it.estado)+'</span></p>':'')+'</div>';
+  }).join('');
+  return '<section id="mapa" class="card"><h2>'+bi(ui('mapaTitulo'))+'</h2><p class="cap">'+bi(ui('mapaCap'))+'</p>'+
+    '<div class="note warn"><b>'+bi(ui('alertasLead'))+'</b><p style="margin:8px 0 0">'+bi(m.alertas)+'</p></div>'+
+    '<div class="split" style="margin-top:14px"><div><h3>'+bi(ui('ativasTitulo'))+'</h3><ul class="chk">'+chk+'</ul></div>'+
+    '<div><h3>'+bi(ui('sinergiasTitulo'))+'</h3><div class="rows">'+syn+'</div></div></div></section>';
+}
+function renderFontes(){
+  const links=(DATA.fontes||[]).map(function(f,i){
+    return '<a href="'+esc(f.href)+'" target="_blank" rel="noopener"><b>'+(i+1)+'. '+bi(f.titulo)+'</b><span class="meta">'+esc(f.site)+' · '+bi(f.data)+'</span></a>';
+  }).join('');
+  return '<section id="fontes" class="card"><h2>'+bi(ui('fontesTitulo'))+'</h2><p class="cap">'+bi(ui('fontesCap'))+'</p><p>'+bi(ui('metodologia'))+'</p><div class="links">'+links+'</div></section>';
+}
+function bindFilters(){
+  ['q','pilar','mat','alta'].forEach(function(id){
+    const el=document.getElementById(id);
+    if(!el) return;
+    el.addEventListener(id==='q'?'input':'change', renderCatalogList);
+  });
+  const btn=document.getElementById('limpar');
+  if(btn) btn.addEventListener('click', function(){
+    const q=document.getElementById('q'); if(q) q.value='';
+    const p=document.getElementById('pilar'); if(p) p.value='';
+    const m=document.getElementById('mat'); if(m) m.value='';
+    const a=document.getElementById('alta'); if(a) a.checked=false;
+    renderCatalogList();
+  });
+}
+function renderAll(){
+  document.getElementById('heroTitle').innerHTML=bi(DATA.titulo);
+  document.getElementById('heroLead').innerHTML=bi(DATA.resumo);
+  document.getElementById('secnav').hidden=false;
+  document.getElementById('out').innerHTML=renderPanorama()+renderCatalogShell()+renderPilares()+renderMapa()+renderFontes();
+  fillSelects();
+  bindFilters();
+  renderCatalogList();
+  wrapFiltersIfMobile();
+}
+function wrapFiltersIfMobile(){
+  if(!window.matchMedia('(max-width: 640px)').matches) return;
+  var el=document.getElementById('filtros');
+  if(!el || el.closest('details.mfilt')) return;
+  var search=el.querySelector('input[type="search"]');
+  var count=el.querySelector('.count');
+  if(search){search.classList.add('msearch'); el.parentNode.insertBefore(search, el);}
+  if(count && count.parentNode===el) el.parentNode.insertBefore(count, el);
+  if(!el.querySelector('select, input[type="checkbox"]')) return;
+  var d=document.createElement('details');
+  d.className='mfilt';
+  var s=document.createElement('summary');
+  var en=(document.documentElement.lang||'').toLowerCase().indexOf('en')===0;
+  s.textContent=en?'Filters':'Filtros';
+  s.setAttribute('data-pt','Filtros');
+  s.setAttribute('data-en','Filters');
+  d.appendChild(s);
+  el.parentNode.insertBefore(d, el);
+  d.appendChild(el);
+}
+window.SF_TERAPIAS_REFRESH=function(){if(!DATA)return;fillSelects();renderCatalogList();};
+fetch('data/terapias.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(data){
+  DATA=data; renderAll();
+}).catch(function(){
+  document.getElementById('out').innerHTML='<p class="lead"><span class="l-pt">Não foi possível ler o catálogo de terapias.</span><span class="l-en">Could not read the therapies catalogue.</span></p>';
+});
 })();
 </script>
-
 <script>
 let LANG='pt';try{if(localStorage.getItem('lang')==='en')LANG='en'}catch(e){}
 {const q=/[?&]lang=(en|pt)(?:&|#|$)/i.exec(location.search);if(q)LANG=q[1].toLowerCase()}
 function applyLang(){const en=LANG==='en';document.documentElement.lang=en?'en':'pt-PT';document.title=en?document.body.dataset.titleEn:document.body.dataset.titlePt;
  document.querySelectorAll('[data-en]').forEach(el=>{if(!el.hasAttribute('data-pt'))el.setAttribute('data-pt',el.textContent);el.textContent=en?el.dataset.en:el.dataset.pt});
+ document.querySelectorAll('[data-ph-en]').forEach(el=>{if(!el.hasAttribute('data-ph-pt'))el.setAttribute('data-ph-pt',el.placeholder);el.placeholder=en?el.dataset.phEn:el.dataset.phPt});
  document.querySelectorAll('[data-al-en]').forEach(el=>{if(!el.hasAttribute('data-al-pt'))el.setAttribute('data-al-pt',el.getAttribute('aria-label'));el.setAttribute('aria-label',en?el.dataset.alEn:el.dataset.alPt)});
- document.querySelectorAll('#lang button').forEach(b=>{const on=b.dataset.l===LANG;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)})}
+ document.querySelectorAll('#lang button').forEach(b=>{const on=b.dataset.l===LANG;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
+ if(window.SF_TERAPIAS_REFRESH) window.SF_TERAPIAS_REFRESH()}
 document.querySelectorAll('#lang button').forEach(b=>b.addEventListener('click',()=>{if(LANG===b.dataset.l)return;LANG=b.dataset.l;try{localStorage.setItem('lang',LANG)}catch(e){}try{if(/[?&]lang=/i.test(location.search)){const u=new URL(location.href);u.searchParams.set('lang',LANG);history.replaceState(history.state,'',u)}}catch(e){}applyLang()}));
 applyLang();
 let THEME=null;try{THEME=localStorage.getItem('theme')}catch(e){}
