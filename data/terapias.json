@@ -1,0 +1,2845 @@
+{
+  "_leia_me": "Catálogo bilingue de terapias de longevidade (dezembro 2026). Cada campo de texto tem pt e en.",
+  "atualizado_em": "2026-12-24",
+  "titulo": {
+    "pt": "Mapa de terapias para longevidade radical (2026)",
+    "en": "Map of therapies for radical longevity (2026)"
+  },
+  "resumo": {
+    "pt": "Catálogo de intervenções em 9 pilares — do que já é acionável hoje em Portugal e na Europa até à reprogramação epigenética humana, xenotransplante e biostase — atualizado a dezembro de 2026 e cruzado com o perfil genético e clínico do Sérgio F.",
+    "en": "Catalogue of interventions across 9 pillars — from what is already actionable today in Portugal and Europe to human epigenetic reprogramming, xenotransplantation and biostasis — updated in December 2026 and crossed with Sérgio F’s genetic and clinical profile."
+  },
+  "ui": {
+    "navPanorama": {
+      "pt": "Panorama",
+      "en": "Overview"
+    },
+    "navCatalogo": {
+      "pt": "Catálogo",
+      "en": "Catalogue"
+    },
+    "navPilares": {
+      "pt": "Pilares",
+      "en": "Pillars"
+    },
+    "navMapa": {
+      "pt": "Mapa pessoal",
+      "en": "Personal map"
+    },
+    "navFontes": {
+      "pt": "Fontes",
+      "en": "Sources"
+    },
+    "panorama": {
+      "pt": "Panorama global em dezembro de 2026",
+      "en": "Global overview in December 2026"
+    },
+    "panoramaCap": {
+      "pt": "Estado consolidado a 24 de dezembro de 2026 nos 9 pilares de longevidade radical.",
+      "en": "Consolidated status on 24 December 2026 across the 9 pillars of radical longevity."
+    },
+    "panoramaTexto": {
+      "pt": "2025 e 2026 marcaram a transição da longevidade radical da teoria pré-clínica para provas de conceito humanas concretas: a primeira terapia de reprogramação epigenética parcial entrou em fase 1 e apresentou sinais visuais em humanos com glaucoma (ER-100, outubro de 2026), a plasmaférese com IVIG demonstrou redução de 2,6 anos na idade biológica multi-ómica, a FDA aprovou o primeiro peptídeo mitocondrial estabilizador de cardiolipina (elamipretide), um rim suíno geneticamente editado superou 1 ano sem diálise e a ARPA-H financiou ensaios humanos de NRTIs anti-LINE-1 e regeneração do neocórtex.",
+      "en": "2025 and 2026 marked the shift of radical longevity from preclinical theory to concrete human proof of concept: the first partial epigenetic reprogramming therapy entered phase 1 and showed visual signals in humans with glaucoma (ER-100, October 2026), plasma exchange with IVIG showed a 2.6-year reduction in multi-omic biological age, the FDA approved the first mitochondrial cardiolipin-stabilising peptide (elamipretide), a genetically edited pig kidney passed 1 year without dialysis, and ARPA-H funded human trials of anti-LINE-1 NRTIs and neocortex regeneration."
+    },
+    "kpiTerapias": {
+      "pt": "Terapias catalogadas",
+      "en": "Therapies catalogued"
+    },
+    "kpiPilares": {
+      "pt": "Pilares",
+      "en": "Pillars"
+    },
+    "kpiHoje": {
+      "pt": "Disponíveis hoje",
+      "en": "Available today"
+    },
+    "kpiClinicas": {
+      "pt": "Clínicas / off-label",
+      "en": "Clinics / off-label"
+    },
+    "kpiEnsaios": {
+      "pt": "Ensaios clínicos",
+      "en": "Clinical trials"
+    },
+    "kpiPre": {
+      "pt": "Pré-clínica / experimental",
+      "en": "Preclinical / experimental"
+    },
+    "kpiFront": {
+      "pt": "Fronteira radical",
+      "en": "Radical frontier"
+    },
+    "kpiAlta": {
+      "pt": "Alta relevância para o Sérgio F",
+      "en": "High relevance for Sérgio F"
+    },
+    "kpiDetalhePilares": {
+      "pt": "9 pilares de longevidade",
+      "en": "9 longevity pillars"
+    },
+    "distMat": {
+      "pt": "Distribuição por nível de maturidade",
+      "en": "Distribution by maturity level"
+    },
+    "distPilar": {
+      "pt": "Maturidade por pilar terapêutico",
+      "en": "Maturity by therapeutic pillar"
+    },
+    "distPilarCap": {
+      "pt": "Acessível hoje / clínicas, ensaios clínicos, e pré-clínica / fronteira.",
+      "en": "Available today / clinics, clinical trials, and preclinical / frontier."
+    },
+    "serieHoje": {
+      "pt": "Hoje / clínicas",
+      "en": "Today / clinics"
+    },
+    "serieEnsaios": {
+      "pt": "Ensaios clínicos",
+      "en": "Clinical trials"
+    },
+    "serieFront": {
+      "pt": "Pré-clínica / fronteira",
+      "en": "Preclinical / frontier"
+    },
+    "catalogo": {
+      "pt": "Catálogo mestre interativo",
+      "en": "Interactive master catalogue"
+    },
+    "catalogoCap": {
+      "pt": "Ordenado da maior para a menor maturidade clínica. Abra cada terapia para ver mecanismo, estado 2026, acesso, evidência, riscos e a nota para o Sérgio F.",
+      "en": "Sorted from highest to lowest clinical maturity. Open each therapy to see mechanism, 2026 status, access, evidence, risks and the note for Sérgio F."
+    },
+    "pesquisar": {
+      "pt": "Pesquisar",
+      "en": "Search"
+    },
+    "pesquisarPh": {
+      "pt": "Ex.: ER-100, PNPLA3, TPE, HBOT, glaucoma…",
+      "en": "E.g. ER-100, PNPLA3, TPE, HBOT, glaucoma…"
+    },
+    "pilar": {
+      "pt": "Pilar",
+      "en": "Pillar"
+    },
+    "todosPilares": {
+      "pt": "Todos os 9 pilares",
+      "en": "All 9 pillars"
+    },
+    "maturidade": {
+      "pt": "Nível de maturidade",
+      "en": "Maturity level"
+    },
+    "todasMat": {
+      "pt": "Todos os níveis",
+      "en": "All levels"
+    },
+    "soAlta": {
+      "pt": "Só alta relevância",
+      "en": "Only high relevance"
+    },
+    "limpar": {
+      "pt": "Limpar filtros",
+      "en": "Clear filters"
+    },
+    "aMostrar": {
+      "pt": "A mostrar",
+      "en": "Showing"
+    },
+    "de": {
+      "pt": "de",
+      "en": "of"
+    },
+    "terapias": {
+      "pt": "terapias",
+      "en": "therapies"
+    },
+    "semResultados": {
+      "pt": "Sem resultados para os filtros atuais. Ajuste o pilar, a maturidade ou o termo de pesquisa.",
+      "en": "No results for the current filters. Adjust the pillar, maturity or search term."
+    },
+    "mecanismo": {
+      "pt": "Mecanismo",
+      "en": "Mechanism"
+    },
+    "estado": {
+      "pt": "Estado 2026",
+      "en": "2026 status"
+    },
+    "acesso": {
+      "pt": "Acesso e custo",
+      "en": "Access and cost"
+    },
+    "evidencia": {
+      "pt": "Evidência",
+      "en": "Evidence"
+    },
+    "riscos": {
+      "pt": "Riscos",
+      "en": "Risks"
+    },
+    "nota": {
+      "pt": "Nota para o Sérgio F",
+      "en": "Note for Sérgio F"
+    },
+    "pilaresTitulo": {
+      "pt": "Análise aprofundada por pilar e radar 2026–2028",
+      "en": "In-depth analysis by pillar and 2026–2028 radar"
+    },
+    "pilaresCap": {
+      "pt": "Protocolos concretos, empresas-chave em 2026 e marcos a vigiar nos próximos 24 meses.",
+      "en": "Concrete protocols, key companies in 2026 and milestones to watch over the next 24 months."
+    },
+    "mapaTitulo": {
+      "pt": "Mapa personalizado para o Sérgio F",
+      "en": "Personalised map for Sérgio F"
+    },
+    "mapaCap": {
+      "pt": "Cruzamento com genética verificada, biomarcadores e protocolo ativo (estado registado a 24 de dezembro de 2026).",
+      "en": "Cross-check with verified genetics, biomarkers and the active protocol (status recorded on 24 December 2026)."
+    },
+    "alertasLead": {
+      "pt": "Alertas críticos e contraindicações do perfil do Sérgio F",
+      "en": "Critical alerts and contraindications in Sérgio F’s profile"
+    },
+    "ativasTitulo": {
+      "pt": "Terapias já ativas ou em lista (a 24 dez 2026)",
+      "en": "Therapies already active or listed (as of 24 Dec 2026)"
+    },
+    "sinergiasTitulo": {
+      "pt": "Sinergias prioritárias a acompanhar ou avaliar",
+      "en": "Priority synergies to follow or assess"
+    },
+    "fontesTitulo": {
+      "pt": "Metodologia e fontes verificadas",
+      "en": "Methodology and verified sources"
+    },
+    "fontesCap": {
+      "pt": "Datas, ensaios clínicos (NCT) e aprovações verificados em fontes primárias e publicações científicas de 2025–2026.",
+      "en": "Dates, clinical trials (NCT) and approvals checked against primary sources and scientific publications from 2025–2026."
+    },
+    "metodologia": {
+      "pt": "O catálogo está estruturado em 5 níveis de maturidade clínica para separar o que é acionável hoje em Portugal / Europa do que exige participação em ensaios clínicos ou pertence ao horizonte de médio / longo prazo. Sempre que a evidência humana é ausente ou controversa (como em EBOO, FoxO4-DRI ou Epitalon), essa limitação está explicitamente sinalizada.",
+      "en": "The catalogue is structured in 5 clinical maturity levels to separate what is actionable today in Portugal / Europe from what requires clinical-trial participation or belongs to the medium- / long-term horizon. Whenever human evidence is absent or controversial (as with EBOO, FoxO4-DRI or Epitalon), that limitation is explicitly flagged."
+    },
+    "carregar": {
+      "pt": "A carregar o catálogo…",
+      "en": "Loading the catalogue…"
+    },
+    "erro": {
+      "pt": "Não foi possível ler o catálogo de terapias.",
+      "en": "Could not read the therapies catalogue."
+    },
+    "pct": {
+      "pt": "% do catálogo",
+      "en": "% of the catalogue"
+    }
+  },
+  "pilares": [
+    {
+      "id": "sangue",
+      "label": {
+        "pt": "1. Sangue, plasma e fatores circulantes",
+        "en": "1. Blood, plasma and circulating factors"
+      },
+      "short": {
+        "pt": "Sangue e plasma",
+        "en": "Blood and plasma"
+      }
+    },
+    {
+      "id": "reprogramacao",
+      "label": {
+        "pt": "2. Reprogramação celular e epigenética",
+        "en": "2. Cellular and epigenetic reprogramming"
+      },
+      "short": {
+        "pt": "Reprogramação",
+        "en": "Reprogramming"
+      }
+    },
+    {
+      "id": "genica",
+      "label": {
+        "pt": "3. Terapias génicas e edição genética",
+        "en": "3. Gene therapies and genetic editing"
+      },
+      "short": {
+        "pt": "Terapia génica",
+        "en": "Gene therapy"
+      }
+    },
+    {
+      "id": "senoliticos",
+      "label": {
+        "pt": "4. Senolíticos, limpeza celular e retrotransposões",
+        "en": "4. Senolytics, cellular clearance and retrotransposons"
+      },
+      "short": {
+        "pt": "Senolíticos e limpeza",
+        "en": "Senolytics and clearance"
+      }
+    },
+    {
+      "id": "imunidade",
+      "label": {
+        "pt": "5. Regeneração imunitária e tímica",
+        "en": "5. Immune and thymic regeneration"
+      },
+      "short": {
+        "pt": "Imunidade e timo",
+        "en": "Immunity and thymus"
+      }
+    },
+    {
+      "id": "regenerativa",
+      "label": {
+        "pt": "6. Células estaminais, exossomas e órgãos",
+        "en": "6. Stem cells, exosomes and organs"
+      },
+      "short": {
+        "pt": "Células e órgãos",
+        "en": "Cells and organs"
+      }
+    },
+    {
+      "id": "mitocondrias",
+      "label": {
+        "pt": "7. Mitocôndrias, oxigenação e hormese",
+        "en": "7. Mitochondria, oxygenation and hormesis"
+      },
+      "short": {
+        "pt": "Mitocôndrias e O2",
+        "en": "Mitochondria and O2"
+      }
+    },
+    {
+      "id": "neuro",
+      "label": {
+        "pt": "8. Neuro-rejuvenescimento, biostase e fronteira radical",
+        "en": "8. Neuro-rejuvenation, biostasis and the radical frontier"
+      },
+      "short": {
+        "pt": "Neuro e biostase",
+        "en": "Neuro and biostasis"
+      }
+    },
+    {
+      "id": "peptideos",
+      "label": {
+        "pt": "9. Peptídeos terapêuticos e bioreguladores",
+        "en": "9. Therapeutic peptides and bioregulators"
+      },
+      "short": {
+        "pt": "Peptídeos",
+        "en": "Peptides"
+      }
+    }
+  ],
+  "maturidades": [
+    {
+      "id": "hoje",
+      "label": {
+        "pt": "Disponível hoje",
+        "en": "Available today"
+      }
+    },
+    {
+      "id": "clinicas",
+      "label": {
+        "pt": "Clínicas / off-label",
+        "en": "Clinics / off-label"
+      }
+    },
+    {
+      "id": "ensaios",
+      "label": {
+        "pt": "Ensaios clínicos",
+        "en": "Clinical trials"
+      }
+    },
+    {
+      "id": "preclinica",
+      "label": {
+        "pt": "Pré-clínica / experimental",
+        "en": "Preclinical / experimental"
+      }
+    },
+    {
+      "id": "fronteira",
+      "label": {
+        "pt": "Fronteira radical",
+        "en": "Radical frontier"
+      }
+    }
+  ],
+  "relevancia": {
+    "alta": {
+      "pt": "Alta relevância",
+      "en": "High relevance"
+    },
+    "media": {
+      "pt": "Relevância média",
+      "en": "Medium relevance"
+    },
+    "cautela": {
+      "pt": "Cautela / alerta",
+      "en": "Caution / alert"
+    },
+    "monitorizar": {
+      "pt": "Monitorizar",
+      "en": "Monitor"
+    }
+  },
+  "terapias": [
+    {
+      "id": "tpe-ivig",
+      "pilar": "sangue",
+      "maturidade": "clinicas",
+      "relevancia": "alta",
+      "nome": {
+        "pt": "Plasmaférese terapêutica (TPE + albumina / IVIG)",
+        "en": "Therapeutic plasma exchange (TPE + albumin / IVIG)"
+      },
+      "mecanismo": {
+        "pt": "Remoção de fatores pró-envelhecimento, autoanticorpos e proteínas oxidadas do plasma, com reposição por albumina 5% (com ou sem IVIG).",
+        "en": "Removal of pro-ageing factors, autoantibodies and oxidised plasma proteins, replaced with 5% albumin (with or without IVIG)."
+      },
+      "estado2026": {
+        "pt": "Ensaio aleatorizado do Buck Institute / Circulate / Kiprov (Aging Cell, maio de 2025): TPE quinzenal + IVIG reduziu a idade biológica multi-ómica em cerca de 2,6 anos e rejuvenesceu marcadores imunitários. O protocolo AMBAR (Grifols) foi validado em Alzheimer ligeiro a moderado.",
+        "en": "Randomised trial from the Buck Institute / Circulate / Kiprov (Aging Cell, May 2025): fortnightly TPE + IVIG reduced multi-omic biological age by about 2.6 years and rejuvenated immune markers. The AMBAR protocol (Grifols) was validated in mild-to-moderate Alzheimer’s disease."
+      },
+      "acesso": {
+        "pt": "Clínicas especializadas nos EUA (Global Apheresis, Circulate) e na Europa (Alemanha, Suíça, Espanha). Cerca de 4 000–6 500 EUR por sessão (mais caro com IVIG).",
+        "en": "Specialist clinics in the USA (Global Apheresis, Circulate) and Europe (Germany, Switzerland, Spain). About EUR 4,000–6,500 per session (higher with IVIG)."
+      },
+      "evidencia": {
+        "pt": "Forte em biomarcadores humanos (RCT pequeno, n=42) e em Alzheimer (AMBAR fase 2b/3); sem dados de mortalidade a longo prazo.",
+        "en": "Strong for human biomarkers (small RCT, n=42) and Alzheimer’s disease (AMBAR phase 2b/3); no long-term mortality data."
+      },
+      "riscos": {
+        "pt": "Hipotensão transitória, depleção de fatores de coagulação e imunoglobulinas (se sem IVIG), hipocalcemia por citrato, acesso venoso.",
+        "en": "Transient hypotension, depletion of clotting factors and immunoglobulins (if IVIG is omitted), citrate-related hypocalcaemia, venous access."
+      },
+      "nota": {
+        "pt": "Já consta na lista de terapias do Sérgio F. Vigiar a tensão arterial durante o procedimento (TA basal cerca de 100/58 mmHg sob 4 hipotensores).",
+        "en": "Already on Sérgio F’s therapy list. Watch blood pressure during the procedure (baseline BP about 100/58 mmHg on 4 blood-pressure medicines)."
+      }
+    },
+    {
+      "id": "inuspheresis",
+      "pilar": "sangue",
+      "maturidade": "clinicas",
+      "relevancia": "monitorizar",
+      "nome": {
+        "pt": "Aférese de dupla filtração / INUSpheresis",
+        "en": "Double-filtration apheresis / INUSpheresis"
+      },
+      "mecanismo": {
+        "pt": "Filtração extracorporal seletiva do plasma para remover LDL oxidada, metais pesados, imunocomplexos, microplásticos e citocinas inflamatórias, sem descartar todo o plasma.",
+        "en": "Selective extracorporeal plasma filtration to remove oxidised LDL, heavy metals, immune complexes, microplastics and inflammatory cytokines, without discarding the whole plasma."
+      },
+      "estado2026": {
+        "pt": "Amplamente disponível em clínicas privadas na Alemanha, Suíça e Áustria; estudos observacionais em curso em inflamação crónica e COVID longa, mas sem RCTs de longevidade.",
+        "en": "Widely available in private clinics in Germany, Switzerland and Austria; observational studies are under way in chronic inflammation and long COVID, but there are no longevity RCTs."
+      },
+      "acesso": {
+        "pt": "Europa (Alemanha / Suíça / Espanha). Cerca de 2 500–3 800 EUR por sessão (protocolos típicos de 2 sessões).",
+        "en": "Europe (Germany / Switzerland / Spain). About EUR 2,500–3,800 per session (typical protocols of 2 sessions)."
+      },
+      "evidencia": {
+        "pt": "Moderada para dislipidemias graves (aférese de LDL); baixa / observacional para rejuvenescimento sistémico.",
+        "en": "Moderate for severe dyslipidaemias (LDL apheresis); low / observational for systemic rejuvenation."
+      },
+      "riscos": {
+        "pt": "Hipotensão, fadiga pós-sessão, anticoagulação (heparina / citrato), custo elevado para um benefício ainda não comprovado em longevidade.",
+        "en": "Hypotension, post-session fatigue, anticoagulation (heparin / citrate), high cost for a longevity benefit that is not yet proven."
+      },
+      "nota": {
+        "pt": "Alternativa europeia menos invasiva do que a TPE completa, mas com menos evidência em idade biológica do que TPE + IVIG.",
+        "en": "A less invasive European alternative to full TPE, but with less biological-age evidence than TPE + IVIG."
+      }
+    },
+    {
+      "id": "eboo",
+      "pilar": "sangue",
+      "maturidade": "clinicas",
+      "relevancia": "monitorizar",
+      "nome": {
+        "pt": "EBOO (oxigenação-ozonização sanguínea extracorporal)",
+        "en": "EBOO (extracorporeal blood oxygenation-ozonation)"
+      },
+      "mecanismo": {
+        "pt": "Circulação extracorporal contínua de sangue através de um filtro de diálise, com exposição controlada a uma mistura O2/O3 para induzir stress oxidativo hormético (Nrf2).",
+        "en": "Continuous extracorporeal blood circulation through a dialysis filter, with controlled exposure to an O2/O3 mix to induce hormetic oxidative stress (Nrf2)."
+      },
+      "estado2026": {
+        "pt": "Popular em clínicas de medicina integrativa (EUA, Espanha, Alemanha); em 2026 a evidência publicada continua limitada sobretudo a pequenas séries italianas (Di Paolo) em doença arterial periférica.",
+        "en": "Popular in integrative-medicine clinics (USA, Spain, Germany); in 2026 the published evidence remains limited mainly to small Italian series (Di Paolo) in peripheral arterial disease."
+      },
+      "acesso": {
+        "pt": "Clínicas privadas na Europa e nos EUA. Cerca de 800–1 800 EUR por sessão.",
+        "en": "Private clinics in Europe and the USA. About EUR 800–1,800 per session."
+      },
+      "evidencia": {
+        "pt": "Muito baixa para longevidade; sem RCTs controlados modernos em envelhecimento.",
+        "en": "Very low for longevity; no modern controlled RCTs in ageing."
+      },
+      "riscos": {
+        "pt": "Hemólise, embolia gasosa se mal executada, stress oxidativo excessivo, custo desproporcionado face à evidência.",
+        "en": "Haemolysis, gas embolism if poorly performed, excess oxidative stress, cost out of proportion to the evidence."
+      },
+      "nota": {
+        "pt": "Prioridade baixa face a TPE ou HBOT, devido à escassez de ensaios clínicos rigorosos.",
+        "en": "Low priority compared with TPE or HBOT, given the scarcity of rigorous clinical trials."
+      }
+    },
+    {
+      "id": "fracoes-plasmaticas",
+      "pilar": "sangue",
+      "maturidade": "ensaios",
+      "relevancia": "media",
+      "nome": {
+        "pt": "Frações plasmáticas jovens / fatores circulantes (PF4, TIMP2, Klotho)",
+        "en": "Young plasma fractions / circulating factors (PF4, TIMP2, Klotho)"
+      },
+      "mecanismo": {
+        "pt": "Administração de frações purificadas de plasma jovem (Alkahest / Grifols GRF6019 / GRF6021) ou de proteínas específicas (PF4, TIMP2, Klotho recombinante) para modular neuroinflamação e plasticidade sináptica.",
+        "en": "Administration of purified young-plasma fractions (Alkahest / Grifols GRF6019 / GRF6021) or specific proteins (PF4, TIMP2, recombinant Klotho) to modulate neuroinflammation and synaptic plasticity."
+      },
+      "estado2026": {
+        "pt": "A Grifols / Alkahest concluiu estudos de fase 2 em Alzheimer / Parkinson (segurança confirmada); PF4 e Klotho têm resultados robustos em cognição de primatas / roedores (2023–2026) e estão em transição para ensaios humanos.",
+        "en": "Grifols / Alkahest completed phase 2 studies in Alzheimer’s / Parkinson’s disease (safety confirmed); PF4 and Klotho have robust cognition results in primates / rodents (2023–2026) and are moving towards human trials."
+      },
+      "acesso": {
+        "pt": "Apenas em ensaios clínicos (frações Grifols) ou em pré-clínica. A transfusão simples de plasma jovem é desaconselhada pela FDA.",
+        "en": "Only in clinical trials (Grifols fractions) or preclinical work. Simple young-plasma transfusion is advised against by the FDA."
+      },
+      "evidencia": {
+        "pt": "Forte em roedores e primatas (Klotho / PF4); preliminar em humanos (frações Grifols).",
+        "en": "Strong in rodents and primates (Klotho / PF4); preliminary in humans (Grifols fractions)."
+      },
+      "riscos": {
+        "pt": "Reações transfusionais (plasma total), imunogenicidade de proteínas recombinantes, riscos pró-trombóticos (PF4).",
+        "en": "Transfusion reactions (whole plasma), immunogenicity of recombinant proteins, prothrombotic risks (PF4)."
+      },
+      "nota": {
+        "pt": "Acompanhar a evolução de proteínas purificadas (Klotho e PF4) em 2026–2028; evitar transfusões não reguladas de plasma jovem.",
+        "en": "Follow purified proteins (Klotho and PF4) through 2026–2028; avoid unregulated young-plasma transfusions."
+      }
+    },
+    {
+      "id": "parabiose-dispositivos",
+      "pilar": "sangue",
+      "maturidade": "preclinica",
+      "relevancia": "monitorizar",
+      "nome": {
+        "pt": "Parabiose heterocrónica funcional / dispositivos de troca sanguínea",
+        "en": "Functional heterochronic parabiosis / blood-exchange devices"
+      },
+      "mecanismo": {
+        "pt": "Troca contínua ou intermitente de sangue / plasma jovem-velho, ou filtração seletiva em circuito fechado, para mimetizar o efeito de diluição e de fatores jovens.",
+        "en": "Continuous or intermittent young-old blood / plasma exchange, or closed-circuit selective filtration, to mimic dilution plus young-factor effects."
+      },
+      "estado2026": {
+        "pt": "Os estudos mecanísticos continuam em modelos murinos (2025–2026 confirmam que a diluição de fatores senescentes explica grande parte do benefício); dispositivos de troca seletiva estão em investigação pré-clínica.",
+        "en": "Mechanistic studies continue in mouse models (2025–2026 confirm that dilution of senescent factors explains much of the benefit); selective-exchange devices remain in preclinical research."
+      },
+      "acesso": {
+        "pt": "Não disponível fora de investigação académica.",
+        "en": "Not available outside academic research."
+      },
+      "evidencia": {
+        "pt": "Rejuvenescimento multi-tecido comprovado em ratinhos; a tradução humana direta faz-se hoje via TPE.",
+        "en": "Multi-tissue rejuvenation demonstrated in mice; the practical human translation today is TPE."
+      },
+      "riscos": {
+        "pt": "Incompatibilidade imunitária e ética em parabiose real; risco de transferência de agentes patogénicos.",
+        "en": "Immune incompatibility and ethical issues in real parabiosis; risk of pathogen transfer."
+      },
+      "nota": {
+        "pt": "A via translacional prática hoje é a TPE + albumina / IVIG.",
+        "en": "The practical translational route today is TPE + albumin / IVIG."
+      }
+    },
+    {
+      "id": "er-100",
+      "pilar": "reprogramacao",
+      "maturidade": "ensaios",
+      "relevancia": "alta",
+      "nome": {
+        "pt": "ER-100 (Life Biosciences — OSK parcial por AAV2)",
+        "en": "ER-100 (Life Biosciences — partial OSK via AAV2)"
+      },
+      "mecanismo": {
+        "pt": "Reprogramação epigenética parcial com 3 fatores de Yamanaka (Oct4, Sox2, Klf4) num vetor AAV2 sob controlo induzível por doxiciclina, restaurando o metiloma jovem sem perda de identidade celular.",
+        "en": "Partial epigenetic reprogramming with 3 Yamanaka factors (Oct4, Sox2, Klf4) in an AAV2 vector under doxycycline-inducible control, restoring a youthful methylome without loss of cell identity."
+      },
+      "estado2026": {
+        "pt": "Marco histórico em 2026: IND aprovado pela FDA a 15 de janeiro de 2026; fase 1 em curso (NCT07290244) em glaucoma de ângulo aberto (OAG) e NAION. Dados interinos anunciados a 8 de outubro de 2026: o DSMB aprovou a escalada para a dose 2 (6×10^11 vg); em 2 doentes com glaucoma, pelo menos 28% dos pontos do campo visual Humphrey melhoraram mais de 4 dB.",
+        "en": "Historic 2026 milestone: FDA IND approved on 15 January 2026; phase 1 under way (NCT07290244) in open-angle glaucoma (OAG) and NAION. Interim data announced on 8 October 2026: the DSMB approved escalation to dose 2 (6×10^11 vg); in 2 patients with glaucoma, at least 28% of Humphrey visual-field points improved by more than 4 dB."
+      },
+      "acesso": {
+        "pt": "Apenas em ensaio clínico (EUA). Sem preço comercial definido.",
+        "en": "Clinical trial only (USA). No commercial price set."
+      },
+      "evidencia": {
+        "pt": "Primeira prova de conceito humana de reprogramação epigenética parcial (fase 1, outubro de 2026), após reversão de perda visual em primatas.",
+        "en": "First human proof of concept for partial epigenetic reprogramming (phase 1, October 2026), after reversal of visual loss in primates."
+      },
+      "riscos": {
+        "pt": "Inflamação intraocular por AAV, risco teórico de desdiferenciação / teratoma (mitigado pela ausência de c-Myc e pelo interruptor de doxiciclina), durabilidade ainda em avaliação.",
+        "en": "AAV-related intraocular inflammation, theoretical risk of dedifferentiation / teratoma (mitigated by the absence of c-Myc and the doxycycline switch), durability still under evaluation."
+      },
+      "nota": {
+        "pt": "Prioridade máxima de monitorização: risco genético de glaucoma p85 (elevado). O ER-100 é a terapia de reprogramação mais próxima de aplicação clínica direta no maior risco ocular do Sérgio F.",
+        "en": "Highest monitoring priority: elevated glaucoma genetic risk at the 85th percentile. ER-100 is the reprogramming therapy closest to direct clinical use for Sérgio F’s main ocular risk."
+      }
+    },
+    {
+      "id": "altos-newlimit",
+      "pilar": "reprogramacao",
+      "maturidade": "preclinica",
+      "relevancia": "alta",
+      "nome": {
+        "pt": "Reprogramação epigenética sistémica / tecidular (Altos Labs, NewLimit, Shift)",
+        "en": "Systemic / tissue epigenetic reprogramming (Altos Labs, NewLimit, Shift)"
+      },
+      "mecanismo": {
+        "pt": "Descoberta por IA de combinações de fatores de transcrição (além de OSK) para rejuvenescer hepatócitos, células T e células estaminais sem perder a função especializada.",
+        "en": "AI discovery of transcription-factor combinations (beyond OSK) to rejuvenate hepatocytes, T cells and stem cells without losing specialised function."
+      },
+      "estado2026": {
+        "pt": "A Altos Labs (3 mil milhões de USD) mantém investigação pré-clínica intensiva sem ativo clínico divulgado; a NewLimit (série B de 130 milhões + série C de 435 milhões) testa fatores de transcrição no fígado e na imunidade em modelos pré-clínicos; a Shift Bioscience usa modelos de simulação celular para identificar genes rejuvenescedores seguros.",
+        "en": "Altos Labs (USD 3 billion) continues intensive preclinical research with no disclosed clinical asset; NewLimit (series B USD 130 million + series C USD 435 million) is testing transcription factors in liver and immunity in preclinical models; Shift Bioscience uses cell-simulation models to identify safe rejuvenation genes."
+      },
+      "acesso": {
+        "pt": "Pré-clínica; sem acesso humano em 2026.",
+        "en": "Preclinical; no human access in 2026."
+      },
+      "evidencia": {
+        "pt": "Provas de conceito pré-clínicas em células humanas in vitro e em ratinhos; primeiros INDs esperados para 2027–2029.",
+        "en": "Preclinical proof of concept in human cells in vitro and in mice; first INDs expected in 2027–2029."
+      },
+      "riscos": {
+        "pt": "Entrega sistémica (LNP / AAV), oncogenicidade residual, reprogramação incompleta ou heterogénea entre tecidos.",
+        "en": "Systemic delivery (LNP / AAV), residual oncogenicity, incomplete or uneven reprogramming across tissues."
+      },
+      "nota": {
+        "pt": "Acompanhar os programas hepáticos da NewLimit (relevantes para fígado gordo / PNPLA3) e os programas imunitários.",
+        "en": "Follow NewLimit’s liver programmes (relevant to fatty liver / PNPLA3) and immune programmes."
+      }
+    },
+    {
+      "id": "turn-era-youthbio",
+      "pilar": "reprogramacao",
+      "maturidade": "preclinica",
+      "relevancia": "media",
+      "nome": {
+        "pt": "Reprogramação transitória por mRNA (Turn Bio ERA / YouthBio)",
+        "en": "Transient mRNA reprogramming (Turn Bio ERA / YouthBio)"
+      },
+      "mecanismo": {
+        "pt": "Entrega pulsada e não integrativa de mRNA que codifica fatores de rejuvenescimento (plataforma ERA da Turn Bio com nanopartículas lipídicas eTurna; expressão controlada na YouthBio).",
+        "en": "Pulsed, non-integrating delivery of mRNA encoding rejuvenation factors (Turn Bio ERA platform with eTurna lipid nanoparticles; controlled expression at YouthBio)."
+      },
+      "estado2026": {
+        "pt": "A Turn Bio foca dermatologia (TRN-001), cartilagem / osteoartrite e oftalmologia em fase pré-clínica avançada / preparação de IND; a YouthBio foca doença de Alzheimer e tecidos específicos em pré-clínica.",
+        "en": "Turn Bio focuses on dermatology (TRN-001), cartilage / osteoarthritis and ophthalmology in advanced preclinical work / IND preparation; YouthBio focuses on Alzheimer’s disease and specific tissues in preclinical work."
+      },
+      "acesso": {
+        "pt": "Pré-clínica; parcerias industriais em curso.",
+        "en": "Preclinical; industry partnerships under way."
+      },
+      "evidencia": {
+        "pt": "Rejuvenescimento de condrócitos, pele e células musculares humanas ex vivo; aguarda entrada em fase 1.",
+        "en": "Rejuvenation of chondrocytes, skin and human muscle cells ex vivo; awaiting phase 1 entry."
+      },
+      "riscos": {
+        "pt": "A meia-vida curta do mRNA exige doses repetidas; potencial reatogenicidade das nanopartículas lipídicas.",
+        "en": "Short mRNA half-life requires repeated dosing; possible reactogenicity of lipid nanoparticles."
+      },
+      "nota": {
+        "pt": "Via potencialmente mais segura do que AAV por não integrar ADN; vigiar o início de ensaios humanos em 2027.",
+        "en": "Potentially safer than AAV because it does not integrate DNA; watch for human trials starting in 2027."
+      }
+    },
+    {
+      "id": "reprogramacao-quimica",
+      "pilar": "reprogramacao",
+      "maturidade": "preclinica",
+      "relevancia": "monitorizar",
+      "nome": {
+        "pt": "Reprogramação química por pequenas moléculas (cocktails epigenéticos)",
+        "en": "Chemical reprogramming with small molecules (epigenetic cocktails)"
+      },
+      "mecanismo": {
+        "pt": "Combinações de pequenas moléculas (inibidores de GSK3, TGF-beta, HDAC, metiltransferases) que revertem a idade transcricional e epigenética sem vetores virais.",
+        "en": "Combinations of small molecules (GSK3, TGF-beta, HDAC and methyltransferase inhibitors) that reverse transcriptional and epigenetic age without viral vectors."
+      },
+      "estado2026": {
+        "pt": "Após os cocktails químicos descritos por Sinclair / Harvard (2023) e outros grupos, vários laboratórios otimizam especificidade e toxicidade em modelos animais em 2025–2026; ainda longe de um ensaio humano sistémico.",
+        "en": "After the chemical cocktails described by Sinclair / Harvard (2023) and other groups, several laboratories are optimising specificity and toxicity in animal models in 2025–2026; still far from a systemic human trial."
+      },
+      "acesso": {
+        "pt": "Investigação académica e biotech inicial.",
+        "en": "Academic research and early biotech."
+      },
+      "evidencia": {
+        "pt": "Rejuvenescimento transcriptómico em fibroblastos humanos in vitro e em alguns modelos animais; sem dados clínicos.",
+        "en": "Transcriptomic rejuvenation in human fibroblasts in vitro and in some animal models; no clinical data."
+      },
+      "riscos": {
+        "pt": "Toxicidade fora do alvo sistémica elevada, efeitos teratogénicos / oncogénicos se mal doseados.",
+        "en": "High systemic off-target toxicity, teratogenic / oncogenic effects if poorly dosed."
+      },
+      "nota": {
+        "pt": "Potencial de escalabilidade e baixo custo a longo prazo, mas ainda demasiado imaturo para uso humano.",
+        "en": "Long-term potential for scale and low cost, but still too immature for human use."
+      }
+    },
+    {
+      "id": "edicao-epigenetica",
+      "pilar": "reprogramacao",
+      "maturidade": "preclinica",
+      "relevancia": "alta",
+      "nome": {
+        "pt": "Edição epigenética programável (CRISPRoff / dCas9-TET/DNMT)",
+        "en": "Programmable epigenetic editing (CRISPRoff / dCas9-TET/DNMT)"
+      },
+      "mecanismo": {
+        "pt": "Silenciamento ou reativação duradoura de genes específicos, alterando a metilação do ADN ou a acetilação de histonas sem cortar a dupla hélice.",
+        "en": "Durable silencing or reactivation of specific genes by changing DNA methylation or histone acetylation without cutting the double helix."
+      },
+      "estado2026": {
+        "pt": "A Tune Therapeutics (TEMPO) e a Chroma Medicine avançam a edição epigenética hepática (por exemplo PCSK9 e hepatite B) para a clínica em 2025–2026; a aplicação direta em loci de envelhecimento permanece pré-clínica.",
+        "en": "Tune Therapeutics (TEMPO) and Chroma Medicine are advancing hepatic epigenetic editing (for example PCSK9 and hepatitis B) into the clinic in 2025–2026; direct application to ageing loci remains preclinical."
+      },
+      "acesso": {
+        "pt": "Ensaios clínicos iniciais em hepatite B / lípidos; não disponível para longevidade.",
+        "en": "Early clinical trials in hepatitis B / lipids; not available for longevity."
+      },
+      "evidencia": {
+        "pt": "Silenciamento duradouro (mais de 1 ano) de PCSK9 em primatas não humanos, com excelente perfil de segurança genómica.",
+        "en": "Durable silencing (more than 1 year) of PCSK9 in non-human primates, with an excellent genomic safety profile."
+      },
+      "riscos": {
+        "pt": "Efeitos epigenéticos fora do alvo, entrega limitada maioritariamente ao fígado (via LNPs).",
+        "en": "Off-target epigenetic effects, delivery still largely limited to the liver (via LNPs)."
+      },
+      "nota": {
+        "pt": "A entrega hepática por LNP torna esta plataforma promissora para silenciar, no futuro, alelos de risco hepático como PNPLA3.",
+        "en": "LNP liver delivery makes this platform promising for future silencing of hepatic risk alleles such as PNPLA3."
+      }
+    },
+    {
+      "id": "pnpla3-sirna-aso",
+      "pilar": "genica",
+      "maturidade": "ensaios",
+      "relevancia": "alta",
+      "nome": {
+        "pt": "Silenciamento génico de PNPLA3 (AZD2693, ALN-PNP, JNJ-75220795)",
+        "en": "PNPLA3 gene silencing (AZD2693, ALN-PNP, JNJ-75220795)"
+      },
+      "mecanismo": {
+        "pt": "Oligonucleótidos antissenso (ASO) ou siRNA conjugados com GalNAc que degradam seletivamente o mRNA de PNPLA3 nos hepatócitos, reduzindo a proteína mutante I148M que causa acumulação de gotículas lipídicas e sensibilidade à ferroptose.",
+        "en": "GalNAc-conjugated antisense oligonucleotides (ASO) or siRNA that selectively degrade PNPLA3 mRNA in hepatocytes, lowering the I148M mutant protein that drives lipid-droplet accumulation and ferroptosis sensitivity."
+      },
+      "estado2026": {
+        "pt": "A AstraZeneca conduz o ensaio de fase 2b FORTUNA (NCT05809934) com AZD2693 subcutâneo em portadores de PNPLA3 I148M com MASH e fibrose (ativo em dezembro de 2026); outros programas siRNA / ASO estão em fase 1/2 para doença hepática esteatótica.",
+        "en": "AstraZeneca is running the phase 2b FORTUNA trial (NCT05809934) of subcutaneous AZD2693 in PNPLA3 I148M carriers with MASH and fibrosis (active in December 2026); other siRNA / ASO programmes are in phase 1/2 for steatotic liver disease."
+      },
+      "acesso": {
+        "pt": "Apenas em ensaios clínicos (centros na Europa e nos EUA). Preço comercial futuro típico de siRNAs hepáticos.",
+        "en": "Clinical trials only (centres in Europe and the USA). Future commercial pricing typical of hepatic siRNAs."
+      },
+      "evidencia": {
+        "pt": "Redução robusta de gordura hepática e transaminases em portadores de PNPLA3 148M em fase 1/2; aguardam-se resultados finais de fibrose.",
+        "en": "Robust reduction of liver fat and transaminases in PNPLA3 148M carriers in phase 1/2; final fibrosis results are awaited."
+      },
+      "riscos": {
+        "pt": "Reações no local da injeção, elevação transitória de enzimas hepáticas, necessidade de injeções periódicas (mensais / trimestrais).",
+        "en": "Injection-site reactions, transient rise in liver enzymes, need for periodic injections (monthly / quarterly)."
+      },
+      "nota": {
+        "pt": "Relevância direta elevada: o Sérgio F tem fígado gordo ligado a PNPLA3 GC (além de provável PiMZ e ALT 67,9 U/L). Acompanhar os resultados do AZD2693 e a elegibilidade em ensaios europeus.",
+        "en": "High direct relevance: Sérgio F has fatty liver linked to PNPLA3 GC (plus likely PiMZ and ALT 67.9 U/L). Follow AZD2693 results and eligibility for European trials."
+      }
+    },
+    {
+      "id": "pcsk9-verve",
+      "pilar": "genica",
+      "maturidade": "ensaios",
+      "relevancia": "media",
+      "nome": {
+        "pt": "Edição de bases in vivo para lípidos (VERVE-102 PCSK9 / ANGPTL3 / LPA)",
+        "en": "In vivo base editing for lipids (VERVE-102 PCSK9 / ANGPTL3 / LPA)"
+      },
+      "mecanismo": {
+        "pt": "Infusão única de nanopartículas lipídicas com editor de bases adenina (edição de bases CRISPR) para desligar permanentemente PCSK9 ou ANGPTL3 no fígado, reduzindo o LDL-C e o risco aterosclerótico de forma duradoura.",
+        "en": "A single infusion of lipid nanoparticles carrying an adenine base editor (CRISPR base editing) to switch off PCSK9 or ANGPTL3 in the liver permanently, lowering LDL-C and atherosclerotic risk for the long term."
+      },
+      "estado2026": {
+        "pt": "O VERVE-102 (ensaio Heart-2, fase 1b) publicou resultados interinos no NEJM em 2026, com redução profunda e duradoura de LDL-C e melhor perfil hepático do que o VERVE-101; programas de edição para ANGPTL3 (VERVE-201) e Lp(a) estão em desenvolvimento clínico.",
+        "en": "VERVE-102 (Heart-2 phase 1b) published interim results in NEJM in 2026, showing deep and durable LDL-C reduction with a better hepatic profile than VERVE-101; editing programmes for ANGPTL3 (VERVE-201) and Lp(a) are in clinical development."
+      },
+      "acesso": {
+        "pt": "Apenas em ensaios clínicos (Reino Unido, Canadá, EUA, Austrália, Europa). Custo comercial futuro estimado elevado (terapia única).",
+        "en": "Clinical trials only (UK, Canada, USA, Australia, Europe). Future commercial cost expected to be high (one-time therapy)."
+      },
+      "evidencia": {
+        "pt": "Forte em humanos em fase 1b (NEJM 2026) para redução de PCSK9 / LDL-C.",
+        "en": "Strong in humans in phase 1b (NEJM 2026) for PCSK9 / LDL-C reduction."
+      },
+      "riscos": {
+        "pt": "Irreversibilidade da edição genética, reações à infusão de LNP, elevações transitórias de transaminases, risco residual de edição fora do alvo.",
+        "en": "Irreversibility of gene editing, LNP infusion reactions, transient transaminase rises, residual off-target editing risk."
+      },
+      "nota": {
+        "pt": "Modelo de «vacina genética» preventiva contra doença cardiovascular; útil vigiar para quando chegar à prevenção primária.",
+        "en": "A preventive “genetic vaccine” model against cardiovascular disease; worth watching as it moves towards primary prevention."
+      }
+    },
+    {
+      "id": "folistatina-minicircle",
+      "pilar": "genica",
+      "maturidade": "clinicas",
+      "relevancia": "media",
+      "nome": {
+        "pt": "Terapia génica de folistatina (Minicircle — Próspera)",
+        "en": "Follistatin gene therapy (Minicircle — Próspera)"
+      },
+      "mecanismo": {
+        "pt": "Plasmídeo de ADN circular (não viral, reversível por interruptor de tetraciclina) que expressa folistatina-344, inibindo a miostatina para aumentar massa muscular, densidade óssea e sensibilidade à insulina.",
+        "en": "Circular DNA plasmid (non-viral, reversible with a tetracycline switch) expressing follistatin-344, inhibiting myostatin to increase muscle mass, bone density and insulin sensitivity."
+      },
+      "estado2026": {
+        "pt": "A Minicircle foi selecionada finalista do XPRIZE Healthspan (prémio de 1 milhão de USD para acelerar testes clínicos); continua a oferecer a terapia sob jurisdição ZEDE em Próspera (Honduras), com dados de estudo observacional de fase 1 (n=44).",
+        "en": "Minicircle was selected as an XPRIZE Healthspan finalist (USD 1 million prize to accelerate clinical testing); it continues to offer the therapy under ZEDE jurisdiction in Próspera (Honduras), with phase 1 observational data (n=44)."
+      },
+      "acesso": {
+        "pt": "Turismo médico (Próspera, Honduras). Cerca de 25 000 USD por tratamento (duração estimada de 18–24 meses).",
+        "en": "Medical tourism (Próspera, Honduras). About USD 25,000 per treatment (estimated duration 18–24 months)."
+      },
+      "evidencia": {
+        "pt": "Dados observacionais humanos limitados (aumento modesto de massa magra e redução de marcadores inflamatórios / idade epigenética numa coorte não aleatorizada).",
+        "en": "Limited human observational data (modest lean-mass gain and reduction of inflammatory markers / epigenetic age in a non-randomised cohort)."
+      },
+      "riscos": {
+        "pt": "Jurisdição fora da FDA / EMA, falta de ensaio aleatorizado em dupla ocultação, incerteza sobre efeitos oncológicos a longo prazo da inibição prolongada de miostatina / activina.",
+        "en": "Jurisdiction outside FDA / EMA, no double-blind randomised trial, uncertainty about long-term cancer effects of prolonged myostatin / activin inhibition."
+      },
+      "nota": {
+        "pt": "Interessante para preservação de massa muscular e metabolismo, mas o perfil regulatório e a ausência de RCT exigem cautela.",
+        "en": "Interesting for muscle-mass preservation and metabolism, but the regulatory profile and lack of an RCT call for caution."
+      }
+    },
+    {
+      "id": "klotho-htert-gene",
+      "pilar": "genica",
+      "maturidade": "clinicas",
+      "relevancia": "monitorizar",
+      "nome": {
+        "pt": "Terapia génica de Klotho e telomerase hTERT (BioViva / Minicircle / Libella)",
+        "en": "Klotho and hTERT telomerase gene therapy (BioViva / Minicircle / Libella)"
+      },
+      "mecanismo": {
+        "pt": "Entrega por vetor viral (CMV / AAV) ou plasmídeo de genes de hTERT (extensão de telómeros) e/ou alfa-Klotho (proteção renal, vascular e cognitiva).",
+        "en": "Viral-vector (CMV / AAV) or plasmid delivery of hTERT genes (telomere extension) and/or alpha-Klotho (renal, vascular and cognitive protection)."
+      },
+      "estado2026": {
+        "pt": "Em setembro de 2026 a BioViva obteve a patente US 12,564,646 cobrindo terapia génica de Klotho, hTERT e folistatina-344; a Minicircle desenvolve um plasmídeo de Klotho; a Klotho Neurosciences avança o programa s-KL para neurodegeneração. Sem aprovação FDA / EMA.",
+        "en": "In September 2026 BioViva obtained US patent 12,564,646 covering Klotho, hTERT and follistatin-344 gene therapy; Minicircle is developing a Klotho plasmid; Klotho Neurosciences is advancing the s-KL programme for neurodegeneration. No FDA / EMA approval."
+      },
+      "acesso": {
+        "pt": "Clínicas offshore / turismo médico (América Central / Caraíbas). Cerca de 25 000–100 000+ USD.",
+        "en": "Offshore clinics / medical tourism (Central America / Caribbean). About USD 25,000–100,000+."
+      },
+      "evidencia": {
+        "pt": "Extensão de vida (+41% com CMV intranasal hTERT / FST) em ratinhos; em humanos apenas relatos de casos e pequenas séries não controladas.",
+        "en": "Lifespan extension (+41% with intranasal CMV hTERT / FST) in mice; in humans only case reports and small uncontrolled series."
+      },
+      "riscos": {
+        "pt": "Risco teórico oncogénico (hTERT em células pré-malignas), imunogenicidade viral, controlo de qualidade variável fora da jurisdição FDA / EMA.",
+        "en": "Theoretical cancer risk (hTERT in pre-malignant cells), viral immunogenicity, variable quality control outside FDA / EMA jurisdiction."
+      },
+      "nota": {
+        "pt": "Aguardar ensaios regulados (especialmente Klotho para neuroproteção e função renal) antes de considerar acesso offshore.",
+        "en": "Wait for regulated trials (especially Klotho for neuroprotection and kidney function) before considering offshore access."
+      }
+    },
+    {
+      "id": "vegf-sirt6-fgf21-apoe2",
+      "pilar": "genica",
+      "maturidade": "ensaios",
+      "relevancia": "monitorizar",
+      "nome": {
+        "pt": "Terapias génicas de próxima geração (VEGF, SIRT6, FGF21, APOE2)",
+        "en": "Next-generation gene therapies (VEGF, SIRT6, FGF21, APOE2)"
+      },
+      "mecanismo": {
+        "pt": "Expressão génica dirigida: APOE2 (Lexeo LX1001) para contrariar o risco APOE4 no Alzheimer; VEGF para a microvasculatura; SIRT6 para reparação de ADN; FGF21 para metabolismo hepático e longevidade.",
+        "en": "Targeted gene expression: APOE2 (Lexeo LX1001) to counter APOE4 Alzheimer’s risk; VEGF for microvasculature; SIRT6 for DNA repair; FGF21 for liver metabolism and longevity."
+      },
+      "estado2026": {
+        "pt": "A Lexeo Therapeutics (LX1001, AAV-APOE2) está em fase 1/2 com dados positivos de biomarcadores de tau; terapias génicas combinadas FGF21 / sTGFbetaR2 (Rejuvenate Bio) estão em ensaios veterinários e em transição humana; SIRT6 e VEGF sistémico permanecem em pré-clínica.",
+        "en": "Lexeo Therapeutics (LX1001, AAV-APOE2) is in phase 1/2 with positive tau biomarker data; combined FGF21 / sTGFbetaR2 gene therapies (Rejuvenate Bio) are in veterinary trials and moving towards humans; SIRT6 and systemic VEGF remain preclinical."
+      },
+      "acesso": {
+        "pt": "Apenas em ensaios clínicos (APOE2) ou em pré-clínica.",
+        "en": "Clinical trials only (APOE2) or preclinical."
+      },
+      "evidencia": {
+        "pt": "Promissora em biomarcadores humanos (APOE2) e em extensão de vida em ratinhos (VEGF, SIRT6, FGF21).",
+        "en": "Promising for human biomarkers (APOE2) and lifespan extension in mice (VEGF, SIRT6, FGF21)."
+      },
+      "riscos": {
+        "pt": "Administração intratecal (APOE2), angiogénese patológica (VEGF), perda óssea potencial (FGF21).",
+        "en": "Intrathecal administration (APOE2), pathological angiogenesis (VEGF), possible bone loss (FGF21)."
+      },
+      "nota": {
+        "pt": "O FGF21 tem sinergia teórica com esteatose hepática, embora já existam análogos peptídicos clínicos (efruxifermin / pegozafermin) muito mais próximos.",
+        "en": "FGF21 has theoretical synergy with hepatic steatosis, although clinical peptide analogues (efruxifermin / pegozafermin) are already much closer."
+      }
+    },
+    {
+      "id": "nrti-line1",
+      "pilar": "senoliticos",
+      "maturidade": "clinicas",
+      "relevancia": "alta",
+      "nome": {
+        "pt": "Inibidores NRTI anti-LINE-1 (emtricitabina / TAF — Tafero-EM, lamivudina)",
+        "en": "Anti-LINE-1 NRTI inhibitors (emtricitabine / TAF — Tafero-EM, lamivudine)"
+      },
+      "mecanismo": {
+        "pt": "Inibição da transcriptase reversa dos retrotransposões LINE-1 reativados em células senescentes, bloqueando a cascata cGAS-STING e a inflamação estéril crónica (inflammaging).",
+        "en": "Inhibition of reverse transcriptase of LINE-1 retrotransposons reactivated in senescent cells, blocking the cGAS-STING cascade and chronic sterile inflammation (inflammaging)."
+      },
+      "estado2026": {
+        "pt": "Grande validação em março de 2026: a ARPA-H concedeu até 22 milhões de USD à Universidade de Brown (John Sedivy) para ensaios clínicos humanos de NRTIs contra inflamação associada ao envelhecimento; ensaios anteriores em Alzheimer (NCT04500847) confirmaram segurança.",
+        "en": "Major validation in March 2026: ARPA-H awarded up to USD 22 million to Brown University (John Sedivy) for human clinical trials of NRTIs against ageing-related inflammation; earlier Alzheimer’s trials (NCT04500847) confirmed safety."
+      },
+      "acesso": {
+        "pt": "Genéricos disponíveis por prescrição médica (off-label). Cerca de 30–120 EUR/mês (TAF / FTC).",
+        "en": "Generics available by medical prescription (off-label). About EUR 30–120/month (TAF / FTC)."
+      },
+      "evidencia": {
+        "pt": "Mecanismo robusto em modelos animais e células senescentes humanas; a validação clínica no envelhecimento humano arranca com financiamento ARPA-H (2026).",
+        "en": "Robust mechanism in animal models and human senescent cells; clinical validation in human ageing is starting with ARPA-H funding (2026)."
+      },
+      "riscos": {
+        "pt": "Toxicidade mitocondrial ligeira (muito menor com TAF / FTC do que com NRTIs antigos), monitorização renal e densidade mineral óssea, alterações lipídicas.",
+        "en": "Mild mitochondrial toxicity (much lower with TAF / FTC than with older NRTIs), kidney and bone-mineral-density monitoring, lipid changes."
+      },
+      "nota": {
+        "pt": "Já em curso: o Sérgio F faz Tafero-EM (FTC / TAF) 12 semanas por ano. O financiamento ARPA-H de 2026 valida fortemente esta via mecanística; manter monitorização renal e hepática.",
+        "en": "Already under way: Sérgio F takes Tafero-EM (FTC / TAF) for 12 weeks a year. The 2026 ARPA-H funding strongly validates this mechanistic route; keep kidney and liver monitoring."
+      }
+    },
+    {
+      "id": "rapamicina",
+      "pilar": "senoliticos",
+      "maturidade": "clinicas",
+      "relevancia": "alta",
+      "nome": {
+        "pt": "Rapamicina (sirolimus) e rapálogos seletivos de mTORC1",
+        "en": "Rapamycin (sirolimus) and mTORC1-selective rapalogues"
+      },
+      "mecanismo": {
+        "pt": "Inibição alostérica intermitente de mTORC1, ativando autofagia, reduzindo o fenótipo SASP das células senescentes e melhorando a função imunitária (sem inibir cronicamente mTORC2).",
+        "en": "Intermittent allosteric inhibition of mTORC1, activating autophagy, reducing the SASP phenotype of senescent cells and improving immune function (without chronically inhibiting mTORC2)."
+      },
+      "estado2026": {
+        "pt": "O ensaio PEARL (48 semanas) demonstrou boa segurança e ganhos seletivos de massa magra / dor em mulheres, com resultados mistos em relógios epigenéticos; novos rapálogos seletivos de mTORC1 (por exemplo DL001, Tornado Therapeutics) avançam em ensaios clínicos 2025–2026.",
+        "en": "The PEARL trial (48 weeks) showed good safety and selective lean-mass / pain gains in women, with mixed epigenetic-clock results; new mTORC1-selective rapalogues (for example DL001, Tornado Therapeutics) are advancing in clinical trials in 2025–2026."
+      },
+      "acesso": {
+        "pt": "Prescrição off-label na Europa / EUA. Cerca de 20–60 EUR/mês em esquema intermitente.",
+        "en": "Off-label prescription in Europe / USA. About EUR 20–60/month on an intermittent schedule."
+      },
+      "evidencia": {
+        "pt": "Intervenção farmacológica mais replicada em mamíferos (+10–25% de esperança média de vida); evidência humana positiva em resposta vacinal (everolimus) e segurança em dose intermitente.",
+        "en": "The most replicated pharmacological intervention in mammals (+10–25% mean lifespan); positive human evidence for vaccine response (everolimus) and safety at intermittent dosing."
+      },
+      "riscos": {
+        "pt": "Aftas orais, dislipidemia, resistência transitória à insulina, agravamento de dermatite seborreica, interações fortes via CYP3A4 / P-gp.",
+        "en": "Mouth ulcers, dyslipidaemia, transient insulin resistance, worsening of seborrhoeic dermatitis, strong interactions via CYP3A4 / P-gp."
+      },
+      "nota": {
+        "pt": "Já em curso: 2 mg a cada 6 semanas (sábado de manhã). Atenção crítica: evitar polifenóis inibidores de CYP3A4 (quercetina, fisetina, curcumina) e fluconazol perto da toma; vigiar dermatite seborreica.",
+        "en": "Already under way: 2 mg every 6 weeks (Saturday morning). Critical caution: avoid CYP3A4-inhibiting polyphenols (quercetin, fisetin, curcumin) and fluconazole near the dose; watch seborrhoeic dermatitis."
+      }
+    },
+    {
+      "id": "dq-fisetina",
+      "pilar": "senoliticos",
+      "maturidade": "ensaios",
+      "relevancia": "cautela",
+      "nome": {
+        "pt": "Senolíticos clássicos (dasatinib + quercetina / fisetina)",
+        "en": "Classic senolytics (dasatinib + quercetin / fisetin)"
+      },
+      "mecanismo": {
+        "pt": "Inibição transitória de vias anti-apoptóticas (SCAPs) em células senescentes, induzindo a sua apoptose seletiva em ciclos pulsados («hit-and-run»).",
+        "en": "Transient inhibition of anti-apoptotic pathways (SCAPs) in senescent cells, inducing selective apoptosis in pulsed (“hit-and-run”) cycles."
+      },
+      "estado2026": {
+        "pt": "Mais de 30 ensaios humanos concluídos ou ativos (fibrose pulmonar, doença renal diabética, Alzheimer, fragilidade). Resultados mistos em 2025–2026: boa tolerabilidade e redução de marcadores senescentes tecidulares, mas benefícios funcionais modestos em adultos saudáveis.",
+        "en": "More than 30 human trials completed or active (pulmonary fibrosis, diabetic kidney disease, Alzheimer’s disease, frailty). Mixed results in 2025–2026: good tolerability and reduction of tissue senescence markers, but modest functional benefits in healthy adults."
+      },
+      "acesso": {
+        "pt": "Fisetina / quercetina em suplemento (cerca de 30–60 EUR/ciclo); o dasatinib exige prescrição oncológica off-label.",
+        "en": "Fisetin / quercetin as supplements (about EUR 30–60 per cycle); dasatinib requires off-label oncology prescription."
+      },
+      "evidencia": {
+        "pt": "Moderada em patologias específicas (fibrose pulmonar idiopática, DKD); inconclusiva para extensão de vida em humanos saudáveis.",
+        "en": "Moderate in specific diseases (idiopathic pulmonary fibrosis, DKD); inconclusive for lifespan extension in healthy humans."
+      },
+      "riscos": {
+        "pt": "Dasatinib: citopenias, derrame pleural, toxicidade hepática. Quercetina / fisetina: forte inibição de CYP3A4 / P-gp e potencial hepatotoxicidade em doses altas.",
+        "en": "Dasatinib: cytopenias, pleural effusion, liver toxicity. Quercetin / fisetin: strong CYP3A4 / P-gp inhibition and possible liver toxicity at high doses."
+      },
+      "nota": {
+        "pt": "Cautela especial: os polifenóis (quercetina / fisetina) interagem com CYP3A4 / rapamicina e foram anteriormente pausados pelo perfil hepático (ALT 67,9). Não combinar sem janela de segurança e revisão médica.",
+        "en": "Special caution: polyphenols (quercetin / fisetin) interact with CYP3A4 / rapamycin and were previously paused because of the liver profile (ALT 67.9). Do not combine without a safety window and medical review."
+      }
+    },
+    {
+      "id": "ubx1325-navitoclax",
+      "pilar": "senoliticos",
+      "maturidade": "ensaios",
+      "relevancia": "monitorizar",
+      "nome": {
+        "pt": "Inibidores BCL-xL senolíticos (foselutoclax / UBX1325, navitoclax)",
+        "en": "Senolytic BCL-xL inhibitors (foselutoclax / UBX1325, navitoclax)"
+      },
+      "mecanismo": {
+        "pt": "Inibição potente de BCL-xL (e BCL-2 no navitoclax) para eliminar células senescentes vasculares e retinianas.",
+        "en": "Potent inhibition of BCL-xL (and BCL-2 with navitoclax) to clear vascular and retinal senescent cells."
+      },
+      "estado2026": {
+        "pt": "O foselutoclax (UBX1325, Unity Biotechnology) está em desenvolvimento clínico oftalmológico (edema macular diabético, injeção intravítrea) para evitar toxicidade sistémica; o navitoclax sistémico está limitado em longevidade por trombocitopenia grave.",
+        "en": "Foselutoclax (UBX1325, Unity Biotechnology) is in ophthalmic clinical development (diabetic macular oedema, intravitreal injection) to avoid systemic toxicity; systemic navitoclax is limited in longevity use by severe thrombocytopenia."
+      },
+      "acesso": {
+        "pt": "Apenas em ensaios clínicos.",
+        "en": "Clinical trials only."
+      },
+      "evidencia": {
+        "pt": "Dados clínicos de melhoria visual em edema macular diabético (fase 2); sem uso sistémico seguro para longevidade.",
+        "en": "Clinical data on visual improvement in diabetic macular oedema (phase 2); no safe systemic use for longevity."
+      },
+      "riscos": {
+        "pt": "Trombocitopenia grave no uso sistémico (navitoclax); complicações de injeção intravítrea (UBX1325).",
+        "en": "Severe thrombocytopenia with systemic use (navitoclax); complications of intravitreal injection (UBX1325)."
+      },
+      "nota": {
+        "pt": "Acompanhamento apenas se evoluir para indicações oftalmológicas relevantes; não aplicável sistemicamente.",
+        "en": "Follow only if it moves into relevant ophthalmic indications; not applicable systemically."
+      }
+    },
+    {
+      "id": "cart-upar-gpnmb",
+      "pilar": "senoliticos",
+      "maturidade": "preclinica",
+      "relevancia": "alta",
+      "nome": {
+        "pt": "Imunoterapia senolítica (CAR-T anti-uPAR, vacinas anti-GPNMB, células NK)",
+        "en": "Senolytic immunotherapy (anti-uPAR CAR-T, anti-GPNMB vaccines, NK cells)"
+      },
+      "mecanismo": {
+        "pt": "Programação do sistema imunitário (células T CAR contra uPAR, vacinas peptídicas contra GPNMB ou expansão de células NK autólogas) para vigiar e destruir continuamente células senescentes.",
+        "en": "Programming the immune system (CAR T cells against uPAR, peptide vaccines against GPNMB, or expansion of autologous NK cells) to continuously survey and destroy senescent cells."
+      },
+      "estado2026": {
+        "pt": "A equipa de Corina Amor publicou em novembro de 2025 (Nature Aging) que o CAR-T anti-uPAR reverte e previne o envelhecimento intestinal em ratinhos, após dados metabólicos de 2024; vacinas anti-GPNMB (Minamino) em pré-clínica. A expansão de células NK autólogas já é oferecida em clínicas no Japão / Coreia.",
+        "en": "Corina Amor’s team published in November 2025 (Nature Aging) that anti-uPAR CAR-T reverses and prevents intestinal ageing in mice, after 2024 metabolic data; anti-GPNMB vaccines (Minamino) are preclinical. Autologous NK-cell expansion is already offered in clinics in Japan / Korea."
+      },
+      "acesso": {
+        "pt": "CAR-T e vacinas: pré-clínica. Células NK autólogas em clínicas asiáticas: cerca de 5 000–15 000 USD/ciclo.",
+        "en": "CAR-T and vaccines: preclinical. Autologous NK cells in Asian clinics: about USD 5,000–15,000 per cycle."
+      },
+      "evidencia": {
+        "pt": "Espetacular em ratinhos (dose única com efeito prolongado no CAR-T anti-uPAR); ainda sem ensaios humanos de senólise.",
+        "en": "Striking in mice (single dose with prolonged effect for anti-uPAR CAR-T); no human senolysis trials yet."
+      },
+      "riscos": {
+        "pt": "Síndrome de libertação de citocinas (CRS), neurotoxicidade, eliminação de células saudáveis que expressem uPAR em reparação tecidular.",
+        "en": "Cytokine-release syndrome (CRS), neurotoxicity, clearance of healthy cells that express uPAR during tissue repair."
+      },
+      "nota": {
+        "pt": "Uma das fronteiras mais promissoras da década (efeito profilático duradouro). Acompanhar a transição para fase 1 em 2027–2029.",
+        "en": "One of the most promising frontiers of the decade (durable prophylactic effect). Follow the move into phase 1 in 2027–2029."
+      }
+    },
+    {
+      "id": "autofagia-rtr242-urolitina",
+      "pilar": "senoliticos",
+      "maturidade": "hoje",
+      "relevancia": "alta",
+      "nome": {
+        "pt": "Ativadores de autofagia / mitofagia (RTR242, urolitina A, espermidina)",
+        "en": "Autophagy / mitophagy activators (RTR242, urolithin A, spermidine)"
+      },
+      "mecanismo": {
+        "pt": "Restauro da acidificação lisossomal (Retro Biosciences RTR242), indução de mitofagia via PINK1 / Parkin (urolitina A) e acetilação / autofagia via eIF5A (espermidina).",
+        "en": "Restoration of lysosomal acidification (Retro Biosciences RTR242), induction of mitophagy via PINK1 / Parkin (urolithin A) and acetylation / autophagy via eIF5A (spermidine)."
+      },
+      "estado2026": {
+        "pt": "A urolitina A (Mitopure) tem múltiplos RCTs humanos a confirmar ganho de força muscular e marcadores mitocondriais (disponível hoje); a Retro Biosciences iniciou a fase 1 em 2026 com RTR242 (pequena molécula oral para acidificação lisossomal em Alzheimer).",
+        "en": "Urolithin A (Mitopure) has multiple human RCTs confirming gains in muscle strength and mitochondrial markers (available today); Retro Biosciences started phase 1 in 2026 with RTR242 (an oral small molecule for lysosomal acidification in Alzheimer’s disease)."
+      },
+      "acesso": {
+        "pt": "Urolitina A / espermidina: cerca de 60–120 EUR/mês (disponível na UE). RTR242: apenas ensaio clínico.",
+        "en": "Urolithin A / spermidine: about EUR 60–120/month (available in the EU). RTR242: clinical trial only."
+      },
+      "evidencia": {
+        "pt": "Boa em humanos para urolitina A (função muscular / mitocondrial); espermidina sobretudo epidemiológica / pequenos ensaios; RTR242 em fase 1.",
+        "en": "Good in humans for urolithin A (muscle / mitochondrial function); spermidine mainly epidemiological / small trials; RTR242 in phase 1."
+      },
+      "riscos": {
+        "pt": "Perfil de segurança excelente para urolitina A e espermidina (atenção à espermidina em sensibilidade à histamina / aminas biogénicas).",
+        "en": "Excellent safety profile for urolithin A and spermidine (caution with spermidine in histamine / biogenic-amine sensitivity)."
+      },
+      "nota": {
+        "pt": "A urolitina A é uma opção limpa e disponível hoje para mitofagia. Atenção à espermidina (poliamina) dado o perfil de histamina triplo heterozigoto (AOC1 / HNMT).",
+        "en": "Urolithin A is a clean option available today for mitophagy. Caution with spermidine (a polyamine) given the triple heterozygous histamine profile (AOC1 / HNMT)."
+      }
+    },
+    {
+      "id": "ages-lipofuscina",
+      "pilar": "senoliticos",
+      "maturidade": "preclinica",
+      "relevancia": "monitorizar",
+      "nome": {
+        "pt": "Degradação de AGEs e lipofuscina (Revel CMLase / Lysoclear)",
+        "en": "AGE and lipofuscin degradation (Revel CMLase / Lysoclear)"
+      },
+      "mecanismo": {
+        "pt": "Enzimas terapêuticas recombinantes desenhadas para quebrar ligações cruzadas de glicação na matriz extracelular (CML / glucosepane) ou degradar lipofuscina / A2E nos lisossomas (Lysoclear).",
+        "en": "Recombinant therapeutic enzymes designed to break glycation cross-links in the extracellular matrix (CML / glucosepane) or degrade lipofuscin / A2E in lysosomes (Lysoclear)."
+      },
+      "estado2026": {
+        "pt": "Em dezembro de 2026, a Revel Pharmaceuticals redirecionou o foco inicial de glucosepane para enzimas que degradam CML (CMLase), porque nenhuma enzima cortou ainda glucosepane em tecido humano vivo; a Lysoclear (Ichor / SENS) continua em otimização pré-clínica para degeneração macular (A2E).",
+        "en": "In December 2026, Revel Pharmaceuticals shifted its initial glucosepane focus to enzymes that degrade CML (CMLase), because no enzyme has yet cut glucosepane in living human tissue; Lysoclear (Ichor / SENS) continues preclinical optimisation for macular degeneration (A2E)."
+      },
+      "acesso": {
+        "pt": "Pré-clínica; sem acesso humano.",
+        "en": "Preclinical; no human access."
+      },
+      "evidencia": {
+        "pt": "Prova de conceito bioquímica e ex vivo; ainda sem dados clínicos humanos.",
+        "en": "Biochemical and ex vivo proof of concept; still no human clinical data."
+      },
+      "riscos": {
+        "pt": "Imunogenicidade enzimática, dificuldade de penetração em matriz extracelular densa (colagénio / elastina).",
+        "en": "Enzyme immunogenicity, difficulty penetrating dense extracellular matrix (collagen / elastin)."
+      },
+      "nota": {
+        "pt": "A limpeza da matriz extracelular é um dos maiores gargalos da longevidade biológica; acompanhar a entrada em fase 1 da Revel.",
+        "en": "Extracellular-matrix clearance is one of the biggest bottlenecks of biological longevity; follow Revel’s entry into phase 1."
+      }
+    },
+    {
+      "id": "triim-x",
+      "pilar": "imunidade",
+      "maturidade": "ensaios",
+      "relevancia": "cautela",
+      "nome": {
+        "pt": "Protocolo TRIIM / TRIIM-X (GH + DHEA + metformina)",
+        "en": "TRIIM / TRIIM-X protocol (GH + DHEA + metformin)"
+      },
+      "mecanismo": {
+        "pt": "Regeneração do tecido tímico funcional com hormona do crescimento recombinante (rhGH), mitigando o risco diabetogénico com DHEA e metformina (Intervene Immune / Greg Fahy).",
+        "en": "Regeneration of functional thymic tissue with recombinant growth hormone (rhGH), mitigating diabetogenic risk with DHEA and metformin (Intervene Immune / Greg Fahy)."
+      },
+      "estado2026": {
+        "pt": "O ensaio piloto TRIIM (2019) mostrou regeneração tímica por RMN e redução de cerca de 2,5 anos no relógio epigenético GrimAge; o ensaio de extensão TRIIM-X (NCT04375657) decorre para validar numa coorte maior (incluindo mulheres), a par do «Immortal Thymus Project».",
+        "en": "The TRIIM pilot trial (2019) showed thymic regeneration on MRI and a reduction of about 2.5 years on the GrimAge epigenetic clock; the TRIIM-X extension trial (NCT04375657) is under way to validate this in a larger cohort (including women), alongside the “Immortal Thymus Project”."
+      },
+      "acesso": {
+        "pt": "Participação em ensaio clínico (EUA) ou replicação médica off-label (cerca de 400–900 EUR/mês pela rhGH).",
+        "en": "Clinical-trial participation (USA) or off-label medical replication (about EUR 400–900/month for rhGH)."
+      },
+      "evidencia": {
+        "pt": "Prova de conceito humana convincente (n=9 no TRIIM original); aguarda publicação definitiva dos resultados alargados do TRIIM-X.",
+        "en": "Convincing human proof of concept (n=9 in the original TRIIM); definitive publication of the expanded TRIIM-X results is awaited."
+      },
+      "riscos": {
+        "pt": "Elevação de IGF-1 (risco teórico pró-proliferativo / oncológico e antagonismo direto da via mTOR / rapamicina), retenção hídrica, artralgias, resistência à insulina.",
+        "en": "IGF-1 elevation (theoretical pro-proliferative / cancer risk and direct antagonism of the mTOR / rapamycin pathway), fluid retention, arthralgia, insulin resistance."
+      },
+      "nota": {
+        "pt": "A regeneração tímica é valiosa, mas a rhGH eleva IGF-1 e puxa no sentido oposto à rapamicina (mTORC1). Aguardar dados finais do TRIIM-X e avaliar alternativas menos anabólicas.",
+        "en": "Thymic regeneration is valuable, but rhGH raises IGF-1 and pulls in the opposite direction from rapamycin (mTORC1). Wait for final TRIIM-X data and assess less anabolic alternatives."
+      }
+    },
+    {
+      "id": "peptideos-timicos",
+      "pilar": "imunidade",
+      "maturidade": "clinicas",
+      "relevancia": "media",
+      "nome": {
+        "pt": "Peptídeos tímicos (timosina alfa-1, timulina, Thymalin)",
+        "en": "Thymic peptides (thymosin alpha-1, thymulin, Thymalin)"
+      },
+      "mecanismo": {
+        "pt": "Modulação da maturação de linfócitos T, aumento de células T naive e equilíbrio Th1 / Th2 sem elevar IGF-1 sistémico.",
+        "en": "Modulation of T-lymphocyte maturation, increase in naive T cells and Th1 / Th2 balance without raising systemic IGF-1."
+      },
+      "estado2026": {
+        "pt": "A timosina alfa-1 (Zadaxin) está aprovada em mais de 35 países (especialmente Ásia e alguns países europeus) para hepatite B / imunomodulação; amplamente usada off-label em clínicas de longevidade em ciclos de 4–8 semanas.",
+        "en": "Thymosin alpha-1 (Zadaxin) is approved in more than 35 countries (especially Asia and some European countries) for hepatitis B / immunomodulation; widely used off-label in longevity clinics in 4–8 week cycles."
+      },
+      "acesso": {
+        "pt": "Prescrição / importação ou clínicas privadas. Cerca de 150–350 EUR por ciclo.",
+        "en": "Prescription / import or private clinics. About EUR 150–350 per cycle."
+      },
+      "evidencia": {
+        "pt": "Sólida em imunomodulação clínica (infeções virais, resposta vacinal em idosos); limitada em longevidade de longo prazo.",
+        "en": "Solid for clinical immunomodulation (viral infections, vaccine response in older adults); limited for long-term longevity."
+      },
+      "riscos": {
+        "pt": "Geralmente bem tolerada; cautela teórica em doenças autoimunes ativas.",
+        "en": "Generally well tolerated; theoretical caution in active autoimmune disease."
+      },
+      "nota": {
+        "pt": "Alternativa muito mais compatível com rapamicina do que a rhGH para suporte da vigilância imunitária.",
+        "en": "A much more rapamycin-compatible alternative than rhGH for supporting immune surveillance."
+      }
+    },
+    {
+      "id": "hsc-deplecao",
+      "pilar": "imunidade",
+      "maturidade": "preclinica",
+      "relevancia": "alta",
+      "nome": {
+        "pt": "Depleção de HSCs mieloides envelhecidas / transplante de HSCs jovens",
+        "en": "Depletion of aged myeloid HSCs / young HSC transplant"
+      },
+      "mecanismo": {
+        "pt": "Anticorpos monoclonais seletivos que eliminam células estaminais hematopoiéticas (HSCs) enviesadas para a linhagem mieloide, permitindo às HSCs equilibradas restaurar a produção linfocitária jovem.",
+        "en": "Selective monoclonal antibodies that clear haematopoietic stem cells (HSCs) biased towards the myeloid lineage, allowing balanced HSCs to restore youthful lymphocyte production."
+      },
+      "estado2026": {
+        "pt": "Um estudo marcante de Stanford (Nature 2024) demonstrou rejuvenescimento imunitário duradouro em ratinhos idosos por depleção com anticorpos; em 2025–2026, equipas académicas e biotechs desenvolvem anticorpos humanizados anti-CD150 / CD41 / CD62P para entrada clínica.",
+        "en": "A landmark Stanford study (Nature 2024) showed durable immune rejuvenation in old mice by antibody depletion; in 2025–2026, academic teams and biotechs are developing humanised anti-CD150 / CD41 / CD62P antibodies for clinical entry."
+      },
+      "acesso": {
+        "pt": "Pré-clínica; sem acesso humano em 2026.",
+        "en": "Preclinical; no human access in 2026."
+      },
+      "evidencia": {
+        "pt": "Forte em roedores (reversão de imunossenescência e melhoria da resposta a vacinas / infeções).",
+        "en": "Strong in rodents (reversal of immunosenescence and improved vaccine / infection responses)."
+      },
+      "riscos": {
+        "pt": "Citopenias transitórias, infeções durante a janela de remodelação medular.",
+        "en": "Transient cytopenias, infections during the marrow-remodelling window."
+      },
+      "nota": {
+        "pt": "Candidata de topo para rejuvenescer a medula óssea e o sistema imunitário sem quimioterapia ablativa; vigiar a entrada em fase 1 (2027–2029).",
+        "en": "A top candidate for rejuvenating bone marrow and the immune system without ablative chemotherapy; watch for phase 1 entry (2027–2029)."
+      }
+    },
+    {
+      "id": "mscs-exossomas",
+      "pilar": "regenerativa",
+      "maturidade": "clinicas",
+      "relevancia": "media",
+      "nome": {
+        "pt": "Células estaminais mesenquimais (MSCs) e exossomas",
+        "en": "Mesenchymal stem cells (MSCs) and exosomes"
+      },
+      "mecanismo": {
+        "pt": "Sinalização parácrina anti-inflamatória e pró-regenerativa (citocinas, microRNAs, vesículas extracelulares) proveniente de MSCs de cordão umbilical, tecido adiposo ou medula óssea.",
+        "en": "Anti-inflammatory and pro-regenerative paracrine signalling (cytokines, microRNAs, extracellular vesicles) from umbilical-cord, adipose or bone-marrow MSCs."
+      },
+      "estado2026": {
+        "pt": "Milhares de ensaios clínicos globais (osteoartrite, fragilidade — por exemplo Longeveron Lomecel-B em fase 2b/3 em Alzheimer e fragilidade). Uso comercial difundido em turismo médico (Panamá, México, Suíça, Japão), mas sem aprovação FDA / EMA para antienvelhecimento.",
+        "en": "Thousands of clinical trials worldwide (osteoarthritis, frailty — for example Longeveron Lomecel-B in phase 2b/3 in Alzheimer’s disease and frailty). Widespread commercial use in medical tourism (Panama, Mexico, Switzerland, Japan), but no FDA / EMA approval for anti-ageing."
+      },
+      "acesso": {
+        "pt": "Clínicas privadas internacionais. Cerca de 5 000–25 000 EUR por infusão IV ou intra-articular.",
+        "en": "International private clinics. About EUR 5,000–25,000 per IV or intra-articular infusion."
+      },
+      "evidencia": {
+        "pt": "Moderada em osteoartrite e redução de inflamação sistémica (Lomecel-B); efeito de curta duração (as células não enxertam de forma permanente).",
+        "en": "Moderate in osteoarthritis and reduction of systemic inflammation (Lomecel-B); short-lived effect (the cells do not engraft permanently)."
+      },
+      "riscos": {
+        "pt": "Tromboembolismo pulmonar (infusões IV de má qualidade), contaminação bacteriana em clínicas não reguladas, heterogeneidade extrema de exossomas comerciais.",
+        "en": "Pulmonary thromboembolism (poor-quality IV infusions), bacterial contamination in unregulated clinics, extreme heterogeneity of commercial exosomes."
+      },
+      "nota": {
+        "pt": "Útil sobretudo em aplicações ortopédicas / articulares localizadas; para efeito sistémico, exigir apenas produtos com controlo GMP rigoroso.",
+        "en": "Most useful in local orthopaedic / joint applications; for a systemic effect, require only products with strict GMP control."
+      }
+    },
+    {
+      "id": "muse-ipsc",
+      "pilar": "regenerativa",
+      "maturidade": "ensaios",
+      "relevancia": "media",
+      "nome": {
+        "pt": "Células Muse e terapias com iPSCs autólogas",
+        "en": "Muse cells and autologous iPSC therapies"
+      },
+      "mecanismo": {
+        "pt": "Células Muse (pluripotentes endógenas não tumorigénicas que migram para tecido lesado) e células diferenciadas a partir de iPSCs autólogas (neurónios dopaminérgicos, epitélio pigmentar da retina, cardiomiócitos).",
+        "en": "Muse cells (endogenous non-tumorigenic pluripotent cells that migrate to injured tissue) and cells differentiated from autologous iPSCs (dopaminergic neurons, retinal pigment epithelium, cardiomyocytes)."
+      },
+      "estado2026": {
+        "pt": "Ensaios clínicos ativos no Japão e nos EUA para Parkinson (iPSC-neurónios), degeneração macular (iPSC-RPE), AVC e enfarte do miocárdio (células Muse / CL2020). Primeiro banco de iPSCs autólogas personalizadas em expansão.",
+        "en": "Active clinical trials in Japan and the USA for Parkinson’s disease (iPSC neurons), macular degeneration (iPSC-RPE), stroke and myocardial infarction (Muse cells / CL2020). The first personalised autologous iPSC bank is expanding."
+      },
+      "acesso": {
+        "pt": "Ensaios clínicos ou medicina regenerativa avançada no Japão (mais de 30 000–100 000 USD).",
+        "en": "Clinical trials or advanced regenerative medicine in Japan (more than USD 30,000–100,000)."
+      },
+      "evidencia": {
+        "pt": "Resultados clínicos encorajadores em Parkinson e retina (segurança e enxerto confirmados); ainda focado em doença específica.",
+        "en": "Encouraging clinical results in Parkinson’s disease and retina (safety and engraftment confirmed); still focused on specific disease."
+      },
+      "riscos": {
+        "pt": "Custo elevado em autólogas, risco residual de instabilidade genómica na reprogramação de iPSCs.",
+        "en": "High cost for autologous products, residual risk of genomic instability during iPSC reprogramming."
+      },
+      "nota": {
+        "pt": "Relevante a médio prazo para reparação de tecidos específicos (retina / nervo ótico, miocárdio).",
+        "en": "Relevant in the medium term for repair of specific tissues (retina / optic nerve, myocardium)."
+      }
+    },
+    {
+      "id": "xenotransplante",
+      "pilar": "regenerativa",
+      "maturidade": "ensaios",
+      "relevancia": "monitorizar",
+      "nome": {
+        "pt": "Xenotransplante de órgãos geneticamente editados (eGenesis / United Therapeutics)",
+        "en": "Xenotransplantation of genetically edited organs (eGenesis / United Therapeutics)"
+      },
+      "mecanismo": {
+        "pt": "Órgãos de porco com 10 a 69 edições CRISPR (remoção de antigénios xeno, inserção de genes humanos de complemento / coagulação e inativação de retrovírus endógenos suínos PERV).",
+        "en": "Pig organs with 10 to 69 CRISPR edits (removal of xeno-antigens, insertion of human complement / coagulation genes and inactivation of porcine endogenous retroviruses, PERV)."
+      },
+      "estado2026": {
+        "pt": "Avanço extraordinário em 2025–2026: em novembro de 2026 a eGenesis e o Mass General Brigham anunciaram o primeiro doente a ultrapassar 1 ano completo livre de diálise com rim suíno editado. A FDA aprovou o ensaio RESTORE da eGenesis (33 doentes, início no 1.º trimestre de 2027) e os ensaios EXPAND (UKidney) e EXPRESS (UHeart) da United Therapeutics.",
+        "en": "Extraordinary progress in 2025–2026: in November 2026 eGenesis and Mass General Brigham announced the first patient to pass a full year free of dialysis with an edited pig kidney. The FDA approved the eGenesis RESTORE trial (33 patients, start in Q1 2027) and the United Therapeutics EXPAND (UKidney) and EXPRESS (UHeart) trials."
+      },
+      "acesso": {
+        "pt": "Apenas em ensaios clínicos de falência orgânica terminal (EUA).",
+        "en": "Only in clinical trials for end-stage organ failure (USA)."
+      },
+      "evidencia": {
+        "pt": "Prova de conceito humana histórica (mais de 1 ano de independência de diálise em 2026); ensaios formais da FDA em arranque.",
+        "en": "Historic human proof of concept (more than 1 year of dialysis independence in 2026); formal FDA trials starting."
+      },
+      "riscos": {
+        "pt": "Rejeição mediada por anticorpos / células T, imunossupressão pesada vitalícia, risco residual de zoonoses.",
+        "en": "Antibody- / T-cell-mediated rejection, lifelong heavy immunosuppression, residual zoonosis risk."
+      },
+      "nota": {
+        "pt": "Garante a médio / longo prazo uma rede de segurança contra falência de órgãos vitais (rim, coração, fígado) rumo à substituição biológica.",
+        "en": "Provides a medium- to long-term safety net against failure of vital organs (kidney, heart, liver) on the path to biological replacement."
+      }
+    },
+    {
+      "id": "bioimpressao-orgaos",
+      "pilar": "regenerativa",
+      "maturidade": "preclinica",
+      "relevancia": "monitorizar",
+      "nome": {
+        "pt": "Bioimpressão 3D e órgãos cultivados a partir de células autólogas",
+        "en": "3D bioprinting and organs grown from autologous cells"
+      },
+      "mecanismo": {
+        "pt": "Construção camada a camada de tecidos vascularizados ou recelularização de matrizes descelularizadas com células do próprio doente, eliminando a necessidade de imunossupressão.",
+        "en": "Layer-by-layer construction of vascularised tissues, or recellularisation of decellularised matrices with the patient’s own cells, removing the need for immunosuppression."
+      },
+      "estado2026": {
+        "pt": "Órgãos simples (cartilagem, pele, orelha 3D — 3DBio) já em clínica; órgãos sólidos vascularizados (rim, fígado, pulmão — United Therapeutics / 3D Systems) avançam em testes pré-clínicos com melhoria da microvascularização.",
+        "en": "Simple organs (cartilage, skin, 3D ear — 3DBio) are already in clinic; vascularised solid organs (kidney, liver, lung — United Therapeutics / 3D Systems) are advancing in preclinical tests with improved microvascularisation."
+      },
+      "acesso": {
+        "pt": "Investigação e ensaios iniciais para tecidos simples.",
+        "en": "Research and early trials for simple tissues."
+      },
+      "evidencia": {
+        "pt": "Forte em tecidos avasculares / simples; órgãos sólidos completos ainda em fase pré-clínica (horizonte 2030–2035).",
+        "en": "Strong for avascular / simple tissues; complete solid organs still preclinical (horizon 2030–2035)."
+      },
+      "riscos": {
+        "pt": "Falha de perfusão microvascular, necrose central, complexidade de inervação.",
+        "en": "Microvascular perfusion failure, central necrosis, complexity of innervation."
+      },
+      "nota": {
+        "pt": "Solução de substituição corporal sem imunossupressão no horizonte de 10–15 anos.",
+        "en": "A body-replacement route without immunosuppression on a 10–15 year horizon."
+      }
+    },
+    {
+      "id": "neocortex-arpah",
+      "pilar": "regenerativa",
+      "maturidade": "fronteira",
+      "relevancia": "monitorizar",
+      "nome": {
+        "pt": "Substituição progressiva de tecido cerebral / neocórtex (Jean Hébert — ARPA-H FRONT)",
+        "en": "Progressive replacement of brain tissue / neocortex (Jean Hébert — ARPA-H FRONT)"
+      },
+      "mecanismo": {
+        "pt": "Transplante gradual de precursores celulares neocorticais jovens que se integram nos circuitos existentes, permitindo substituir tecido cerebral envelhecido sem perder memórias nem identidade.",
+        "en": "Gradual transplantation of young neocortical cell precursors that integrate into existing circuits, allowing aged brain tissue to be replaced without losing memories or identity."
+      },
+      "estado2026": {
+        "pt": "Em maio de 2026 o programa FRONT (Functional Repair of Neocortical Tissue) da ARPA-H, liderado por Jean Hébert, selecionou a equipa executora para desenvolver regeneração funcional de tecido neocortical (inicialmente para AVC e trauma).",
+        "en": "In May 2026 the ARPA-H FRONT programme (Functional Repair of Neocortical Tissue), led by Jean Hébert, selected the performer team to develop functional neocortical tissue regeneration (initially for stroke and trauma)."
+      },
+      "acesso": {
+        "pt": "Investigação governamental (ARPA-H, orçamento multimilionário).",
+        "en": "Government research (ARPA-H, multi-million budget)."
+      },
+      "evidencia": {
+        "pt": "Integração sináptica de tecido fetal / iPSC demonstrada em roedores; tradução humana em fase de engenharia pré-clínica.",
+        "en": "Synaptic integration of fetal / iPSC tissue demonstrated in rodents; human translation still in preclinical engineering."
+      },
+      "riscos": {
+        "pt": "Neurocirurgia invasiva, epileptogénese, preservação incerta de engramas de memória complexos em substituições extensas.",
+        "en": "Invasive neurosurgery, epileptogenesis, uncertain preservation of complex memory engrams in extensive replacements."
+      },
+      "nota": {
+        "pt": "Peça-chave teórica da longevidade biológica extrema: se todos os órgãos podem ser substituídos, o cérebro é a fronteira final.",
+        "en": "A theoretical key piece of extreme biological longevity: if every organ can be replaced, the brain is the final frontier."
+      }
+    },
+    {
+      "id": "hbot-efrati",
+      "pilar": "mitocondrias",
+      "maturidade": "hoje",
+      "relevancia": "alta",
+      "nome": {
+        "pt": "Oxigenoterapia hiperbárica (HBOT — protocolo Aviv / Efrati)",
+        "en": "Hyperbaric oxygen therapy (HBOT — Aviv / Efrati protocol)"
+      },
+      "mecanismo": {
+        "pt": "Flutuações hiperóxicas-hipóxicas (paradoxo hiperóxico-hipóxico a 2,0 ATA, 100% O2 com pausas de ar) em 60 sessões, induzindo HIF-1alfa, angiogénese cerebral, mobilização de células estaminais e extensão de telómeros linfocitários.",
+        "en": "Hyperoxic-hypoxic fluctuations (the hyperoxic-hypoxic paradox at 2.0 ATA, 100% O2 with air breaks) over 60 sessions, inducing HIF-1alpha, cerebral angiogenesis, stem-cell mobilisation and lymphocyte telomere extension."
+      },
+      "estado2026": {
+        "pt": "Protocolo de 60 sessões publicado por Efrati (Aging 2020: +20% de comprimento telomérico em células T e −37% de células T senescentes; melhoria de perfusão cerebral e cognição) replicado em clínicas Aviv (EUA, Dubai) e câmaras médicas na Europa (incluindo Portugal e Espanha).",
+        "en": "The 60-session protocol published by Efrati (Aging 2020: +20% telomere length in T cells and −37% senescent T cells; improved cerebral perfusion and cognition) is replicated in Aviv clinics (USA, Dubai) and medical chambers in Europe (including Portugal and Spain)."
+      },
+      "acesso": {
+        "pt": "Disponível em Portugal / Europa (câmaras médicas 2,0 ATA). Cerca de 3 500–6 000 EUR em centros europeus por 40–60 sessões (Aviv Clinics: cerca de 40 000 USD o pacote completo).",
+        "en": "Available in Portugal / Europe (2.0 ATA medical chambers). About EUR 3,500–6,000 at European centres for 40–60 sessions (Aviv Clinics: about USD 40,000 for the full package)."
+      },
+      "evidencia": {
+        "pt": "Moderada a boa em humanos (RCTs em função cognitiva, perfusão cerebral e biomarcadores de senescência linfocitária).",
+        "en": "Moderate to good in humans (RCTs in cognitive function, cerebral perfusion and lymphocyte-senescence biomarkers)."
+      },
+      "riscos": {
+        "pt": "Barotrauma do ouvido médio, miopia transitória reversível, toxicidade pulmonar / SNC por oxigénio (rara a 2,0 ATA com pausas), contraindicação em pneumotórax.",
+        "en": "Middle-ear barotrauma, reversible transient myopia, pulmonary / CNS oxygen toxicity (rare at 2.0 ATA with air breaks), contraindicated in pneumothorax."
+      },
+      "nota": {
+        "pt": "Acessível em Portugal / Europa: excelente candidato prático para 2027, sem conflito direto com a TA baixa ou a homocisteína. Exige câmara médica rígida (2,0 ATA), não câmaras suaves (1,3 ATA).",
+        "en": "Accessible in Portugal / Europe: an excellent practical candidate for 2027, with no direct conflict with low BP or homocysteine. Requires a rigid medical chamber (2.0 ATA), not mild chambers (1.3 ATA)."
+      }
+    },
+    {
+      "id": "ss31-elamipretide",
+      "pilar": "mitocondrias",
+      "maturidade": "hoje",
+      "relevancia": "alta",
+      "nome": {
+        "pt": "Elamipretide (SS-31 / Forzinity) — estabilizador de cardiolipina",
+        "en": "Elamipretide (SS-31 / Forzinity) — cardiolipin stabiliser"
+      },
+      "mecanismo": {
+        "pt": "Tetrapeptídeo dirigido à membrana mitocondrial interna que se liga à cardiolipina, estabilizando a cadeia transportadora de eletrões, aumentando a síntese de ATP e reduzindo ROS.",
+        "en": "A tetrapeptide targeted to the inner mitochondrial membrane that binds cardiolipin, stabilising the electron-transport chain, increasing ATP synthesis and reducing ROS."
+      },
+      "estado2026": {
+        "pt": "Marco regulatório: a 19 de setembro de 2025 a FDA concedeu aprovação acelerada ao Forzinity (elamipretide) para a síndrome de Barth — o primeiro fármaco mitocondrial desta classe aprovado pela FDA. Estudos em curso para degeneração macular seca e insuficiência cardíaca.",
+        "en": "Regulatory milestone: on 19 September 2025 the FDA granted accelerated approval to Forzinity (elamipretide) for Barth syndrome — the first mitochondrial drug of this class approved by the FDA. Studies are under way for dry macular degeneration and heart failure."
+      },
+      "acesso": {
+        "pt": "Prescrição especializada nos EUA (preço elevado de doença rara); disponível off-label / compounding em clínicas selecionadas.",
+        "en": "Specialist prescription in the USA (high rare-disease price); available off-label / as compounding in selected clinics."
+      },
+      "evidencia": {
+        "pt": "Forte em disfunção mitocondrial (aprovado pela FDA na síndrome de Barth); evidência humana preliminar em músculo / coração envelhecido.",
+        "en": "Strong in mitochondrial dysfunction (FDA-approved in Barth syndrome); preliminary human evidence in aged muscle / heart."
+      },
+      "riscos": {
+        "pt": "Reações no local da injeção subcutânea, custo elevado na formulação aprovada.",
+        "en": "Subcutaneous injection-site reactions, high cost of the approved formulation."
+      },
+      "nota": {
+        "pt": "A aprovação FDA de setembro de 2025 elevou o SS-31 de peptídeo experimental a terapia mitocondrial clinicamente validada. Muito relevante para bioenergética e proteção ocular / cardíaca.",
+        "en": "The September 2025 FDA approval moved SS-31 from an experimental peptide to a clinically validated mitochondrial therapy. Highly relevant for bioenergetics and ocular / cardiac protection."
+      }
+    },
+    {
+      "id": "transplante-mitocondrial",
+      "pilar": "mitocondrias",
+      "maturidade": "ensaios",
+      "relevancia": "monitorizar",
+      "nome": {
+        "pt": "Transplante mitocondrial (Minovia MNV-201 / Cellvie)",
+        "en": "Mitochondrial transplantation (Minovia MNV-201 / Cellvie)"
+      },
+      "mecanismo": {
+        "pt": "Infusão de mitocôndrias saudáveis isoladas (ou células CD34+ enriquecidas com mitocôndrias maternas / dadoras — MNV-201) para restaurar a bioenergética de células com mtDNA mutado.",
+        "en": "Infusion of isolated healthy mitochondria (or CD34+ cells enriched with maternal / donor mitochondria — MNV-201) to restore bioenergetics in cells with mutated mtDNA."
+      },
+      "estado2026": {
+        "pt": "A Minovia Therapeutics recruta ativamente em fase 1/2 (NCT06465160) com MNV-201 em síndromes mielodisplásicas de baixo risco e tem IND aprovado pela FDA para fase 2 em doença mitocondrial pediátrica; a Cellvie desenvolve transplante mitocondrial para isquemia-reperfusão.",
+        "en": "Minovia Therapeutics is actively recruiting in phase 1/2 (NCT06465160) with MNV-201 in low-risk myelodysplastic syndromes and has an FDA-approved IND for phase 2 in paediatric mitochondrial disease; Cellvie is developing mitochondrial transplantation for ischaemia-reperfusion."
+      },
+      "acesso": {
+        "pt": "Apenas em ensaios clínicos (Israel, EUA, Europa).",
+        "en": "Clinical trials only (Israel, USA, Europe)."
+      },
+      "evidencia": {
+        "pt": "Segurança e sinais de melhoria hematológica / funcional em doenças mitocondriais raras; sem dados em envelhecimento saudável.",
+        "en": "Safety and signs of haematological / functional improvement in rare mitochondrial diseases; no data in healthy ageing."
+      },
+      "riscos": {
+        "pt": "Resposta imunitária a mitocôndrias alogénicas (DAMPs mitocondriais), estabilidade durante a entrega sistémica.",
+        "en": "Immune response to allogeneic mitochondria (mitochondrial DAMPs), stability during systemic delivery."
+      },
+      "nota": {
+        "pt": "Abordagem direta para reverter mutações do mtDNA — um dos hallmarks do envelhecimento difíceis de corrigir por fármacos.",
+        "en": "A direct approach to reversing mtDNA mutations — one of the ageing hallmarks that is hard to correct with drugs."
+      }
+    },
+    {
+      "id": "ihht",
+      "pilar": "mitocondrias",
+      "maturidade": "hoje",
+      "relevancia": "cautela",
+      "nome": {
+        "pt": "IHHT (treino intermitente hipóxia-hiperóxia)",
+        "en": "IHHT (intermittent hypoxia-hyperoxia training)"
+      },
+      "mecanismo": {
+        "pt": "Ciclos controlados de ar hipóxico (9–14% O2) alternados com hiperóxia (30–36% O2) em repouso, para estimular mitofagia de mitocôndrias disfuncionais e biogénese mitocondrial (PGC-1alfa).",
+        "en": "Controlled cycles of hypoxic air (9–14% O2) alternating with hyperoxia (30–36% O2) at rest, to stimulate mitophagy of dysfunctional mitochondria and mitochondrial biogenesis (PGC-1alpha)."
+      },
+      "estado2026": {
+        "pt": "Dispositivos certificados (Cellgym, Mitovit) comuns em clínicas de longevidade na Alemanha, Suíça e Espanha; ensaios pequenos mostram melhoria da capacidade aeróbia, perfil metabólico e função cognitiva em idosos.",
+        "en": "Certified devices (Cellgym, Mitovit) are common in longevity clinics in Germany, Switzerland and Spain; small trials show improved aerobic capacity, metabolic profile and cognitive function in older adults."
+      },
+      "acesso": {
+        "pt": "Clínicas europeias (cerca de 80–150 EUR/sessão; ciclos de 10–15 sessões) ou equipamento próprio (cerca de 15 000–25 000 EUR).",
+        "en": "European clinics (about EUR 80–150 per session; cycles of 10–15 sessions) or own equipment (about EUR 15,000–25,000)."
+      },
+      "evidencia": {
+        "pt": "Moderada em capacidade funcional e cardiometabolismo em pequenos RCTs europeus.",
+        "en": "Moderate for functional capacity and cardiometabolism in small European RCTs."
+      },
+      "riscos": {
+        "pt": "Hipotensão, tonturas, síncope ou cefaleias em pessoas com tensão arterial basal baixa; arritmias se a hipóxia for mal titulada.",
+        "en": "Hypotension, dizziness, syncope or headache in people with low baseline blood pressure; arrhythmias if hypoxia is poorly titrated."
+      },
+      "nota": {
+        "pt": "Alerta de segurança: o Sérgio F tem TA baixa (cerca de 100/58 mmHg sob 4 fármacos hipotensores: telmisartan, tadalafil, dapagliflozina, retatrutida). A hipóxia pode agravar tonturas / pré-síncope; só considerar sob supervisão estrita e titulação suave.",
+        "en": "Safety alert: Sérgio F has low BP (about 100/58 mmHg on 4 blood-pressure medicines: telmisartan, tadalafil, dapagliflozin, retatrutide). Hypoxia can worsen dizziness / pre-syncope; consider only under strict supervision and gentle titration."
+      }
+    },
+    {
+      "id": "pbm-nir",
+      "pilar": "mitocondrias",
+      "maturidade": "hoje",
+      "relevancia": "alta",
+      "nome": {
+        "pt": "Fotobiomodulação (PBM / NIR 660–1070 nm e transcraniana)",
+        "en": "Photobiomodulation (PBM / NIR 660–1070 nm and transcranial)"
+      },
+      "mecanismo": {
+        "pt": "Absorção de fotões vermelhos e infravermelhos próximos pela citocromo c oxidase (complexo IV mitocondrial), dissociando óxido nítrico inibitório e aumentando ATP e sinalização neuroprotetora.",
+        "en": "Absorption of red and near-infrared photons by cytochrome c oxidase (mitochondrial complex IV), dissociating inhibitory nitric oxide and increasing ATP and neuroprotective signalling."
+      },
+      "estado2026": {
+        "pt": "Amplamente disponível em painéis de corpo inteiro, capacetes transcranianos (Vielight 810 / 1070 nm) e protocolos oftalmológicos de 670 nm (Glen Jeffery, UCL — melhoria da função mitocondrial retiniana em adultos).",
+        "en": "Widely available as full-body panels, transcranial helmets (Vielight 810 / 1070 nm) and 670 nm ophthalmic protocols (Glen Jeffery, UCL — improved retinal mitochondrial function in adults)."
+      },
+      "acesso": {
+        "pt": "Uso domiciliário em Portugal. Cerca de 300–3 500 EUR (compra única de dispositivo).",
+        "en": "Home use in Portugal. About EUR 300–3,500 (one-off device purchase)."
+      },
+      "evidencia": {
+        "pt": "Boa para saúde da retina (670 nm matinal), recuperação muscular e pele; moderada / promissora em PBM transcraniana para cognição.",
+        "en": "Good for retinal health (morning 670 nm), muscle recovery and skin; moderate / promising for transcranial PBM and cognition."
+      },
+      "riscos": {
+        "pt": "Segurança excelente quando se usam doses não térmicas; proteção ocular necessária para lasers de alta potência (não para LEDs 670 nm de baixa intensidade estudados para a retina).",
+        "en": "Excellent safety at non-thermal doses; eye protection needed for high-power lasers (not for the low-intensity 670 nm LEDs studied for the retina)."
+      },
+      "nota": {
+        "pt": "Baixo risco e acessível hoje; a exposição matinal controlada a 670 nm tem interesse especial para bioenergética retiniana (contexto de glaucoma p85, a confirmar com oftalmologista).",
+        "en": "Low risk and available today; controlled morning 670 nm exposure is of special interest for retinal bioenergetics (glaucoma p85 context, to confirm with an ophthalmologist)."
+      }
+    },
+    {
+      "id": "nad-iv-sc",
+      "pilar": "mitocondrias",
+      "maturidade": "hoje",
+      "relevancia": "cautela",
+      "nome": {
+        "pt": "NAD+ intravenoso / subcutâneo e precursores em dose alta (NR, NMN, nicotinamida)",
+        "en": "Intravenous / subcutaneous NAD+ and high-dose precursors (NR, NMN, nicotinamide)"
+      },
+      "mecanismo": {
+        "pt": "Reposição do pool intracelular de NAD+ para suportar sirtuínas (SIRT1–7), reparação de ADN (PARPs) e fosforilação oxidativa.",
+        "en": "Repletion of the intracellular NAD+ pool to support sirtuins (SIRT1–7), DNA repair (PARPs) and oxidative phosphorylation."
+      },
+      "estado2026": {
+        "pt": "NAD+ IV / SC ubíquo em clínicas de longevidade; NR e NMN sob revisão regulatória contínua nos EUA / UE. Estudos humanos de 2025–2026 confirmam aumento de NAD+ sanguíneo, mas os benefícios de longevidade são modestos e o excesso de nicotinamida consome grupos metilo (via NNMT).",
+        "en": "IV / SC NAD+ is ubiquitous in longevity clinics; NR and NMN remain under ongoing regulatory review in the USA / EU. Human studies from 2025–2026 confirm a rise in blood NAD+, but longevity benefits are modest and excess nicotinamide consumes methyl groups (via NNMT)."
+      },
+      "acesso": {
+        "pt": "Clínicas (cerca de 250–600 EUR/infusão IV) ou suplementos (cerca de 40–100 EUR/mês).",
+        "en": "Clinics (about EUR 250–600 per IV infusion) or supplements (about EUR 40–100/month)."
+      },
+      "evidencia": {
+        "pt": "Elevação fiável de NAD+ em humanos; efeitos clínicos modestos em sensibilidade à insulina e inflamação.",
+        "en": "Reliable rise in NAD+ in humans; modest clinical effects on insulin sensitivity and inflammation."
+      },
+      "riscos": {
+        "pt": "Depleção de grupos metilo (elevação de homocisteína), náuseas / cãibras em perfusão IV rápida, potencial suporte metabólico a células tumorais existentes.",
+        "en": "Methyl-group depletion (homocysteine rise), nausea / cramps with rapid IV infusion, possible metabolic support of existing tumour cells."
+      },
+      "nota": {
+        "pt": "Alerta crítico: homocisteína a 18,4 µmol/L (agosto de 2026) + MTHFR heterozigoto composto + ALT 67,9. Evitar precursores de NAD+ em dose alta (por exemplo nicotinamida 3 g/dia) e infusões pesadas de NAD+ até normalizar a homocisteína.",
+        "en": "Critical alert: homocysteine 18.4 µmol/L (August 2026) + compound heterozygous MTHFR + ALT 67.9. Avoid high-dose NAD+ precursors (for example nicotinamide 3 g/day) and heavy NAD+ infusions until homocysteine normalises."
+      }
+    },
+    {
+      "id": "fus-bbb",
+      "pilar": "neuro",
+      "maturidade": "ensaios",
+      "relevancia": "monitorizar",
+      "nome": {
+        "pt": "Ultrassons focados de baixa intensidade (FUS — abertura da BHE e limpeza cerebral)",
+        "en": "Low-intensity focused ultrasound (FUS — BBB opening and brain clearance)"
+      },
+      "mecanismo": {
+        "pt": "Ultrassons focados guiados por RMN (com microbolhas) abrem temporária e reversivelmente a barreira hematoencefálica (BHE) para entregar fármacos ou estimular a depuração glinfática de beta-amiloide / tau.",
+        "en": "MRI-guided focused ultrasound (with microbubbles) temporarily and reversibly opens the blood-brain barrier (BBB) to deliver drugs or stimulate glymphatic clearance of beta-amyloid / tau."
+      },
+      "estado2026": {
+        "pt": "Ensaios clínicos avançados (Insightec Exablate Neuro, Carthera SonoCloud) demonstram aceleração acentuada da limpeza de placas amiloides quando combinados com anticorpos anti-amiloide; estudos de neuromodulação não invasiva (LIFU) em expansão.",
+        "en": "Advanced clinical trials (Insightec Exablate Neuro, Carthera SonoCloud) show marked acceleration of amyloid-plaque clearance when combined with anti-amyloid antibodies; non-invasive neuromodulation studies (LIFU) are expanding."
+      },
+      "acesso": {
+        "pt": "Apenas em ensaios clínicos e centros hospitalares de referência (EUA, Europa).",
+        "en": "Only in clinical trials and reference hospital centres (USA, Europe)."
+      },
+      "evidencia": {
+        "pt": "Forte em humanos para abertura segura e reversível da BHE e depuração amiloide (NEJM 2024 e seguimentos 2025–2026).",
+        "en": "Strong in humans for safe, reversible BBB opening and amyloid clearance (NEJM 2024 and 2025–2026 follow-ups)."
+      },
+      "riscos": {
+        "pt": "Micro-hemorragias cerebrais raras, edema focal transitório.",
+        "en": "Rare cerebral microhaemorrhages, transient focal oedema."
+      },
+      "nota": {
+        "pt": "Tecnologia habilitadora crítica para permitir, no futuro, a entrega cerebral de terapias génicas e reprogramação.",
+        "en": "A critical enabling technology that may later allow brain delivery of gene therapies and reprogramming."
+      }
+    },
+    {
+      "id": "genus-40hz",
+      "pilar": "neuro",
+      "maturidade": "ensaios",
+      "relevancia": "media",
+      "nome": {
+        "pt": "Estimulação sensorial 40 Hz (GENUS — Cognito Therapeutics)",
+        "en": "40 Hz sensory stimulation (GENUS — Cognito Therapeutics)"
+      },
+      "mecanismo": {
+        "pt": "Estímulos audiovisuais sincronizados a 40 Hz induzem oscilações gama, ativam interneurónios VIP, promovem limpeza glinfática e reduzem neuroinflamação e atrofia cortical.",
+        "en": "Audiovisual stimuli synchronised at 40 Hz induce gamma oscillations, activate VIP interneurons, promote glymphatic clearance and reduce neuroinflammation and cortical atrophy."
+      },
+      "estado2026": {
+        "pt": "Estudos de extensão de longo prazo (MIT / Cognito Therapeutics — ensaio pivotal HOPE, fase 3) mostram segurança excelente e preservação de volume cerebral e função cognitiva em Alzheimer ligeiro a moderado.",
+        "en": "Long-term extension studies (MIT / Cognito Therapeutics — pivotal HOPE phase 3 trial) show excellent safety and preservation of brain volume and cognitive function in mild-to-moderate Alzheimer’s disease."
+      },
+      "acesso": {
+        "pt": "Dispositivo médico em revisão / ensaio (Cognito); sistemas de consumo de luz / som 40 Hz já acessíveis (cerca de 200–600 EUR).",
+        "en": "Medical device under review / in trial (Cognito); consumer 40 Hz light / sound systems already available (about EUR 200–600)."
+      },
+      "evidencia": {
+        "pt": "Moderada a boa em humanos (redução de atrofia cerebral em fase 2; fase 3 em curso).",
+        "en": "Moderate to good in humans (reduced brain atrophy in phase 2; phase 3 under way)."
+      },
+      "riscos": {
+        "pt": "Risco muito baixo; contraindicado em epilepsia fotossensível.",
+        "en": "Very low risk; contraindicated in photosensitive epilepsy."
+      },
+      "nota": {
+        "pt": "Intervenção neuroprotetora não invasiva, de baixo custo e sem interações farmacológicas.",
+        "en": "A non-invasive, low-cost neuroprotective intervention with no drug interactions."
+      }
+    },
+    {
+      "id": "neurotroficos",
+      "pilar": "neuro",
+      "maturidade": "clinicas",
+      "relevancia": "monitorizar",
+      "nome": {
+        "pt": "Neurotróficos e neurogénicos (Cerebrolysin, Dihexa, NSI-189, TMS / tDCS)",
+        "en": "Neurotrophic and neurogenic agents (Cerebrolysin, Dihexa, NSI-189, TMS / tDCS)"
+      },
+      "mecanismo": {
+        "pt": "Cerebrolysin (mistura peptídica porcina mimética de BDNF / NGF / GDNF); TMS / tDCS (modulação eletromagnética cortical); Dihexa (agonista HGF / c-Met); NSI-189 (neurogénese hipocampal).",
+        "en": "Cerebrolysin (porcine peptide mix mimicking BDNF / NGF / GDNF); TMS / tDCS (cortical electromagnetic modulation); Dihexa (HGF / c-Met agonist); NSI-189 (hippocampal neurogenesis)."
+      },
+      "estado2026": {
+        "pt": "Cerebrolysin aprovado na Áustria, Alemanha e vários países da UE para AVC / demência (uso IV / IM); rTMS aprovada FDA / EMA para depressão e estudada em cognição; Dihexa e NSI-189 permanecem experimentais / mercado de investigação.",
+        "en": "Cerebrolysin is approved in Austria, Germany and several EU countries for stroke / dementia (IV / IM use); rTMS is FDA / EMA approved for depression and studied in cognition; Dihexa and NSI-189 remain experimental / research-market products."
+      },
+      "acesso": {
+        "pt": "Cerebrolysin: cerca de 150–400 EUR/ciclo (Europa). rTMS: cerca de 1 500–3 000 EUR/ciclo.",
+        "en": "Cerebrolysin: about EUR 150–400 per cycle (Europe). rTMS: about EUR 1,500–3,000 per cycle."
+      },
+      "evidencia": {
+        "pt": "Moderada para Cerebrolysin em recuperação pós-AVC e rTMS em neuroplasticidade; pré-clínica / limitada para Dihexa e NSI-189.",
+        "en": "Moderate for Cerebrolysin in post-stroke recovery and rTMS in neuroplasticity; preclinical / limited for Dihexa and NSI-189."
+      },
+      "riscos": {
+        "pt": "Dihexa: risco teórico oncogénico (via c-Met / HGF) — evitar. Cerebrolysin: alergias raras, agitação. rTMS: cefaleia, risco mínimo de convulsão.",
+        "en": "Dihexa: theoretical cancer risk (c-Met / HGF pathway) — avoid. Cerebrolysin: rare allergy, agitation. rTMS: headache, minimal seizure risk."
+      },
+      "nota": {
+        "pt": "Evitar compostos de investigação sem toxicologia humana como Dihexa; rTMS / tDCS são opções seguras se houver indicação cognitiva.",
+        "en": "Avoid research compounds without human toxicology such as Dihexa; rTMS / tDCS are safe options if there is a cognitive indication."
+      }
+    },
+    {
+      "id": "biostase-crionica",
+      "pilar": "neuro",
+      "maturidade": "hoje",
+      "relevancia": "alta",
+      "nome": {
+        "pt": "Biostase / criopreservação humana e preservação por aldeído (Tomorrow Bio, Alcor, Nectome)",
+        "en": "Biostasis / human cryopreservation and aldehyde preservation (Tomorrow Bio, Alcor, Nectome)"
+      },
+      "mecanismo": {
+        "pt": "Vitrificação cerebral ou de corpo inteiro a −196 °C com crioprotetores após morte legal, para preservar a estrutura sináptica (conectoma) até que tecnologias futuras permitam reparação e reanimação; ou preservação química estabilizada por aldeído (ASC).",
+        "en": "Brain or whole-body vitrification at −196 °C with cryoprotectants after legal death, to preserve synaptic structure (the connectome) until future technologies allow repair and revival; or aldehyde-stabilised chemical preservation (ASC)."
+      },
+      "estado2026": {
+        "pt": "Serviço operacional imediato na Europa: Tomorrow Bio (sede na Alemanha / Suíça, armazenamento na EBF na Suíça) com equipas de standby 24/7 na Europa; Alcor e Cryonics Institute nos EUA. A Nectome foca investigação de preservação do conectoma.",
+        "en": "Immediately operational service in Europe: Tomorrow Bio (based in Germany / Switzerland, storage at EBF in Switzerland) with 24/7 standby teams in Europe; Alcor and the Cryonics Institute in the USA. Nectome focuses on connectome-preservation research."
+      },
+      "acesso": {
+        "pt": "Tomorrow Bio (Europa): cerca de 200 000 EUR corpo inteiro (cerca de 75 000 EUR só cérebro), normalmente financiado via seguro de vida (cerca de 50–150 EUR/mês + quota de membro). Alcor: 220 000 USD corpo inteiro.",
+        "en": "Tomorrow Bio (Europe): about EUR 200,000 whole body (about EUR 75,000 brain only), usually funded via life insurance (about EUR 50–150/month + membership fee). Alcor: USD 220,000 whole body."
+      },
+      "evidencia": {
+        "pt": "Vitrificação sem cristais de gelo demonstrada em cérebros de mamíferos (por exemplo rim de coelho reanimado; preservação ultraestrutural sináptica em ASC); a reanimação humana permanece totalmente especulativa.",
+        "en": "Ice-crystal-free vitrification demonstrated in mammalian brains (for example a revived rabbit kidney; synaptic ultrastructural preservation with ASC); human revival remains entirely speculative."
+      },
+      "riscos": {
+        "pt": "Incerteza total de reversibilidade futura, toxicidade de crioprotetores, isquemia se a equipa de standby atrasar, risco institucional de longo prazo.",
+        "en": "Complete uncertainty about future reversibility, cryoprotectant toxicity, ischaemia if the standby team is delayed, long-term institutional risk."
+      },
+      "nota": {
+        "pt": "«Plano B» racional já contratável hoje a partir de Portugal (via Tomorrow Bio na Europa), financiado por seguro de vida, caso a velocidade de escape da longevidade não chegue a tempo.",
+        "en": "A rational “plan B” already contractable today from Portugal (via Tomorrow Bio in Europe), funded by life insurance, if longevity-escape velocity does not arrive in time."
+      }
+    },
+    {
+      "id": "bci-neuralink",
+      "pilar": "neuro",
+      "maturidade": "ensaios",
+      "relevancia": "monitorizar",
+      "nome": {
+        "pt": "Interfaces cérebro-computador implantáveis (Neuralink, Synchron, Paradromics)",
+        "en": "Implantable brain-computer interfaces (Neuralink, Synchron, Paradromics)"
+      },
+      "mecanismo": {
+        "pt": "Elétrodos intracorticais de alta densidade (Neuralink N1, Paradromics Connexus) ou endovasculares (Synchron Stentrode) para leitura / escrita neural direta de alta largura de banda.",
+        "en": "High-density intracortical electrodes (Neuralink N1, Paradromics Connexus) or endovascular electrodes (Synchron Stentrode) for high-bandwidth direct neural read / write."
+      },
+      "estado2026": {
+        "pt": "Aceleração clínica em 2026: Neuralink com múltiplos participantes humanos no estudo PRIME e expansão internacional; Synchron com ensaios COMMAND concluídos e preparação pivotal; a Paradromics recebeu IDE da FDA (Connect-One, NCT07357428) e a 17 de dezembro de 2026 a FDA alargou os critérios de elegibilidade.",
+        "en": "Clinical acceleration in 2026: Neuralink with multiple human participants in the PRIME study and international expansion; Synchron with COMMAND trials completed and pivotal preparation; Paradromics received an FDA IDE (Connect-One, NCT07357428) and on 17 December 2026 the FDA widened eligibility criteria."
+      },
+      "acesso": {
+        "pt": "Apenas em ensaios clínicos para paralisia grave / ELA.",
+        "en": "Clinical trials only for severe paralysis / ALS."
+      },
+      "evidencia": {
+        "pt": "Comunicação e controlo de cursor de alta velocidade demonstrados em humanos; aumento cognitivo ou backup de memória ainda inexistentes.",
+        "en": "High-speed communication and cursor control demonstrated in humans; cognitive enhancement or memory backup do not yet exist."
+      },
+      "riscos": {
+        "pt": "Neurocirurgia invasiva, retração de elétrodos, gliose / cicatrização tecidular, infeção, cibersegurança.",
+        "en": "Invasive neurosurgery, electrode retraction, gliosis / tissue scarring, infection, cybersecurity."
+      },
+      "nota": {
+        "pt": "Ponte tecnológica de longo prazo para amplificação cognitiva e eventual continuidade digital da mente.",
+        "en": "A long-term technology bridge towards cognitive amplification and eventual digital continuity of mind."
+      }
+    },
+    {
+      "id": "nanomedicina-wbe",
+      "pilar": "neuro",
+      "maturidade": "fronteira",
+      "relevancia": "monitorizar",
+      "nome": {
+        "pt": "Nanomedicina de reparação celular e emulação cerebral total (WBE)",
+        "en": "Cellular-repair nanomedicine and whole-brain emulation (WBE)"
+      },
+      "mecanismo": {
+        "pt": "Nanorrobôs médicos programáveis (reparação de ADN, remoção de placas ateroscleróticas e lipofuscina) e digitalização / emulação funcional do conectoma humano completo (Whole Brain Emulation).",
+        "en": "Programmable medical nanorobots (DNA repair, removal of atherosclerotic plaques and lipofuscin) and digitisation / functional emulation of the complete human connectome (Whole Brain Emulation)."
+      },
+      "estado2026": {
+        "pt": "A nanomedicina ativa hoje limita-se a nanopartículas inteligentes (LNPs, origami de ADN para entrega de fármacos); a nanorrobótica autónoma de reparação celular continua teórica. Em conectómica, após o conectoma completo de Drosophila (2024), projetos 2025–2026 avançam para o mapeamento de volumes milimétricos de córtex de ratinho.",
+        "en": "Active nanomedicine today is limited to smart nanoparticles (LNPs, DNA origami for drug delivery); autonomous cellular-repair nanorobotics remains theoretical. In connectomics, after the complete Drosophila connectome (2024), 2025–2026 projects are moving towards mapping millimetre-scale volumes of mouse cortex."
+      },
+      "acesso": {
+        "pt": "Investigação académica fundamental (horizonte superior a 20–40 anos).",
+        "en": "Fundamental academic research (horizon beyond 20–40 years)."
+      },
+      "evidencia": {
+        "pt": "Conceito físico viável em teoria; sem demonstração prática em mamíferos.",
+        "en": "A physically viable concept in theory; no practical demonstration in mammals."
+      },
+      "riscos": {
+        "pt": "Complexidade biológica subestimada, questão filosófica da continuidade da consciência na emulação (cópia versus continuação).",
+        "en": "Underestimated biological complexity, the philosophical question of continuity of consciousness in emulation (copy versus continuation)."
+      },
+      "nota": {
+        "pt": "Horizonte último de longevidade pós-biológica; depende de sobreviver com saúde nas próximas décadas com terapias biológicas.",
+        "en": "The furthest horizon of post-biological longevity; it depends on remaining healthy over the coming decades with biological therapies."
+      }
+    },
+    {
+      "id": "epitalon-pinealon",
+      "pilar": "peptideos",
+      "maturidade": "clinicas",
+      "relevancia": "monitorizar",
+      "nome": {
+        "pt": "Bioreguladores peptídicos russos (Epitalon, Thymalin, Pinealon)",
+        "en": "Russian peptide bioregulators (Epitalon, Thymalin, Pinealon)"
+      },
+      "mecanismo": {
+        "pt": "Tetrapeptídeos / tripeptídeos curtos (Khavinson) propostos para modular a expressão génica epigenética, ritmos circadianos / melatonina (Epitalon), telomerase e imunidade tímica (Thymalin).",
+        "en": "Short tetrapeptides / tripeptides (Khavinson) proposed to modulate epigenetic gene expression, circadian rhythms / melatonin (Epitalon), telomerase and thymic immunity (Thymalin)."
+      },
+      "estado2026": {
+        "pt": "Amplamente usados em biohacking e clínicas privadas em ciclos semestrais; em dezembro de 2026 continua a faltar replicação independente por RCTs ocidentais modernos (a maioria dos dados vem do grupo de São Petersburgo).",
+        "en": "Widely used in biohacking and private clinics in twice-yearly cycles; as of December 2026 independent replication by modern Western RCTs is still lacking (most data come from the Saint Petersburg group)."
+      },
+      "acesso": {
+        "pt": "Mercado de investigação / clínicas privadas. Cerca de 50–150 EUR por ciclo de 10–20 dias.",
+        "en": "Research market / private clinics. About EUR 50–150 per 10–20 day cycle."
+      },
+      "evidencia": {
+        "pt": "Baixa segundo padrões ocidentais (estudos russos observacionais antigos com relatos de redução de mortalidade em idosos, mas sem replicação independente robusta).",
+        "en": "Low by Western standards (older Russian observational studies reporting reduced mortality in older adults, but without robust independent replication)."
+      },
+      "riscos": {
+        "pt": "Pureza e endotoxinas em fornecedores não farmacêuticos (mercado cinzento), falta de farmacocinética humana rigorosa.",
+        "en": "Purity and endotoxins from non-pharmaceutical suppliers (grey market), lack of rigorous human pharmacokinetics."
+      },
+      "nota": {
+        "pt": "Se algum dia for testado, exigir certificação analítica independente (Janoshik / HPLC) e não substituir terapias com evidência sólida.",
+        "en": "If ever tested, require independent analytical certification (Janoshik / HPLC) and do not replace therapies with solid evidence."
+      }
+    },
+    {
+      "id": "foxo4-dri",
+      "pilar": "peptideos",
+      "maturidade": "preclinica",
+      "relevancia": "cautela",
+      "nome": {
+        "pt": "FoxO4-DRI (peptídeo senolítico de interferência p53-FOXO4)",
+        "en": "FoxO4-DRI (senolytic peptide interfering with p53-FOXO4)"
+      },
+      "mecanismo": {
+        "pt": "Peptídeo D-retro-inverso que bloqueia a interação FOXO4-p53 em células senescentes, libertando p53 para o citosol e desencadeando apoptose seletiva.",
+        "en": "A D-retro-inverso peptide that blocks the FOXO4-p53 interaction in senescent cells, releasing p53 into the cytosol and triggering selective apoptosis."
+      },
+      "estado2026": {
+        "pt": "Resultados notáveis em ratinhos de envelhecimento acelerado (Baar et al., Cell 2017: melhoria de pelo, função renal e aptidão física), mas sem ensaios clínicos humanos concluídos até dezembro de 2026, devido a desafios de farmacocinética e patenteabilidade.",
+        "en": "Notable results in accelerated-ageing mice (Baar et al., Cell 2017: improved fur, kidney function and fitness), but no completed human clinical trials as of December 2026, because of pharmacokinetic and patentability challenges."
+      },
+      "acesso": {
+        "pt": "Apenas mercado de investigação (não aprovado). Custo elevado (cerca de 300–800 EUR/ciclo).",
+        "en": "Research market only (not approved). High cost (about EUR 300–800 per cycle)."
+      },
+      "evidencia": {
+        "pt": "Forte em ratinhos; zero ensaios clínicos humanos.",
+        "en": "Strong in mice; zero human clinical trials."
+      },
+      "riscos": {
+        "pt": "Toxicidade desconhecida em humanos, possível apoptose em tecidos proliferativos saudáveis, risco elevado de contaminação / subdosagem no mercado cinzento.",
+        "en": "Unknown human toxicity, possible apoptosis in healthy proliferative tissues, high risk of contamination / under-dosing on the grey market."
+      },
+      "nota": {
+        "pt": "Evitar autoexperimentação humana enquanto não houver dados de segurança de fase 1.",
+        "en": "Avoid human self-experimentation until phase 1 safety data exist."
+      }
+    },
+    {
+      "id": "bpc157-tb500-kpv",
+      "pilar": "peptideos",
+      "maturidade": "clinicas",
+      "relevancia": "media",
+      "nome": {
+        "pt": "Peptídeos de reparação tecidular e barreira (BPC-157, TB-500, KPV)",
+        "en": "Tissue-repair and barrier peptides (BPC-157, TB-500, KPV)"
+      },
+      "mecanismo": {
+        "pt": "BPC-157 (angiogénese via VEGF / NO e reparação tendinosa / intestinal); TB-500 / timosina beta-4 (migração celular e actina); KPV (tripeptídeo derivado de alfa-MSH com forte ação anti-inflamatória intestinal e cutânea).",
+        "en": "BPC-157 (angiogenesis via VEGF / NO and tendon / gut repair); TB-500 / thymosin beta-4 (cell migration and actin); KPV (alpha-MSH-derived tripeptide with strong intestinal and skin anti-inflammatory action)."
+      },
+      "estado2026": {
+        "pt": "Uso massivo em medicina desportiva e longevidade; em dezembro de 2026 o HHS nos EUA sinalizou flexibilidade regulatória face a restrições anteriores de compounding para vários peptídeos (BPC-157, TB-500, KPV, MOTS-c, Epitalon), mas na UE continuam sem aprovação EMA.",
+        "en": "Massive use in sports medicine and longevity; in December 2026 the US HHS signalled regulatory flexibility versus earlier compounding restrictions for several peptides (BPC-157, TB-500, KPV, MOTS-c, Epitalon), but in the EU they remain without EMA approval."
+      },
+      "acesso": {
+        "pt": "Clínicas / farmácias de manipulação (EUA) ou mercado cinzento. Cerca de 80–200 EUR/mês.",
+        "en": "Clinics / compounding pharmacies (USA) or the grey market. About EUR 80–200/month."
+      },
+      "evidencia": {
+        "pt": "Abundante em modelos animais de cicatrização tendinosa e colite; ensaios clínicos humanos formais continuam muito escassos.",
+        "en": "Abundant in animal models of tendon healing and colitis; formal human clinical trials remain very scarce."
+      },
+      "riscos": {
+        "pt": "Risco teórico pró-angiogénico em tumores ocultos (BPC-157 / TB-500), reações locais, pureza variável fora de farmácia regulada.",
+        "en": "Theoretical pro-angiogenic risk in occult tumours (BPC-157 / TB-500), local reactions, variable purity outside a regulated pharmacy."
+      },
+      "nota": {
+        "pt": "O KPV tem interesse específico pela via anti-inflamatória intestinal / barreira (perfil CARD9 de risco homozigoto e dermatite seborreica), mas exige cautela regulatória e qualidade farmacêutica.",
+        "en": "KPV is of specific interest for the intestinal / barrier anti-inflammatory route (homozygous CARD9 risk profile and seborrhoeic dermatitis), but it requires regulatory caution and pharmaceutical quality."
+      }
+    },
+    {
+      "id": "mots-c-humanin-ghk",
+      "pilar": "peptideos",
+      "maturidade": "clinicas",
+      "relevancia": "media",
+      "nome": {
+        "pt": "Peptídeos mitocondriais e remodeladores (MOTS-c, Humanin, GHK-Cu)",
+        "en": "Mitochondrial and remodelling peptides (MOTS-c, Humanin, GHK-Cu)"
+      },
+      "mecanismo": {
+        "pt": "MOTS-c (peptídeo codificado pelo mtDNA que ativa AMPK e melhora a sensibilidade à insulina); Humanin (citoproteção anti-apoptótica e neuroproteção); GHK-Cu (tripeptídeo de cobre que modula mais de 4 000 genes para reparação de colagénio e ADN).",
+        "en": "MOTS-c (mtDNA-encoded peptide that activates AMPK and improves insulin sensitivity); Humanin (anti-apoptotic cytoprotection and neuroprotection); GHK-Cu (copper tripeptide that modulates more than 4,000 genes for collagen and DNA repair)."
+      },
+      "estado2026": {
+        "pt": "O análogo de MOTS-c (CB4211, CohBar) completou a fase 1a/1b em fígado gordo / obesidade; o GHK-Cu está amplamente validado para uso tópico dermatológico; MOTS-c e Humanin injetáveis continuam sobretudo em clínicas off-label e investigação.",
+        "en": "The MOTS-c analogue (CB4211, CohBar) completed phase 1a/1b in fatty liver / obesity; GHK-Cu is widely validated for topical dermatological use; injectable MOTS-c and Humanin remain mainly in off-label clinics and research."
+      },
+      "acesso": {
+        "pt": "GHK-Cu tópico: cerca de 30–80 EUR (disponível hoje). MOTS-c injetável: cerca de 150–300 EUR/mês em clínicas.",
+        "en": "Topical GHK-Cu: about EUR 30–80 (available today). Injectable MOTS-c: about EUR 150–300/month in clinics."
+      },
+      "evidencia": {
+        "pt": "Forte em pré-clínica (MOTS-c / Humanin) e dermatologia humana (GHK-Cu tópico); preliminar em humanos para injetáveis.",
+        "en": "Strong in preclinical work (MOTS-c / Humanin) and human dermatology (topical GHK-Cu); preliminary in humans for injectables."
+      },
+      "riscos": {
+        "pt": "GHK-Cu tópico muito seguro; MOTS-c injetável pode causar dor local ou hipoglicemia ligeira (atenção com retatrutida / dapagliflozina).",
+        "en": "Topical GHK-Cu is very safe; injectable MOTS-c may cause local pain or mild hypoglycaemia (caution with retatrutide / dapagliflozin)."
+      },
+      "nota": {
+        "pt": "O GHK-Cu tópico é seguro e acessível hoje. Com retatrutida + dapagliflozina já ativas, o MOTS-c tem benefício metabólico redundante.",
+        "en": "Topical GHK-Cu is safe and available today. With retatrutide + dapagliflozin already active, MOTS-c has redundant metabolic benefit."
+      }
+    }
+  ],
+  "analisePilares": [
+    {
+      "id": "sangue",
+      "aberto": true,
+      "titulo": {
+        "pt": "1. Sangue, plasma e fatores circulantes",
+        "en": "1. Blood, plasma and circulating factors"
+      },
+      "texto": {
+        "pt": "A diluição do plasma envelhecido demonstrou em 2025 o sinal humano mais robusto de rejuvenescimento sistémico mensurável até à data. O foco deslocou-se da transfusão de plasma jovem (desaconselhada pela FDA) para protocolos padronizados de TPE com albumina + IVIG e para proteínas purificadas (Klotho, PF4).",
+        "en": "Dilution of aged plasma showed in 2025 the most robust human signal of measurable systemic rejuvenation to date. The focus has moved from young-plasma transfusion (advised against by the FDA) to standardised TPE protocols with albumin + IVIG and to purified proteins (Klotho, PF4)."
+      },
+      "itens": [
+        {
+          "lead": {
+            "pt": "Protocolo de referência",
+            "en": "Reference protocol"
+          },
+          "titulo": {
+            "pt": "TPE quinzenal + albumina 5% + IVIG (Buck Institute / Kiprov / Circulate)",
+            "en": "Fortnightly TPE + 5% albumin + IVIG (Buck Institute / Kiprov / Circulate)"
+          },
+          "detalhe": {
+            "pt": "Redução média de 2,6 anos na idade biológica multi-ómica e reversão de assinaturas de declínio imunitário no ensaio aleatorizado publicado na Aging Cell (maio de 2025).",
+            "en": "Mean reduction of 2.6 years in multi-omic biological age and reversal of immune-decline signatures in the randomised trial published in Aging Cell (May 2025)."
+          },
+          "meta": {
+            "pt": "Disponível em clínicas especializadas (EUA / UE)",
+            "en": "Available in specialist clinics (USA / EU)"
+          },
+          "estado": {
+            "pt": "Sinal humano positivo",
+            "en": "Positive human signal"
+          },
+          "tom": "ok"
+        },
+        {
+          "lead": {
+            "pt": "Alternativa europeia",
+            "en": "European alternative"
+          },
+          "titulo": {
+            "pt": "INUSpheresis e aférese de dupla filtração (Alemanha / Suíça)",
+            "en": "INUSpheresis and double-filtration apheresis (Germany / Switzerland)"
+          },
+          "detalhe": {
+            "pt": "Remove lípidos oxidados, imunocomplexos e toxinas ambientais sem descartar o plasma completo. Menor evidência em relógios biológicos do que TPE + IVIG.",
+            "en": "Removes oxidised lipids, immune complexes and environmental toxins without discarding the whole plasma. Less biological-clock evidence than TPE + IVIG."
+          },
+          "meta": {
+            "pt": "Cerca de 2 500–3 800 EUR/sessão",
+            "en": "About EUR 2,500–3,800 per session"
+          }
+        },
+        {
+          "lead": {
+            "pt": "Vigiar 2026–2028",
+            "en": "Watch 2026–2028"
+          },
+          "titulo": {
+            "pt": "Ensaios multicêntricos de TPE + proteínas recombinantes (Klotho / PF4)",
+            "en": "Multicentre TPE trials + recombinant proteins (Klotho / PF4)"
+          },
+          "detalhe": {
+            "pt": "Avaliar a durabilidade dos ganhos de idade biológica após 6–12 meses e a entrada em clínica de frações recombinantes purificadas.",
+            "en": "Assess durability of biological-age gains after 6–12 months and clinical entry of purified recombinant fractions."
+          },
+          "meta": {
+            "pt": "Grifols / Alkahest / Circulate",
+            "en": "Grifols / Alkahest / Circulate"
+          }
+        }
+      ]
+    },
+    {
+      "id": "reprogramacao",
+      "aberto": true,
+      "titulo": {
+        "pt": "2. Reprogramação celular parcial e epigenética (OSK / OSKM)",
+        "en": "2. Partial cellular and epigenetic reprogramming (OSK / OSKM)"
+      },
+      "texto": {
+        "pt": "Outubro de 2026 inaugurou a era clínica da reprogramação epigenética humana. A estratégia vencedora nesta primeira vaga é a entrega local (olho, articulação, pele) com controlo induzível, evitando a toxicidade de reprogramação sistémica descontrolada.",
+        "en": "October 2026 opened the clinical era of human epigenetic reprogramming. The winning strategy in this first wave is local delivery (eye, joint, skin) with inducible control, avoiding the toxicity of uncontrolled systemic reprogramming."
+      },
+      "itens": [
+        {
+          "lead": {
+            "pt": "Líder clínico",
+            "en": "Clinical leader"
+          },
+          "titulo": {
+            "pt": "Life Biosciences — ER-100 (AAV2-OSK induzível por doxiciclina)",
+            "en": "Life Biosciences — ER-100 (doxycycline-inducible AAV2-OSK)"
+          },
+          "detalhe": {
+            "pt": "Fase 1 (NCT07290244) em glaucoma (OAG) e NAION. Dados interinos de outubro de 2026: escalada aprovada para a dose 2 (6×10^11 vg) e melhoria superior a 4 dB em pelo menos 28% dos pontos do campo visual em 2 doentes com glaucoma.",
+            "en": "Phase 1 (NCT07290244) in glaucoma (OAG) and NAION. Interim data from October 2026: escalation approved to dose 2 (6×10^11 vg) and improvement of more than 4 dB in at least 28% of visual-field points in 2 patients with glaucoma."
+          },
+          "meta": {
+            "pt": "Altíssima relevância para glaucoma p85",
+            "en": "Very high relevance for glaucoma p85"
+          },
+          "estado": {
+            "pt": "Marco 2026",
+            "en": "2026 milestone"
+          },
+          "tom": "ok"
+        },
+        {
+          "lead": {
+            "pt": "Capital massivo",
+            "en": "Large capital"
+          },
+          "titulo": {
+            "pt": "Altos Labs (3 mil milhões USD), NewLimit (565 milhões B+C), Turn Bio (ERA mRNA), Shift Bioscience",
+            "en": "Altos Labs (USD 3 billion), NewLimit (USD 565 million B+C), Turn Bio (ERA mRNA), Shift Bioscience"
+          },
+          "detalhe": {
+            "pt": "Foco em reprogramação hepática, imunitária e dermatológica sem c-Myc e com fatores alternativos descobertos por IA.",
+            "en": "Focus on hepatic, immune and dermatological reprogramming without c-Myc and with alternative factors discovered by AI."
+          },
+          "meta": {
+            "pt": "Pré-clínica avançada → INDs 2027–2029",
+            "en": "Advanced preclinical → INDs 2027–2029"
+          }
+        },
+        {
+          "lead": {
+            "pt": "Vigiar 2026–2028",
+            "en": "Watch 2026–2028"
+          },
+          "titulo": {
+            "pt": "Resultados completos de fase 1/2 do ER-100 e primeiros INDs de edição epigenética hepática",
+            "en": "Full ER-100 phase 1/2 results and first hepatic epigenetic-editing INDs"
+          },
+          "detalhe": {
+            "pt": "Confirmar a durabilidade dos ganhos visuais do ER-100 após suspensão da doxiciclina e acompanhar a Tune Therapeutics / NewLimit no fígado.",
+            "en": "Confirm durability of ER-100 visual gains after doxycycline withdrawal and follow Tune Therapeutics / NewLimit in the liver."
+          },
+          "meta": {
+            "pt": "Janela 2027–2028",
+            "en": "2027–2028 window"
+          }
+        }
+      ]
+    },
+    {
+      "id": "genica",
+      "aberto": false,
+      "titulo": {
+        "pt": "3. Terapias génicas e edição genética de longevidade",
+        "en": "3. Longevity gene therapies and genetic editing"
+      },
+      "texto": {
+        "pt": "A edição genética in vivo no fígado atingiu maturidade clínica real em 2026, enquanto as terapias génicas de longevidade (folistatina, Klotho, hTERT) seguem duas vias paralelas: ensaios regulados lentos e clínicas offshore em jurisdições especiais.",
+        "en": "In vivo gene editing in the liver reached real clinical maturity in 2026, while longevity gene therapies (follistatin, Klotho, hTERT) follow two parallel routes: slow regulated trials and offshore clinics in special jurisdictions."
+      },
+      "itens": [
+        {
+          "lead": {
+            "pt": "Fígado / PNPLA3",
+            "en": "Liver / PNPLA3"
+          },
+          "titulo": {
+            "pt": "AZD2693 (AstraZeneca FORTUNA, NCT05809934) e programas siRNA anti-PNPLA3",
+            "en": "AZD2693 (AstraZeneca FORTUNA, NCT05809934) and anti-PNPLA3 siRNA programmes"
+          },
+          "detalhe": {
+            "pt": "Silenciamento seletivo do mRNA de PNPLA3 em portadores do alelo de risco I148M com esteato-hepatite e fibrose.",
+            "en": "Selective silencing of PNPLA3 mRNA in carriers of the I148M risk allele with steatohepatitis and fibrosis."
+          },
+          "meta": {
+            "pt": "Relevância direta para o Sérgio F",
+            "en": "Direct relevance for Sérgio F"
+          },
+          "estado": {
+            "pt": "Fase 2b ativa",
+            "en": "Active phase 2b"
+          },
+          "tom": "ok"
+        },
+        {
+          "lead": {
+            "pt": "Cardiovascular",
+            "en": "Cardiovascular"
+          },
+          "titulo": {
+            "pt": "VERVE-102 (edição de bases PCSK9, NEJM 2026) e VERVE-201 (ANGPTL3)",
+            "en": "VERVE-102 (PCSK9 base editing, NEJM 2026) and VERVE-201 (ANGPTL3)"
+          },
+          "detalhe": {
+            "pt": "Prova humana de que uma infusão única de LNP pode desligar um gene cardiovascular no fígado de forma duradoura.",
+            "en": "Human proof that a single LNP infusion can switch off a cardiovascular gene in the liver in a durable way."
+          },
+          "meta": {
+            "pt": "Heart-2 fase 1b",
+            "en": "Heart-2 phase 1b"
+          }
+        },
+        {
+          "lead": {
+            "pt": "Turismo médico",
+            "en": "Medical tourism"
+          },
+          "titulo": {
+            "pt": "Minicircle (folistatina / Klotho em Próspera) e BioViva (patente hTERT / Klotho / FST, setembro de 2026)",
+            "en": "Minicircle (follistatin / Klotho in Próspera) and BioViva (hTERT / Klotho / FST patent, September 2026)"
+          },
+          "detalhe": {
+            "pt": "A Minicircle é finalista do XPRIZE Healthspan (1 milhão USD), mas continua fora da jurisdição FDA / EMA; faltam RCTs em dupla ocultação.",
+            "en": "Minicircle is an XPRIZE Healthspan finalist (USD 1 million), but remains outside FDA / EMA jurisdiction; double-blind RCTs are lacking."
+          },
+          "meta": {
+            "pt": "Cerca de 25 000 USD (Próspera)",
+            "en": "About USD 25,000 (Próspera)"
+          },
+          "estado": {
+            "pt": "Fora FDA / EMA",
+            "en": "Outside FDA / EMA"
+          },
+          "tom": "warn"
+        }
+      ]
+    },
+    {
+      "id": "senoliticos",
+      "aberto": false,
+      "titulo": {
+        "pt": "4. Senolíticos, limpeza celular e retrotransposões",
+        "en": "4. Senolytics, cellular clearance and retrotransposons"
+      },
+      "texto": {
+        "pt": "A primeira geração de senolíticos (D+Q, fisetina) provou ser segura mas de eficácia sistémica modesta em humanos saudáveis. O entusiasmo em 2026 deslocou-se para a supressão de retrotransposões LINE-1, imunoterapia senolítica (CAR-T anti-uPAR) e restauro lisossomal (Retro Biosciences RTR242).",
+        "en": "The first generation of senolytics (D+Q, fisetin) proved safe but of modest systemic efficacy in healthy humans. Enthusiasm in 2026 has shifted to LINE-1 retrotransposon suppression, senolytic immunotherapy (anti-uPAR CAR-T) and lysosomal restoration (Retro Biosciences RTR242)."
+      },
+      "itens": [
+        {
+          "lead": {
+            "pt": "Retrotransposões",
+            "en": "Retrotransposons"
+          },
+          "titulo": {
+            "pt": "NRTIs anti-LINE-1 — financiamento ARPA-H de 22 milhões USD à Brown University (março de 2026)",
+            "en": "Anti-LINE-1 NRTIs — ARPA-H funding of USD 22 million to Brown University (March 2026)"
+          },
+          "detalhe": {
+            "pt": "Valida em ensaios humanos controlados a hipótese de John Sedivy (bloqueio de LINE-1 / cGAS-STING) — exatamente o mecanismo do Tafero-EM já usado pelo Sérgio F.",
+            "en": "Validates in controlled human trials John Sedivy’s hypothesis (LINE-1 / cGAS-STING blockade) — exactly the mechanism of Tafero-EM already used by Sérgio F."
+          },
+          "meta": {
+            "pt": "Ensaios humanos 2026–2028",
+            "en": "Human trials 2026–2028"
+          },
+          "estado": {
+            "pt": "Alinhado com o protocolo atual",
+            "en": "Aligned with the current protocol"
+          },
+          "tom": "ok"
+        },
+        {
+          "lead": {
+            "pt": "Autofagia",
+            "en": "Autophagy"
+          },
+          "titulo": {
+            "pt": "Retro Biosciences RTR242 (fase 1 em 2026), rapamicina e urolitina A",
+            "en": "Retro Biosciences RTR242 (phase 1 in 2026), rapamycin and urolithin A"
+          },
+          "detalhe": {
+            "pt": "O RTR242 restaura a acidez lisossomal por via oral; a urolitina A tem evidência humana sólida para mitofagia; a rapamicina permanece o padrão de ouro pré-clínico.",
+            "en": "RTR242 restores lysosomal acidity orally; urolithin A has solid human evidence for mitophagy; rapamycin remains the preclinical gold standard."
+          },
+          "meta": {
+            "pt": "RTR242 em fase 1",
+            "en": "RTR242 in phase 1"
+          }
+        },
+        {
+          "lead": {
+            "pt": "Limpeza de matriz",
+            "en": "Matrix clearance"
+          },
+          "titulo": {
+            "pt": "CAR-T anti-uPAR (Nature Aging, novembro de 2025) e Revel Pharmaceuticals (CMLase)",
+            "en": "Anti-uPAR CAR-T (Nature Aging, November 2025) and Revel Pharmaceuticals (CMLase)"
+          },
+          "detalhe": {
+            "pt": "O CAR-T anti-uPAR rejuvenesceu o intestino e o metabolismo em ratinhos; a Revel foca agora CML (nenhuma enzima cortou ainda glucosepane em tecido humano vivo).",
+            "en": "Anti-uPAR CAR-T rejuvenated gut and metabolism in mice; Revel now focuses on CML (no enzyme has yet cut glucosepane in living human tissue)."
+          },
+          "meta": {
+            "pt": "Pré-clínica avançada",
+            "en": "Advanced preclinical"
+          }
+        }
+      ]
+    },
+    {
+      "id": "imunidade",
+      "aberto": false,
+      "titulo": {
+        "pt": "5. Regeneração imunitária e tímica",
+        "en": "5. Immune and thymic regeneration"
+      },
+      "texto": {
+        "pt": "A involução do timo e o enviesamento mieloide da medula óssea são motores centrais da imunossenescência e do aumento de cancro com o avançar da idade.",
+        "en": "Thymic involution and myeloid bias of the bone marrow are central drivers of immunosenescence and of rising cancer risk with advancing age."
+      },
+      "itens": [
+        {
+          "lead": {
+            "pt": "Timo",
+            "en": "Thymus"
+          },
+          "titulo": {
+            "pt": "TRIIM-X (NCT04375657, Intervene Immune / Greg Fahy)",
+            "en": "TRIIM-X (NCT04375657, Intervene Immune / Greg Fahy)"
+          },
+          "detalhe": {
+            "pt": "Combina rhGH + DHEA + metformina para regenerar tecido tímico funcional. Eficaz no piloto TRIIM, mas eleva IGF-1 (conflito potencial com mTORC1 / rapamicina).",
+            "en": "Combines rhGH + DHEA + metformin to regenerate functional thymic tissue. Effective in the TRIIM pilot, but raises IGF-1 (potential conflict with mTORC1 / rapamycin)."
+          },
+          "meta": {
+            "pt": "Extensão clínica ativa",
+            "en": "Active clinical extension"
+          }
+        },
+        {
+          "lead": {
+            "pt": "Medula óssea",
+            "en": "Bone marrow"
+          },
+          "titulo": {
+            "pt": "Depleção de HSCs mieloides por anticorpos (linha Stanford, Nature 2024)",
+            "en": "Antibody depletion of myeloid HSCs (Stanford line, Nature 2024)"
+          },
+          "detalhe": {
+            "pt": "Eliminação seletiva de células estaminais mieloides envelhecidas para restaurar imunidade linfocitária jovem sem quimioterapia.",
+            "en": "Selective clearance of aged myeloid stem cells to restore youthful lymphocyte immunity without chemotherapy."
+          },
+          "meta": {
+            "pt": "Translação para fase 1 (2027–2029)",
+            "en": "Translation to phase 1 (2027–2029)"
+          }
+        },
+        {
+          "lead": {
+            "pt": "Suporte clínico",
+            "en": "Clinical support"
+          },
+          "titulo": {
+            "pt": "Timosina alfa-1 e expansão de células NK autólogas",
+            "en": "Thymosin alpha-1 and autologous NK-cell expansion"
+          },
+          "detalhe": {
+            "pt": "Timosina alfa-1 moduladora sem subir IGF-1; células NK autólogas disponíveis em clínicas no Japão / Coreia.",
+            "en": "Thymosin alpha-1 is modulatory without raising IGF-1; autologous NK cells are available in clinics in Japan / Korea."
+          },
+          "meta": {
+            "pt": "Disponível off-label",
+            "en": "Available off-label"
+          }
+        }
+      ]
+    },
+    {
+      "id": "regenerativa",
+      "aberto": false,
+      "titulo": {
+        "pt": "6. Células estaminais, engenharia de tecidos e substituição de órgãos",
+        "en": "6. Stem cells, tissue engineering and organ replacement"
+      },
+      "texto": {
+        "pt": "Se o rejuvenescimento farmacológico tiver um teto biológico, a substituição progressiva de peças do corpo — desde órgãos xenotransplantados até tecido cerebral — oferece uma via independente para a longevidade funcional.",
+        "en": "If pharmacological rejuvenation has a biological ceiling, progressive replacement of body parts — from xenotransplanted organs to brain tissue — offers an independent route to functional longevity."
+      },
+      "itens": [
+        {
+          "lead": {
+            "pt": "Xenotransplante",
+            "en": "Xenotransplantation"
+          },
+          "titulo": {
+            "pt": "eGenesis (RESTORE, início no 1.º trimestre de 2027) e United Therapeutics (EXPAND / EXPRESS)",
+            "en": "eGenesis (RESTORE, start in Q1 2027) and United Therapeutics (EXPAND / EXPRESS)"
+          },
+          "detalhe": {
+            "pt": "Em novembro de 2026 o primeiro doente da eGenesis / MGH superou 1 ano livre de diálise com rim suíno editado por CRISPR. Marca a entrada comercial real da substituição de órgãos.",
+            "en": "In November 2026 the first eGenesis / MGH patient passed 1 year free of dialysis with a CRISPR-edited pig kidney. This marks the real clinical entry of organ replacement."
+          },
+          "meta": {
+            "pt": "Ensaios FDA 2026–2027",
+            "en": "FDA trials 2026–2027"
+          },
+          "estado": {
+            "pt": "Avanço histórico",
+            "en": "Historic advance"
+          },
+          "tom": "ok"
+        },
+        {
+          "lead": {
+            "pt": "Cérebro",
+            "en": "Brain"
+          },
+          "titulo": {
+            "pt": "ARPA-H FRONT — substituição funcional de neocórtex (Jean Hébert, maio de 2026)",
+            "en": "ARPA-H FRONT — functional neocortex replacement (Jean Hébert, May 2026)"
+          },
+          "detalhe": {
+            "pt": "Programa governamental dos EUA para desenvolver enxertos celulares que regenerem tecido neocortical funcional.",
+            "en": "US government programme to develop cell grafts that regenerate functional neocortical tissue."
+          },
+          "meta": {
+            "pt": "Equipa selecionada em maio de 2026",
+            "en": "Team selected in May 2026"
+          }
+        },
+        {
+          "lead": {
+            "pt": "Regeneração celular",
+            "en": "Cellular regeneration"
+          },
+          "titulo": {
+            "pt": "MSCs (Longeveron Lomecel-B), células Muse e iPSCs autólogas",
+            "en": "MSCs (Longeveron Lomecel-B), Muse cells and autologous iPSCs"
+          },
+          "detalhe": {
+            "pt": "MSCs úteis sobretudo em osteoartrite e modulação inflamatória; iPSCs avançam em Parkinson e degeneração macular.",
+            "en": "MSCs are useful mainly in osteoarthritis and inflammatory modulation; iPSCs are advancing in Parkinson’s disease and macular degeneration."
+          },
+          "meta": {
+            "pt": "Fase 2/3 em curso",
+            "en": "Phase 2/3 under way"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mitocondrias",
+      "aberto": false,
+      "titulo": {
+        "pt": "7. Terapias mitocondriais, oxigenação e hormese avançada",
+        "en": "7. Mitochondrial therapies, oxygenation and advanced hormesis"
+      },
+      "texto": {
+        "pt": "Este pilar combina intervenções já acessíveis em Portugal / Europa (HBOT, PBM) com a primeira aprovação FDA de um peptídeo dirigido à cardiolipina mitocondrial (Forzinity / SS-31).",
+        "en": "This pillar combines interventions already accessible in Portugal / Europe (HBOT, PBM) with the first FDA approval of a peptide targeted to mitochondrial cardiolipin (Forzinity / SS-31)."
+      },
+      "itens": [
+        {
+          "lead": {
+            "pt": "Aprovado FDA",
+            "en": "FDA approved"
+          },
+          "titulo": {
+            "pt": "Elamipretide (SS-31 / Forzinity — aprovação acelerada FDA, setembro de 2025)",
+            "en": "Elamipretide (SS-31 / Forzinity — FDA accelerated approval, September 2025)"
+          },
+          "detalhe": {
+            "pt": "Primeiro fármaco aprovado para estabilizar a cardiolipina mitocondrial (síndrome de Barth), abrindo caminho para indicações oftalmológicas e cardíacas do envelhecimento.",
+            "en": "First approved drug to stabilise mitochondrial cardiolipin (Barth syndrome), opening a path to ophthalmic and cardiac ageing indications."
+          },
+          "meta": {
+            "pt": "Marco regulatório 2025–2026",
+            "en": "Regulatory milestone 2025–2026"
+          },
+          "estado": {
+            "pt": "Validado FDA",
+            "en": "FDA validated"
+          },
+          "tom": "ok"
+        },
+        {
+          "lead": {
+            "pt": "Acessível na UE",
+            "en": "Accessible in the EU"
+          },
+          "titulo": {
+            "pt": "HBOT 60 sessões (protocolo Efrati 2,0 ATA) e fotobiomodulação (670–1070 nm)",
+            "en": "HBOT 60 sessions (Efrati 2.0 ATA protocol) and photobiomodulation (670–1070 nm)"
+          },
+          "detalhe": {
+            "pt": "HBOT com dados humanos de extensão telomérica em linfócitos e melhoria de perfusão cerebral; PBM 670 nm com evidência na bioenergética retiniana.",
+            "en": "HBOT with human data on lymphocyte telomere extension and improved cerebral perfusion; 670 nm PBM with evidence in retinal bioenergetics."
+          },
+          "meta": {
+            "pt": "Disponível em Portugal / Europa",
+            "en": "Available in Portugal / Europe"
+          }
+        },
+        {
+          "lead": {
+            "pt": "Substituição de mtDNA",
+            "en": "mtDNA replacement"
+          },
+          "titulo": {
+            "pt": "Minovia MNV-201 (NCT06465160) e Cellvie — transplante mitocondrial",
+            "en": "Minovia MNV-201 (NCT06465160) and Cellvie — mitochondrial transplantation"
+          },
+          "detalhe": {
+            "pt": "Enriquecimento celular com mitocôndrias saudáveis em fase 1/2 (síndromes mielodisplásicas e doenças mitocondriais).",
+            "en": "Cellular enrichment with healthy mitochondria in phase 1/2 (MDS and mitochondrial diseases)."
+          },
+          "meta": {
+            "pt": "Recrutamento ativo 2026",
+            "en": "Active recruitment 2026"
+          }
+        }
+      ]
+    },
+    {
+      "id": "neuro",
+      "aberto": false,
+      "titulo": {
+        "pt": "8. Neuro-rejuvenescimento, biostase e fronteira radical",
+        "en": "8. Neuro-rejuvenation, biostasis and the radical frontier"
+      },
+      "texto": {
+        "pt": "Enquanto o rejuvenescimento biológico avança, a proteção do cérebro (FUS, 40 Hz GENUS), as interfaces neurais de alta largura de banda e a biostase operacional na Europa constituem a rede de segurança estratégica.",
+        "en": "While biological rejuvenation advances, brain protection (FUS, 40 Hz GENUS), high-bandwidth neural interfaces and operational biostasis in Europe form the strategic safety net."
+      },
+      "itens": [
+        {
+          "lead": {
+            "pt": "Biostase na Europa",
+            "en": "Biostasis in Europe"
+          },
+          "titulo": {
+            "pt": "Tomorrow Bio (Suíça / Alemanha — 200 000 EUR corpo inteiro) versus Alcor (220 000 USD)",
+            "en": "Tomorrow Bio (Switzerland / Germany — EUR 200,000 whole body) versus Alcor (USD 220,000)"
+          },
+          "detalhe": {
+            "pt": "Equipas de standby europeias e armazenamento na Suíça, tipicamente financiados via seguro de vida. Única opção de preservação estrutural já operacional hoje.",
+            "en": "European standby teams and storage in Switzerland, typically funded via life insurance. The only structural-preservation option already operational today."
+          },
+          "meta": {
+            "pt": "Contratável a partir de Portugal",
+            "en": "Contractable from Portugal"
+          }
+        },
+        {
+          "lead": {
+            "pt": "BCIs clínicas",
+            "en": "Clinical BCIs"
+          },
+          "titulo": {
+            "pt": "Neuralink, Synchron e Paradromics (a FDA alargou a elegibilidade a 17 de dezembro de 2026)",
+            "en": "Neuralink, Synchron and Paradromics (FDA widened eligibility on 17 December 2026)"
+          },
+          "detalhe": {
+            "pt": "Evolução rápida de implantes neurais de alta largura de banda em humanos com paralisia; base tecnológica de longo prazo para interfaces cognitivas.",
+            "en": "Rapid evolution of high-bandwidth neural implants in humans with paralysis; a long-term technology base for cognitive interfaces."
+          },
+          "meta": {
+            "pt": "Ensaios IDE ativos",
+            "en": "Active IDE trials"
+          }
+        },
+        {
+          "lead": {
+            "pt": "Limpeza cerebral",
+            "en": "Brain clearance"
+          },
+          "titulo": {
+            "pt": "FUS (abertura da BHE) e 40 Hz GENUS (Cognito Therapeutics)",
+            "en": "FUS (BBB opening) and 40 Hz GENUS (Cognito Therapeutics)"
+          },
+          "detalhe": {
+            "pt": "O FUS acelera a limpeza amiloide e a entrega de fármacos; o 40 Hz GENUS reduz a atrofia cerebral de forma totalmente não invasiva.",
+            "en": "FUS accelerates amyloid clearance and drug delivery; 40 Hz GENUS reduces brain atrophy in a fully non-invasive way."
+          },
+          "meta": {
+            "pt": "Fase 2/3 humana",
+            "en": "Human phase 2/3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "peptideos",
+      "aberto": false,
+      "titulo": {
+        "pt": "9. Peptídeos terapêuticos e bioreguladores",
+        "en": "9. Therapeutic peptides and bioregulators"
+      },
+      "texto": {
+        "pt": "Categoria de enorme popularidade no biohacking, mas marcada por forte assimetria entre entusiasmo anedótico e evidência clínica humana rigorosa. À exceção do SS-31 (aprovado pela FDA) e do GHK-Cu tópico, a maioria exige critério rigoroso de pureza e avaliação risco-benefício.",
+        "en": "A category of huge popularity in biohacking, but marked by a strong gap between anecdotal enthusiasm and rigorous human clinical evidence. Except for SS-31 (FDA approved) and topical GHK-Cu, most items require strict purity criteria and risk-benefit assessment."
+      },
+      "itens": [],
+      "lista": [
+        {
+          "pt": "Evidência mais sólida: SS-31 / elamipretide (aprovado pela FDA em setembro de 2025 para Barth) e GHK-Cu tópico (remodelação dérmica e reparação de colagénio).",
+          "en": "Strongest evidence: SS-31 / elamipretide (FDA approved in September 2025 for Barth syndrome) and topical GHK-Cu (dermal remodelling and collagen repair)."
+        },
+        {
+          "pt": "Uso clínico / off-label com evidência intermédia: timosina alfa-1 (imunomodulação), KPV (inflamação intestinal / cutânea), BPC-157 e TB-500 (reparação tendinosa / tecidos — atenção ao risco teórico pró-angiogénico).",
+          "en": "Clinical / off-label use with intermediate evidence: thymosin alpha-1 (immunomodulation), KPV (intestinal / skin inflammation), BPC-157 and TB-500 (tendon / tissue repair — note the theoretical pro-angiogenic risk)."
+        },
+        {
+          "pt": "Evidência humana fraca ou inexistente: Epitalon, Thymalin, Pinealon (estudos antigos não replicados no Ocidente) e FoxO4-DRI (zero ensaios humanos — evitar autoexperimentação).",
+          "en": "Weak or absent human evidence: Epitalon, Thymalin, Pinealon (older studies not replicated in the West) and FoxO4-DRI (zero human trials — avoid self-experimentation)."
+        }
+      ]
+    }
+  ],
+  "mapa": {
+    "alertas": {
+      "pt": "1) Tensão arterial baixa (cerca de 100/58 mmHg sob telmisartan, tadalafil, dapagliflozina e retatrutida): cautela máxima em IHHT / hipóxia e vigilância ativa durante sessões de TPE. 2) Homocisteína elevada (18,4 µmol/L em agosto de 2026) + MTHFR heterozigoto composto + ALT 67,9 U/L: evitar precursores de NAD+ em dose alta (por exemplo nicotinamida 3 g/dia) até normalizar a homocisteína. 3) Polifenóis (quercetina, fisetina, curcumina): inibem CYP3A4 / P-gp (interação com rapamicina) e foram pausados pelo perfil hepático — não introduzir senolíticos polifenólicos sem janela e revisão médica. 4) Álcool zero, sem café, histamina triplo heterozigoto (AOC1 / HNMT) e CARD9 homozigoto.",
+      "en": "1) Low blood pressure (about 100/58 mmHg on telmisartan, tadalafil, dapagliflozin and retatrutide): maximum caution with IHHT / hypoxia and active monitoring during TPE sessions. 2) Elevated homocysteine (18.4 µmol/L in August 2026) + compound heterozygous MTHFR + ALT 67.9 U/L: avoid high-dose NAD+ precursors (for example nicotinamide 3 g/day) until homocysteine normalises. 3) Polyphenols (quercetin, fisetin, curcumin): they inhibit CYP3A4 / P-gp (interaction with rapamycin) and were paused because of the liver profile — do not introduce polyphenol senolytics without a window and medical review. 4) Zero alcohol, no coffee, triple heterozygous histamine (AOC1 / HNMT) and homozygous CARD9."
+    },
+    "ativas": [
+      {
+        "feito": true,
+        "texto": {
+          "pt": "Tafero-EM (FTC / TAF — NRTI anti-LINE-1)",
+          "en": "Tafero-EM (FTC / TAF — anti-LINE-1 NRTI)"
+        },
+        "meta": {
+          "pt": "12 semanas/ano; mecanismo validado pela ARPA-H (22 milhões USD, março de 2026)",
+          "en": "12 weeks/year; mechanism validated by ARPA-H (USD 22 million, March 2026)"
+        }
+      },
+      {
+        "feito": true,
+        "texto": {
+          "pt": "Rapamicina 2 mg a cada 6 semanas (sábado de manhã)",
+          "en": "Rapamycin 2 mg every 6 weeks (Saturday morning)"
+        },
+        "meta": {
+          "pt": "Reduzida de 4 mg em outubro de 2026; autofagia / mTORC1",
+          "en": "Reduced from 4 mg in October 2026; autophagy / mTORC1"
+        }
+      },
+      {
+        "feito": true,
+        "texto": {
+          "pt": "Plasmaférese terapêutica (TPE) na lista de terapias",
+          "en": "Therapeutic plasma exchange (TPE) on the therapy list"
+        },
+        "meta": {
+          "pt": "Confirmada no perfil; vigiar a TA na sessão",
+          "en": "Confirmed in the profile; watch BP during the session"
+        }
+      },
+      {
+        "feito": true,
+        "texto": {
+          "pt": "Base farmacológica e circadiana (retatrutida, dapagliflozina, telmisartan, tadalafil, melatonina 300 mcg)",
+          "en": "Pharmacological and circadian base (retatrutide, dapagliflozin, telmisartan, tadalafil, melatonin 300 mcg)"
+        },
+        "meta": {
+          "pt": "Protocolo ativo",
+          "en": "Active protocol"
+        }
+      },
+      {
+        "feito": false,
+        "texto": {
+          "pt": "Normalização de homocisteína (abaixo de 10 µmol/L) e ALT",
+          "en": "Normalisation of homocysteine (below 10 µmol/L) and ALT"
+        },
+        "meta": {
+          "pt": "Pré-requisito antes de considerar terapias que consumam metilos",
+          "en": "Prerequisite before considering therapies that consume methyl groups"
+        }
+      }
+    ],
+    "sinergias": [
+      {
+        "lead": {
+          "pt": "Prioridade 1 · Olho",
+          "en": "Priority 1 · Eye"
+        },
+        "titulo": {
+          "pt": "ER-100 (Life Biosciences) + PBM 670 nm matinal",
+          "en": "ER-100 (Life Biosciences) + morning 670 nm PBM"
+        },
+        "detalhe": {
+          "pt": "O glaucoma p85 é o maior alvo genético ocular. Vigiar a fase 1/2 do ER-100 (dados positivos em outubro de 2026) e discutir PBM retiniana 670 nm com oftalmologista.",
+          "en": "Glaucoma p85 is the main ocular genetic target. Follow ER-100 phase 1/2 (positive data in October 2026) and discuss 670 nm retinal PBM with an ophthalmologist."
+        },
+        "estado": {
+          "pt": "Máxima relevância",
+          "en": "Highest relevance"
+        },
+        "tom": "ok"
+      },
+      {
+        "lead": {
+          "pt": "Prioridade 2 · Fígado",
+          "en": "Priority 2 · Liver"
+        },
+        "titulo": {
+          "pt": "Silenciamento de PNPLA3 (AZD2693 FORTUNA / siRNA)",
+          "en": "PNPLA3 silencing (AZD2693 FORTUNA / siRNA)"
+        },
+        "detalhe": {
+          "pt": "Fígado gordo + PNPLA3 GC + provável PiMZ + ALT 67,9. Acompanhar resultados de fase 2b do AZD2693 e futura edição epigenética hepática.",
+          "en": "Fatty liver + PNPLA3 GC + likely PiMZ + ALT 67.9. Follow AZD2693 phase 2b results and future hepatic epigenetic editing."
+        },
+        "estado": {
+          "pt": "Alvo genético direto",
+          "en": "Direct genetic target"
+        },
+        "tom": "ok"
+      },
+      {
+        "lead": {
+          "pt": "Prioridade 3 · Acionável UE",
+          "en": "Priority 3 · Actionable in the EU"
+        },
+        "titulo": {
+          "pt": "HBOT 60 sessões (2,0 ATA) + urolitina A + TPE com IVIG",
+          "en": "HBOT 60 sessions (2.0 ATA) + urolithin A + TPE with IVIG"
+        },
+        "detalhe": {
+          "pt": "Opções com melhor relação evidência / segurança disponíveis hoje na Europa, compatíveis com o perfil de homocisteína e sem conflito CYP3A4.",
+          "en": "Options with the best evidence / safety balance available today in Europe, compatible with the homocysteine profile and without a CYP3A4 conflict."
+        }
+      },
+      {
+        "lead": {
+          "pt": "Prioridade 4 · Plano B",
+          "en": "Priority 4 · Plan B"
+        },
+        "titulo": {
+          "pt": "Biostase europeia (Tomorrow Bio) + radar CAR-T anti-uPAR / HSCs",
+          "en": "European biostasis (Tomorrow Bio) + anti-uPAR CAR-T / HSC radar"
+        },
+        "detalhe": {
+          "pt": "Avaliar seguro de vida para biostase na Suíça como rede de segurança, enquanto se acompanha a entrada clínica da imunoterapia senolítica e da depleção de HSCs mieloides.",
+          "en": "Assess life insurance for biostasis in Switzerland as a safety net, while following clinical entry of senolytic immunotherapy and myeloid HSC depletion."
+        }
+      }
+    ]
+  },
+  "fontes": [
+    {
+      "titulo": {
+        "pt": "Life Biosciences — First-in-Human Phase 1 Data for ER-100 in Optic Neuropathies (NCT07290244)",
+        "en": "Life Biosciences — First-in-Human Phase 1 Data for ER-100 in Optic Neuropathies (NCT07290244)"
+      },
+      "site": "Life Biosciences",
+      "data": {
+        "pt": "8 out 2026",
+        "en": "8 Oct 2026"
+      },
+      "href": "https://www.lifebiosciences.com/life-biosciences-announces-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies/"
+    },
+    {
+      "titulo": {
+        "pt": "Clinical Trial and Multi-omics Analysis: Impact of Therapeutic Plasma Exchange on Biological Age",
+        "en": "Clinical Trial and Multi-omics Analysis: Impact of Therapeutic Plasma Exchange on Biological Age"
+      },
+      "site": "Buck Institute",
+      "data": {
+        "pt": "28 mai 2025",
+        "en": "28 May 2025"
+      },
+      "href": "https://www.buckinstitute.org/news/clinical-trial-and-multi-omics-analysis-demonstrates-the-impact-of-therapeutic-plasma-exchange-on-biological-age/"
+    },
+    {
+      "titulo": {
+        "pt": "FDA Grants Accelerated Approval to Forzinity (Elamipretide / SS-31) for Barth Syndrome",
+        "en": "FDA Grants Accelerated Approval to Forzinity (Elamipretide / SS-31) for Barth Syndrome"
+      },
+      "site": "U.S. FDA",
+      "data": {
+        "pt": "19 set 2025",
+        "en": "19 Sep 2025"
+      },
+      "href": "https://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-first-treatment-barth-syndrome"
+    },
+    {
+      "titulo": {
+        "pt": "eGenesis & Mass General Brigham: First Patient to Surpass One Year Dialysis-Free with Porcine Kidney",
+        "en": "eGenesis & Mass General Brigham: First Patient to Surpass One Year Dialysis-Free with Porcine Kidney"
+      },
+      "site": "eGenesis",
+      "data": {
+        "pt": "23 nov 2026",
+        "en": "23 Nov 2026"
+      },
+      "href": "https://egenesisbio.com/news-media/press-releases/egenesis-and-mass-general-brigham-announce-first-patient-to-surpass-one-year-of-dialysis-independence-following-porcine-kidney-transplant/"
+    },
+    {
+      "titulo": {
+        "pt": "NCT05809934 (FORTUNA) — AZD2693 in Carriers of the PNPLA3 148M Risk Allele",
+        "en": "NCT05809934 (FORTUNA) — AZD2693 in Carriers of the PNPLA3 148M Risk Allele"
+      },
+      "site": "ClinicalTrials.gov",
+      "data": {
+        "pt": "15 dez 2026",
+        "en": "15 Dec 2026"
+      },
+      "href": "https://clinicaltrials.gov/study/NCT05809934"
+    },
+    {
+      "titulo": {
+        "pt": "PCSK9 Base Editing Enters the Clinic (VERVE-102 Heart-2 Phase 1b)",
+        "en": "PCSK9 Base Editing Enters the Clinic (VERVE-102 Heart-2 Phase 1b)"
+      },
+      "site": "Nature / STTT",
+      "data": {
+        "pt": "16 dez 2026",
+        "en": "16 Dec 2026"
+      },
+      "href": "https://www.nature.com/articles/s41392-026-03111-7"
+    },
+    {
+      "titulo": {
+        "pt": "ARPA-H FRONT Program Selects Performer Team (Functional Repair of Neocortical Tissue)",
+        "en": "ARPA-H FRONT Program Selects Performer Team (Functional Repair of Neocortical Tissue)"
+      },
+      "site": "ARPA-H",
+      "data": {
+        "pt": "22 mai 2026",
+        "en": "22 May 2026"
+      },
+      "href": "https://www.arpa-h.gov/news-and-events/front-program-selects-performer-team"
+    },
+    {
+      "titulo": {
+        "pt": "Brown Researchers Granted up to $22M from ARPA-H to Test HIV NRTIs for Age-Related Inflammation",
+        "en": "Brown Researchers Granted up to $22M from ARPA-H to Test HIV NRTIs for Age-Related Inflammation"
+      },
+      "site": "Brown Daily Herald",
+      "data": {
+        "pt": "12 mar 2026",
+        "en": "12 Mar 2026"
+      },
+      "href": "https://www.browndailyherald.com/article/2026/03/12/researchers-granted-up-to-22-million-to-test-age-slowing-drug"
+    },
+    {
+      "titulo": {
+        "pt": "NCT04375657 — Thymus Regeneration, Immunorestoration, and Insulin Mitigation Extension Trial (TRIIM-X)",
+        "en": "NCT04375657 — Thymus Regeneration, Immunorestoration, and Insulin Mitigation Extension Trial (TRIIM-X)"
+      },
+      "site": "ClinicalTrials.gov",
+      "data": {
+        "pt": "15 dez 2026",
+        "en": "15 Dec 2026"
+      },
+      "href": "https://clinicaltrials.gov/study/NCT04375657"
+    },
+    {
+      "titulo": {
+        "pt": "Anti-uPAR CAR T Cells Reverse and Prevent Aging-Associated Defects in Intestinal Regeneration",
+        "en": "Anti-uPAR CAR T Cells Reverse and Prevent Aging-Associated Defects in Intestinal Regeneration"
+      },
+      "site": "Nature Aging",
+      "data": {
+        "pt": "25 nov 2025",
+        "en": "25 Nov 2025"
+      },
+      "href": "https://www.nature.com/articles/s43587-025-00993-w"
+    },
+    {
+      "titulo": {
+        "pt": "NCT06465160 — MNV-201 Mitochondrial Augmentation Therapy in Low Risk MDS (Minovia)",
+        "en": "NCT06465160 — MNV-201 Mitochondrial Augmentation Therapy in Low Risk MDS (Minovia)"
+      },
+      "site": "ClinicalTrials.gov",
+      "data": {
+        "pt": "23 nov 2026",
+        "en": "23 Nov 2026"
+      },
+      "href": "https://clinicaltrials.gov/study/NCT06465160"
+    },
+    {
+      "titulo": {
+        "pt": "Tomorrow Bio vs Alcor: Cryonics Providers Compared (2026 Pricing & Standby)",
+        "en": "Tomorrow Bio vs Alcor: Cryonics Providers Compared (2026 Pricing & Standby)"
+      },
+      "site": "Tomorrow Bio",
+      "data": {
+        "pt": "23 dez 2026",
+        "en": "23 Dec 2026"
+      },
+      "href": "https://www.tomorrow.bio/tomorrow-bio-vs-alcor"
+    }
+  ]
+}
