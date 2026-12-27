@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-26T02:11:12Z",
+ "atualizado_em": "2026-12-27T02:38:42Z",
  "desde": "2026-10-01",
  "descarregados_desde": "2026-10-03",
  "total": {
@@ -12,7 +12,7 @@
   "visitas_7d": 4,
   "aberturas_hoje": 0,
   "aberturas_7d": 0,
-  "aberturas_30d": 31,
+  "aberturas_30d": 12,
   "pdf_abertos": 426,
   "pdf_descarregados": 246,
   "pdf_pt": 391,
@@ -451,6 +451,11 @@
   },
   {
    "dia": "2026-12-26",
+   "visitas": 0,
+   "aberturas": 0
+  },
+  {
+   "dia": "2026-12-27",
    "visitas": 0,
    "aberturas": 0
   }
@@ -6055,6 +6060,11 @@
      "dia": "2026-12-26",
      "visitas": 0,
      "aberturas": 0
+    },
+    {
+     "dia": "2026-12-27",
+     "visitas": 0,
+     "aberturas": 0
     }
    ],
    "paginas": [
@@ -6854,6 +6864,11 @@
     },
     {
      "dia": "2026-12-26",
+     "visitas": 0,
+     "aberturas": 0
+    },
+    {
+     "dia": "2026-12-27",
      "visitas": 0,
      "aberturas": 0
     }
@@ -10320,7 +10335,7 @@
     "visitas_7d": 1,
     "aberturas_hoje": 0,
     "aberturas_7d": 0,
-    "aberturas_30d": 31,
+    "aberturas_30d": 12,
     "pdf_abertos": 400,
     "pdf_descarregados": 246,
     "pdf_pt": 367,
@@ -10732,6 +10747,7 @@
   "2026-12-23",
   "2026-12-24",
   "2026-12-25",
-  "2026-12-26"
+  "2026-12-26",
+  "2026-12-27"
  ]
 }
