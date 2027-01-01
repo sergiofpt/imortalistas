@@ -1,6 +1,6 @@
 {
  "_leia_me": "Protocolo genético consolidado, mostrado no topo de genetica.html e genetica-boa.html (genetica.js). blocos[].itens: textos PT/EN; só HTML simples. Os valores das análises prevalecem sobre doses só genéticas.",
- "atualizado_em": "2026-10-03",
+ "atualizado_em": "2027-01-01",
  "titulo": {
   "pt": "Protocolo genético",
   "en": "Genetic protocol"
@@ -145,8 +145,8 @@
      "en": "<b>PGx-compatible</b> (632-drug report: none to avoid and no dose change) · rapamycin (with drug level), retatrutide, isotretinoin (lowest effective dose + daily sunscreen), imeglimin, acarbose, dapagliflozin, bempedoic acid, ezetimibe, pitavastatin, telmisartan, tadalafil, low-dose naltrexone"
     },
     {
-     "pt": "<b>LDL/ApoB mais baixos</b> · discutir inclisiran ou anti-PCSK9; obicetrapib quando aprovado",
-     "en": "<b>Lower LDL/ApoB</b> · discuss inclisiran or an anti-PCSK9; obicetrapib once approved"
+     "pt": "<b>LDL/ApoB mais baixos</b> · discutir anti-PCSK9; obicetrapib quando aprovado",
+     "en": "<b>Lower LDL/ApoB</b> · discuss an anti-PCSK9; obicetrapib once approved"
     },
     {
      "pt": "<b>Pioglitazona</b> · só como substituta da imeglimina e/ou de parte da acarbose, nunca em cima delas",

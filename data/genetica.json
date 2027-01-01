@@ -1,6 +1,6 @@
 {
  "_leia_me": "Página genetica.html: SÓ resultados desfavoráveis. Ver README.md, secção \"Páginas de genética\". estado: ok | warn | bad | na | info. Texto: HTML simples (b, i, em, strong, br, small, sub, sup). Cada secção tem \"evitar\" e \"priorizar\" (listas de textos PT/EN) e pode ter \"ajustar\" e \"monitorizar\" (opcionais; usados na Farmacogenómica) e \"intro\". \"farmacos\" (só em genetica.json): tabela pesquisável dos fármacos acionáveis do relatório PGx (gerada de pgx632.py). O protocolo consolidado está em data/genetica_protocolo.json.",
- "atualizado_em": "2026-10-03",
+ "atualizado_em": "2027-01-01",
  "notas": [
   {
    "pt": "Só os resultados <b>desfavoráveis</b> ou de <b>atenção</b>, numa <b>lista ordenada</b> do maior para o menor impacto provável na saúde e na longevidade (66 achados; a ordem é um juízo, não um cálculo). Cada linha cita o relatório de origem, com ligação ao PDF em <b>Genética Reports</b>. Os favoráveis estão em <b>Genética Boa</b>; os neutros, médios ou sem conclusão não aparecem (incluindo os genes de neurotransmissores, sem juízo favorável/desfavorável). Achado ClinVar a confirmar em laboratório clínico: <b>SERPINA1 Pi*MZ</b> (apoiado pela imputação; AAT sérica + fenótipo Pi).",
@@ -50,8 +50,8 @@
    ],
    "priorizar": [
     {
-     "pt": "LDL e ApoB <b>quanto mais baixos melhor, sem limite inferior</b>: manter a terapêutica hipolipemiante (resposta normal às estatinas) e discutir retomar inclisiran ou um anti-PCSK9; obicetrapib (inibidor da CETP) quando estiver aprovado",
-     "en": "LDL and ApoB <b>the lower the better, with no lower limit</b>: keep the lipid-lowering therapy (normal statin response) and discuss restarting inclisiran or an anti-PCSK9; obicetrapib (CETP inhibitor) once approved"
+     "pt": "LDL e ApoB <b>quanto mais baixos melhor, sem limite inferior</b>: manter a terapêutica hipolipemiante (resposta normal às estatinas) e discutir um anti-PCSK9; obicetrapib (inibidor da CETP) quando estiver aprovado",
+     "en": "LDL and ApoB <b>the lower the better, with no lower limit</b>: keep the lipid-lowering therapy (normal statin response) and discuss an anti-PCSK9; obicetrapib (CETP inhibitor) once approved"
     },
     {
      "pt": "Fibra <b>quanto mais melhor, sem máximo</b>: ≥ 50 g/dia da comida + psyllium 15–20 g + PHGG 10 g; aveia e cevada (β-glucano)",

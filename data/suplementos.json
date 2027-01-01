@@ -1,6 +1,6 @@
 {
  "_leia_me": "Protocolo de suplementos e medicação. Cada item tem nome, dose exacta e um texto curto PT/EN: o que faz e, quando existe, o cruzamento genético verificado. Não acrescentar nem remover itens.",
- "atualizado_em": "2026-12-21",
+ "atualizado_em": "2027-01-01",
  "seccoes": [
   {
    "titulo": {
@@ -526,14 +526,6 @@
      "why": {
       "pt": "Inibe a HMG-CoA redutase e baixa a LDL e a ApoB. SLCO1B1 sem *5: estatina na dose desejada.",
       "en": "Inhibits HMG-CoA reductase and lowers LDL and ApoB. SLCO1B1 without *5: statin at the desired dose."
-     }
-    },
-    {
-     "name": "Inclisiran (PCSK9)",
-     "dose": "",
-     "why": {
-      "pt": "siRNA que silencia a PCSK9 hepática e aumenta a reciclagem do recetor da LDL. LDL e ApoB: quanto mais baixos, melhor.",
-      "en": "siRNA that silences hepatic PCSK9 and increases LDL-receptor recycling. LDL and ApoB: the lower the better."
      }
     },
     {
