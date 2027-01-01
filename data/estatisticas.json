@@ -1,21 +1,21 @@
 {
  "versao": 1,
- "atualizado_em": "2027-01-01T18:05:11Z",
+ "atualizado_em": "2027-01-01T23:47:43Z",
  "desde": "2026-10-01",
  "descarregados_desde": "2026-10-03",
  "total": {
-  "visitas": 98,
-  "visitas_30d": 25,
-  "visitas_90d": 76,
-  "aberturas_pdf": 672,
-  "visitas_hoje": 7,
-  "visitas_7d": 7,
-  "aberturas_hoje": 0,
-  "aberturas_7d": 0,
-  "aberturas_30d": 12,
-  "pdf_abertos": 426,
+  "visitas": 99,
+  "visitas_30d": 26,
+  "visitas_90d": 77,
+  "aberturas_pdf": 682,
+  "visitas_hoje": 8,
+  "visitas_7d": 8,
+  "aberturas_hoje": 10,
+  "aberturas_7d": 10,
+  "aberturas_30d": 22,
+  "pdf_abertos": 436,
   "pdf_descarregados": 246,
-  "pdf_pt": 391,
+  "pdf_pt": 401,
   "pdf_en": 281
  },
  "dias": [
@@ -466,8 +466,8 @@
   },
   {
    "dia": "2027-01-01",
-   "visitas": 7,
-   "aberturas": 0
+   "visitas": 8,
+   "aberturas": 10
   }
  ],
  "paginas": [
@@ -485,7 +485,7 @@
   },
   {
    "path": "/inicio.html",
-   "visitas": 16,
+   "visitas": 17,
    "por_dia": {
     "2026-10-11": 1,
     "2026-10-15": 2,
@@ -496,6 +496,7 @@
     "2026-12-09": 1,
     "2026-12-14": 1,
     "2026-12-21": 1,
+    "2027-01-01": 1,
     "2026-10-06": 2,
     "2026-10-08": 1,
     "2026-10-09": 2
@@ -1131,6 +1132,70 @@
    }
   },
   {
+   "id": "impulsividade-recompensa-vicio",
+   "ficheiro": null,
+   "pt": 6,
+   "en": 2,
+   "total": 8,
+   "abertos_pt": 5,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-09": {
+     "abertos_pt": 1
+    },
+    "2026-10-23": {
+     "abertos_pt": 1
+    },
+    "2026-10-24": {
+     "abertos_pt": 1
+    },
+    "2027-01-01": {
+     "abertos_pt": 2
+    },
+    "2026-10-08": {
+     "abertos_en": 1,
+     "descarregados_en": 1
+    },
+    "2026-10-07": {
+     "descarregados_pt": 1
+    }
+   }
+  },
+  {
+   "id": "sal-agua-eletrolitos",
+   "ficheiro": null,
+   "pt": 6,
+   "en": 2,
+   "total": 8,
+   "abertos_pt": 5,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-10": {
+     "abertos_pt": 1
+    },
+    "2026-10-22": {
+     "abertos_pt": 1
+    },
+    "2026-10-23": {
+     "abertos_pt": 1
+    },
+    "2027-01-01": {
+     "abertos_pt": 2
+    },
+    "2026-10-08": {
+     "descarregados_pt": 1
+    },
+    "2026-10-07": {
+     "abertos_en": 1,
+     "descarregados_en": 1
+    }
+   }
+  },
+  {
    "id": "doencas-geneticas-hereditarias",
    "ficheiro": null,
    "pt": 5,
@@ -1358,6 +1423,32 @@
    }
   },
   {
+   "id": "celulas-estaminais-regeneracao",
+   "ficheiro": null,
+   "pt": 4,
+   "en": 2,
+   "total": 6,
+   "abertos_pt": 3,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-09": {
+     "abertos_pt": 1
+    },
+    "2027-01-01": {
+     "abertos_pt": 2
+    },
+    "2026-10-08": {
+     "descarregados_pt": 1,
+     "descarregados_en": 1
+    },
+    "2026-10-07": {
+     "abertos_en": 1
+    }
+   }
+  },
+  {
    "id": "dermatite-seborreica-microbioma-pele",
    "ficheiro": null,
    "pt": 4,
@@ -1441,6 +1532,35 @@
     "2026-10-07": {
      "descarregados_pt": 1,
      "descarregados_en": 1
+    }
+   }
+  },
+  {
+   "id": "enxaqueca-cefaleias",
+   "ficheiro": null,
+   "pt": 4,
+   "en": 2,
+   "total": 6,
+   "abertos_pt": 3,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-10": {
+     "abertos_pt": 1
+    },
+    "2026-10-23": {
+     "abertos_pt": 1
+    },
+    "2027-01-01": {
+     "abertos_pt": 1
+    },
+    "2026-10-08": {
+     "descarregados_pt": 1,
+     "descarregados_en": 1
+    },
+    "2026-10-07": {
+     "abertos_en": 1
     }
    }
   },
@@ -1555,35 +1675,6 @@
      "abertos_en": 1,
      "descarregados_pt": 1,
      "descarregados_en": 1
-    }
-   }
-  },
-  {
-   "id": "impulsividade-recompensa-vicio",
-   "ficheiro": null,
-   "pt": 4,
-   "en": 2,
-   "total": 6,
-   "abertos_pt": 3,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-09": {
-     "abertos_pt": 1
-    },
-    "2026-10-23": {
-     "abertos_pt": 1
-    },
-    "2026-10-24": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "abertos_en": 1,
-     "descarregados_en": 1
-    },
-    "2026-10-07": {
-     "descarregados_pt": 1
     }
    }
   },
@@ -1927,35 +2018,6 @@
    }
   },
   {
-   "id": "sal-agua-eletrolitos",
-   "ficheiro": null,
-   "pt": 4,
-   "en": 2,
-   "total": 6,
-   "abertos_pt": 3,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-10": {
-     "abertos_pt": 1
-    },
-    "2026-10-22": {
-     "abertos_pt": 1
-    },
-    "2026-10-23": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "descarregados_pt": 1
-    },
-    "2026-10-07": {
-     "abertos_en": 1,
-     "descarregados_en": 1
-    }
-   }
-  },
-  {
    "id": "sensores-nutrientes-autofagia",
    "ficheiro": null,
    "pt": 4,
@@ -2043,6 +2105,34 @@
    }
   },
   {
+   "id": "velocidade-processamento-tempo-reacao",
+   "ficheiro": null,
+   "pt": 4,
+   "en": 2,
+   "total": 6,
+   "abertos_pt": 3,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-10": {
+     "abertos_pt": 1
+    },
+    "2027-01-01": {
+     "abertos_pt": 2
+    },
+    "2026-10-09": {
+     "descarregados_pt": 1
+    },
+    "2026-10-08": {
+     "abertos_en": 1
+    },
+    "2026-10-07": {
+     "descarregados_en": 1
+    }
+   }
+  },
+  {
    "id": "andropausa-envelhecimento-reprodutivo",
    "ficheiro": null,
    "pt": 3,
@@ -2091,6 +2181,32 @@
     "2026-10-07": {
      "abertos_en": 1,
      "descarregados_en": 1
+    }
+   }
+  },
+  {
+   "id": "aorta-aneurismas",
+   "ficheiro": null,
+   "pt": 3,
+   "en": 2,
+   "total": 5,
+   "abertos_pt": 2,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-10": {
+     "abertos_pt": 1
+    },
+    "2027-01-01": {
+     "abertos_pt": 1
+    },
+    "2026-10-08": {
+     "descarregados_pt": 1,
+     "descarregados_en": 1
+    },
+    "2026-10-07": {
+     "abertos_en": 1
     }
    }
   },
@@ -2269,32 +2385,6 @@
     },
     "2026-10-07": {
      "descarregados_pt": 1
-    }
-   }
-  },
-  {
-   "id": "enxaqueca-cefaleias",
-   "ficheiro": null,
-   "pt": 3,
-   "en": 2,
-   "total": 5,
-   "abertos_pt": 2,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-10": {
-     "abertos_pt": 1
-    },
-    "2026-10-23": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "descarregados_pt": 1,
-     "descarregados_en": 1
-    },
-    "2026-10-07": {
-     "abertos_en": 1
     }
    }
   },
@@ -3161,29 +3251,6 @@
    }
   },
   {
-   "id": "aorta-aneurismas",
-   "ficheiro": null,
-   "pt": 2,
-   "en": 2,
-   "total": 4,
-   "abertos_pt": 1,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-10": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "descarregados_pt": 1,
-     "descarregados_en": 1
-    },
-    "2026-10-07": {
-     "abertos_en": 1
-    }
-   }
-  },
-  {
    "id": "atencao-phda",
    "ficheiro": null,
    "pt": 2,
@@ -3249,29 +3316,6 @@
     "2026-10-07": {
      "descarregados_pt": 1,
      "descarregados_en": 1
-    }
-   }
-  },
-  {
-   "id": "celulas-estaminais-regeneracao",
-   "ficheiro": null,
-   "pt": 2,
-   "en": 2,
-   "total": 4,
-   "abertos_pt": 1,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-09": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "descarregados_pt": 1,
-     "descarregados_en": 1
-    },
-    "2026-10-07": {
-     "abertos_en": 1
     }
    }
   },
@@ -3596,31 +3640,6 @@
    }
   },
   {
-   "id": "velocidade-processamento-tempo-reacao",
-   "ficheiro": null,
-   "pt": 2,
-   "en": 2,
-   "total": 4,
-   "abertos_pt": 1,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-10": {
-     "abertos_pt": 1
-    },
-    "2026-10-09": {
-     "descarregados_pt": 1
-    },
-    "2026-10-08": {
-     "abertos_en": 1
-    },
-    "2026-10-07": {
-     "descarregados_en": 1
-    }
-   }
-  },
-  {
    "id": "alimentos-longevidade-173",
    "ficheiro": null,
    "pt": 1,
@@ -3822,12 +3841,13 @@
    "tipo": "android",
    "nome": "Samsung Galaxy S25 Ultra",
    "estimativa": false,
-   "visitas": 9,
+   "visitas": 10,
    "por_dia": {
     "2026-10-15": 2,
     "2026-10-19": 1,
     "2026-12-04": 3,
-    "2026-12-21": 3
+    "2026-12-21": 3,
+    "2027-01-01": 1
    }
   },
   {
@@ -4065,7 +4085,7 @@
   {
    "id": "US",
    "nome": "United States",
-   "visitas": 91,
+   "visitas": 94,
    "por_dia": {
     "2026-12-04": 4,
     "2026-12-03": 4,
@@ -4089,13 +4109,15 @@
     "2026-10-05": 22,
     "2026-10-04": 5,
     "2026-12-20": 1,
-    "2026-12-21": 1
+    "2026-12-21": 1,
+    "2027-01-01": 3,
+    "2026-12-31": 3
    }
   },
   {
    "id": "PT",
    "nome": "Portugal",
-   "visitas": 60,
+   "visitas": 61,
    "por_dia": {
     "2026-10-19": 1,
     "2026-10-18": 1,
@@ -4109,8 +4131,8 @@
     "2026-10-04": 5,
     "2026-12-20": 3,
     "2026-12-21": 3,
-    "2027-01-01": 7,
-    "2026-12-31": 7
+    "2027-01-01": 8,
+    "2026-12-31": 8
    }
   },
   {
@@ -4191,12 +4213,33 @@
   {
    "id": "GB",
    "nome": "United Kingdom",
-   "visitas": 3,
+   "visitas": 5,
    "por_dia": {
     "2026-10-24": 1,
     "2026-10-23": 2,
     "2026-10-22": 2,
-    "2026-10-21": 1
+    "2026-10-21": 1,
+    "2027-01-01": 2,
+    "2026-12-31": 2
+   }
+  },
+  {
+   "id": "FR",
+   "nome": "France",
+   "visitas": 3,
+   "por_dia": {
+    "2026-12-14": 1,
+    "2027-01-01": 2,
+    "2026-12-31": 2
+   }
+  },
+  {
+   "id": "TW",
+   "nome": "Taiwan",
+   "visitas": 3,
+   "por_dia": {
+    "2027-01-01": 3,
+    "2026-12-31": 3
    }
   },
   {
@@ -4247,14 +4290,6 @@
    "visitas": 1,
    "por_dia": {
     "2026-10-04": 1
-   }
-  },
-  {
-   "id": "FR",
-   "nome": "France",
-   "visitas": 1,
-   "por_dia": {
-    "2026-12-14": 1
    }
   },
   {
@@ -4369,7 +4404,7 @@
   {
    "id": "Chrome",
    "nome": "Chrome",
-   "visitas": 734,
+   "visitas": 745,
    "por_dia": {
     "2026-12-04": 16,
     "2026-12-03": 16,
@@ -4401,8 +4436,8 @@
     "2026-12-16": 7,
     "2026-12-20": 4,
     "2026-12-21": 4,
-    "2027-01-01": 7,
-    "2026-12-31": 7
+    "2027-01-01": 18,
+    "2026-12-31": 18
    }
   },
   {
@@ -4470,7 +4505,7 @@
   {
    "id": "macOS",
    "nome": "macOS",
-   "visitas": 307,
+   "visitas": 317,
    "por_dia": {
     "2026-10-26": 5,
     "2026-10-25": 5,
@@ -4493,7 +4528,9 @@
     "2026-10-05": 1,
     "2026-10-04": 1,
     "2026-12-14": 1,
-    "2026-12-15": 1
+    "2026-12-15": 1,
+    "2027-01-01": 10,
+    "2026-12-31": 10
    }
   },
   {
@@ -4523,7 +4560,7 @@
   {
    "id": "Android",
    "nome": "Android",
-   "visitas": 40,
+   "visitas": 41,
    "por_dia": {
     "2026-12-04": 14,
     "2026-12-03": 14,
@@ -4538,7 +4575,9 @@
     "2026-10-05": 13,
     "2026-10-04": 5,
     "2026-12-20": 3,
-    "2026-12-21": 3
+    "2026-12-21": 3,
+    "2027-01-01": 1,
+    "2026-12-31": 1
    }
   },
   {
@@ -4570,7 +4609,7 @@
   {
    "id": "phone",
    "nome": "phone",
-   "visitas": 30,
+   "visitas": 31,
    "por_dia": {
     "2026-12-09": 1,
     "2026-12-08": 1,
@@ -4589,7 +4628,9 @@
     "2026-10-05": 9,
     "2026-10-04": 2,
     "2026-12-20": 3,
-    "2026-12-21": 3
+    "2026-12-21": 3,
+    "2027-01-01": 1,
+    "2026-12-31": 1
    }
   },
   {
@@ -4641,7 +4682,7 @@
   {
    "id": "unknown",
    "nome": "unknown",
-   "visitas": 672,
+   "visitas": 682,
    "por_dia": {
     "2026-12-04": 9,
     "2026-12-03": 9,
@@ -4669,7 +4710,9 @@
     "2026-10-04": 12,
     "2026-12-14": 1,
     "2026-12-15": 3,
-    "2026-12-16": 2
+    "2026-12-16": 2,
+    "2027-01-01": 10,
+    "2026-12-31": 10
    }
   }
  ],
@@ -4677,7 +4720,7 @@
   {
    "id": "(desconhecido)",
    "nome": "(desconhecido)",
-   "visitas": 672,
+   "visitas": 682,
    "por_dia": {
     "2026-12-04": 6,
     "2026-11-27": 19,
@@ -4700,13 +4743,13 @@
     "2026-10-04": 3,
     "2026-12-16": 7,
     "2026-12-21": 3,
-    "2027-01-01": 7
+    "2027-01-01": 17
    }
   },
   {
    "id": "https://imortalistas.com",
    "nome": "imortalistas.com",
-   "visitas": 10,
+   "visitas": 11,
    "por_dia": {
     "2026-12-09": 1,
     "2026-12-04": 1,
@@ -4716,7 +4759,8 @@
     "2026-10-15": 2,
     "2026-10-14": 1,
     "2026-10-11": 1,
-    "2026-12-14": 1
+    "2026-12-14": 1,
+    "2027-01-01": 1
    }
   },
   {
@@ -6079,17 +6123,18 @@
     },
     {
      "dia": "2027-01-01",
-     "visitas": 7,
+     "visitas": 8,
      "aberturas": 0
     }
    ],
    "paginas": [
     {
      "path": "/inicio.html",
-     "visitas": 5,
+     "visitas": 6,
      "por_dia": {
       "2026-10-15": 2,
       "2026-10-19": 1,
+      "2027-01-01": 1,
       "2026-10-06": 2
      }
     },
@@ -6384,6 +6429,19 @@
    ],
    "aparelhos": [
     {
+     "id": "android/samsung-galaxy-s25-ultra",
+     "tipo": "android",
+     "nome": "Samsung Galaxy S25 Ultra",
+     "estimativa": false,
+     "visitas": 7,
+     "por_dia": {
+      "2026-10-15": 2,
+      "2026-10-19": 1,
+      "2026-12-21": 3,
+      "2027-01-01": 1
+     }
+    },
+    {
      "id": "computador/windows-11-chrome",
      "tipo": "computador",
      "nome": "Windows 11 · Chrome",
@@ -6391,18 +6449,6 @@
      "visitas": 7,
      "por_dia": {
       "2027-01-01": 7
-     }
-    },
-    {
-     "id": "android/samsung-galaxy-s25-ultra",
-     "tipo": "android",
-     "nome": "Samsung Galaxy S25 Ultra",
-     "estimativa": false,
-     "visitas": 6,
-     "por_dia": {
-      "2026-10-15": 2,
-      "2026-10-19": 1,
-      "2026-12-21": 3
      }
     },
     {
@@ -6449,12 +6495,12 @@
    ],
    "aparelhos_desde": "2026-10-03",
    "total": {
-    "visitas": 23,
-    "visitas_30d": 10,
-    "visitas_90d": 18,
+    "visitas": 24,
+    "visitas_30d": 11,
+    "visitas_90d": 19,
     "aberturas_pdf": 15,
-    "visitas_hoje": 7,
-    "visitas_7d": 7,
+    "visitas_hoje": 8,
+    "visitas_7d": 8,
     "aberturas_hoje": 0,
     "aberturas_7d": 0,
     "aberturas_30d": 0,
@@ -6467,7 +6513,7 @@
     {
      "id": "PT",
      "nome": "Portugal",
-     "visitas": 60,
+     "visitas": 61,
      "por_dia": {
       "2026-10-19": 1,
       "2026-10-18": 1,
@@ -6481,8 +6527,8 @@
       "2026-10-04": 5,
       "2026-12-20": 3,
       "2026-12-21": 3,
-      "2027-01-01": 7,
-      "2026-12-31": 7
+      "2027-01-01": 8,
+      "2026-12-31": 8
      }
     }
    ]
@@ -6937,7 +6983,7 @@
     {
      "dia": "2027-01-01",
      "visitas": 0,
-     "aberturas": 0
+     "aberturas": 10
     }
    ],
    "paginas": [
@@ -7551,6 +7597,70 @@
      }
     },
     {
+     "id": "impulsividade-recompensa-vicio",
+     "ficheiro": null,
+     "pt": 6,
+     "en": 2,
+     "total": 8,
+     "abertos_pt": 5,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-09": {
+       "abertos_pt": 1
+      },
+      "2026-10-23": {
+       "abertos_pt": 1
+      },
+      "2026-10-24": {
+       "abertos_pt": 1
+      },
+      "2027-01-01": {
+       "abertos_pt": 2
+      },
+      "2026-10-08": {
+       "abertos_en": 1,
+       "descarregados_en": 1
+      },
+      "2026-10-07": {
+       "descarregados_pt": 1
+      }
+     }
+    },
+    {
+     "id": "sal-agua-eletrolitos",
+     "ficheiro": null,
+     "pt": 6,
+     "en": 2,
+     "total": 8,
+     "abertos_pt": 5,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-10": {
+       "abertos_pt": 1
+      },
+      "2026-10-22": {
+       "abertos_pt": 1
+      },
+      "2026-10-23": {
+       "abertos_pt": 1
+      },
+      "2027-01-01": {
+       "abertos_pt": 2
+      },
+      "2026-10-08": {
+       "descarregados_pt": 1
+      },
+      "2026-10-07": {
+       "abertos_en": 1,
+       "descarregados_en": 1
+      }
+     }
+    },
+    {
      "id": "alergias-asma-atopia",
      "ficheiro": null,
      "pt": 4,
@@ -7626,6 +7736,32 @@
        "abertos_en": 1,
        "descarregados_pt": 1,
        "descarregados_en": 1
+      }
+     }
+    },
+    {
+     "id": "celulas-estaminais-regeneracao",
+     "ficheiro": null,
+     "pt": 4,
+     "en": 2,
+     "total": 6,
+     "abertos_pt": 3,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-09": {
+       "abertos_pt": 1
+      },
+      "2027-01-01": {
+       "abertos_pt": 2
+      },
+      "2026-10-08": {
+       "descarregados_pt": 1,
+       "descarregados_en": 1
+      },
+      "2026-10-07": {
+       "abertos_en": 1
       }
      }
     },
@@ -7713,6 +7849,35 @@
       "2026-10-07": {
        "descarregados_pt": 1,
        "descarregados_en": 1
+      }
+     }
+    },
+    {
+     "id": "enxaqueca-cefaleias",
+     "ficheiro": null,
+     "pt": 4,
+     "en": 2,
+     "total": 6,
+     "abertos_pt": 3,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-10": {
+       "abertos_pt": 1
+      },
+      "2026-10-23": {
+       "abertos_pt": 1
+      },
+      "2027-01-01": {
+       "abertos_pt": 1
+      },
+      "2026-10-08": {
+       "descarregados_pt": 1,
+       "descarregados_en": 1
+      },
+      "2026-10-07": {
+       "abertos_en": 1
       }
      }
     },
@@ -7825,35 +7990,6 @@
        "abertos_en": 1,
        "descarregados_pt": 1,
        "descarregados_en": 1
-      }
-     }
-    },
-    {
-     "id": "impulsividade-recompensa-vicio",
-     "ficheiro": null,
-     "pt": 4,
-     "en": 2,
-     "total": 6,
-     "abertos_pt": 3,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-09": {
-       "abertos_pt": 1
-      },
-      "2026-10-23": {
-       "abertos_pt": 1
-      },
-      "2026-10-24": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "abertos_en": 1,
-       "descarregados_en": 1
-      },
-      "2026-10-07": {
-       "descarregados_pt": 1
       }
      }
     },
@@ -8171,35 +8307,6 @@
      }
     },
     {
-     "id": "sal-agua-eletrolitos",
-     "ficheiro": null,
-     "pt": 4,
-     "en": 2,
-     "total": 6,
-     "abertos_pt": 3,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-10": {
-       "abertos_pt": 1
-      },
-      "2026-10-22": {
-       "abertos_pt": 1
-      },
-      "2026-10-23": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "descarregados_pt": 1
-      },
-      "2026-10-07": {
-       "abertos_en": 1,
-       "descarregados_en": 1
-      }
-     }
-    },
-    {
      "id": "sensores-nutrientes-autofagia",
      "ficheiro": null,
      "pt": 4,
@@ -8287,6 +8394,34 @@
      }
     },
     {
+     "id": "velocidade-processamento-tempo-reacao",
+     "ficheiro": null,
+     "pt": 4,
+     "en": 2,
+     "total": 6,
+     "abertos_pt": 3,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-10": {
+       "abertos_pt": 1
+      },
+      "2027-01-01": {
+       "abertos_pt": 2
+      },
+      "2026-10-09": {
+       "descarregados_pt": 1
+      },
+      "2026-10-08": {
+       "abertos_en": 1
+      },
+      "2026-10-07": {
+       "descarregados_en": 1
+      }
+     }
+    },
+    {
      "id": "andropausa-envelhecimento-reprodutivo",
      "ficheiro": null,
      "pt": 3,
@@ -8335,6 +8470,32 @@
       "2026-10-07": {
        "abertos_en": 1,
        "descarregados_en": 1
+      }
+     }
+    },
+    {
+     "id": "aorta-aneurismas",
+     "ficheiro": null,
+     "pt": 3,
+     "en": 2,
+     "total": 5,
+     "abertos_pt": 2,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-10": {
+       "abertos_pt": 1
+      },
+      "2027-01-01": {
+       "abertos_pt": 1
+      },
+      "2026-10-08": {
+       "descarregados_pt": 1,
+       "descarregados_en": 1
+      },
+      "2026-10-07": {
+       "abertos_en": 1
       }
      }
     },
@@ -8539,32 +8700,6 @@
       "2026-10-07": {
        "abertos_en": 1,
        "descarregados_en": 1
-      }
-     }
-    },
-    {
-     "id": "enxaqueca-cefaleias",
-     "ficheiro": null,
-     "pt": 3,
-     "en": 2,
-     "total": 5,
-     "abertos_pt": 2,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-10": {
-       "abertos_pt": 1
-      },
-      "2026-10-23": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "descarregados_pt": 1,
-       "descarregados_en": 1
-      },
-      "2026-10-07": {
-       "abertos_en": 1
       }
      }
     },
@@ -9455,29 +9590,6 @@
      }
     },
     {
-     "id": "aorta-aneurismas",
-     "ficheiro": null,
-     "pt": 2,
-     "en": 2,
-     "total": 4,
-     "abertos_pt": 1,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-10": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "descarregados_pt": 1,
-       "descarregados_en": 1
-      },
-      "2026-10-07": {
-       "abertos_en": 1
-      }
-     }
-    },
-    {
      "id": "atencao-phda",
      "ficheiro": null,
      "pt": 2,
@@ -9558,29 +9670,6 @@
      "descarregados_en": 1,
      "por_dia": {
       "2026-10-23": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "descarregados_pt": 1,
-       "descarregados_en": 1
-      },
-      "2026-10-07": {
-       "abertos_en": 1
-      }
-     }
-    },
-    {
-     "id": "celulas-estaminais-regeneracao",
-     "ficheiro": null,
-     "pt": 2,
-     "en": 2,
-     "total": 4,
-     "abertos_pt": 1,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-09": {
        "abertos_pt": 1
       },
       "2026-10-08": {
@@ -9959,31 +10048,6 @@
       "2026-10-07": {
        "abertos_en": 1,
        "descarregados_pt": 1
-      }
-     }
-    },
-    {
-     "id": "velocidade-processamento-tempo-reacao",
-     "ficheiro": null,
-     "pt": 2,
-     "en": 2,
-     "total": 4,
-     "abertos_pt": 1,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-10": {
-       "abertos_pt": 1
-      },
-      "2026-10-09": {
-       "descarregados_pt": 1
-      },
-      "2026-10-08": {
-       "abertos_en": 1
-      },
-      "2026-10-07": {
-       "descarregados_en": 1
       }
      }
     },
@@ -10397,15 +10461,15 @@
     "visitas": 61,
     "visitas_30d": 15,
     "visitas_90d": 58,
-    "aberturas_pdf": 646,
+    "aberturas_pdf": 656,
     "visitas_hoje": 0,
     "visitas_7d": 0,
-    "aberturas_hoje": 0,
-    "aberturas_7d": 0,
-    "aberturas_30d": 12,
-    "pdf_abertos": 400,
+    "aberturas_hoje": 10,
+    "aberturas_7d": 10,
+    "aberturas_30d": 22,
+    "pdf_abertos": 410,
     "pdf_descarregados": 246,
-    "pdf_pt": 367,
+    "pdf_pt": 377,
     "pdf_en": 279
    },
    "paises": [
@@ -10439,7 +10503,7 @@
     {
      "id": "US",
      "nome": "United States",
-     "visitas": 91,
+     "visitas": 94,
      "por_dia": {
       "2026-12-04": 4,
       "2026-12-03": 4,
@@ -10463,7 +10527,9 @@
       "2026-10-05": 22,
       "2026-10-04": 5,
       "2026-12-20": 1,
-      "2026-12-21": 1
+      "2026-12-21": 1,
+      "2027-01-01": 3,
+      "2026-12-31": 3
      }
     },
     {
@@ -10544,12 +10610,33 @@
     {
      "id": "GB",
      "nome": "United Kingdom",
-     "visitas": 3,
+     "visitas": 5,
      "por_dia": {
       "2026-10-24": 1,
       "2026-10-23": 2,
       "2026-10-22": 2,
-      "2026-10-21": 1
+      "2026-10-21": 1,
+      "2027-01-01": 2,
+      "2026-12-31": 2
+     }
+    },
+    {
+     "id": "FR",
+     "nome": "France",
+     "visitas": 3,
+     "por_dia": {
+      "2026-12-14": 1,
+      "2027-01-01": 2,
+      "2026-12-31": 2
+     }
+    },
+    {
+     "id": "TW",
+     "nome": "Taiwan",
+     "visitas": 3,
+     "por_dia": {
+      "2027-01-01": 3,
+      "2026-12-31": 3
      }
     },
     {
@@ -10600,14 +10687,6 @@
      "visitas": 1,
      "por_dia": {
       "2026-10-04": 1
-     }
-    },
-    {
-     "id": "FR",
-     "nome": "France",
-     "visitas": 1,
-     "por_dia": {
-      "2026-12-14": 1
      }
     },
     {
