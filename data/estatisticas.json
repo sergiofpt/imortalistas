@@ -1,15 +1,15 @@
 {
  "versao": 1,
- "atualizado_em": "2027-01-01T02:03:35Z",
+ "atualizado_em": "2027-01-01T09:53:03Z",
  "desde": "2026-10-01",
  "descarregados_desde": "2026-10-03",
  "total": {
-  "visitas": 91,
-  "visitas_30d": 18,
-  "visitas_90d": 69,
+  "visitas": 97,
+  "visitas_30d": 24,
+  "visitas_90d": 75,
   "aberturas_pdf": 672,
-  "visitas_hoje": 0,
-  "visitas_7d": 0,
+  "visitas_hoje": 6,
+  "visitas_7d": 6,
   "aberturas_hoje": 0,
   "aberturas_7d": 0,
   "aberturas_30d": 12,
@@ -466,7 +466,7 @@
   },
   {
    "dia": "2027-01-01",
-   "visitas": 0,
+   "visitas": 6,
    "aberturas": 0
   }
  ],
@@ -519,10 +519,11 @@
   },
   {
    "path": "/analises.html",
-   "visitas": 4,
+   "visitas": 5,
    "por_dia": {
     "2026-12-16": 1,
     "2026-12-21": 2,
+    "2027-01-01": 1,
     "2026-10-10": 1
    }
   },
@@ -546,17 +547,35 @@
   },
   {
    "path": "/origem.html",
-   "visitas": 3,
+   "visitas": 4,
    "por_dia": {
-    "2026-10-09": 3
+    "2026-10-09": 3,
+    "2027-01-01": 1
    }
   },
   {
    "path": "/suplementos.html",
-   "visitas": 3,
+   "visitas": 4,
    "por_dia": {
     "2026-12-16": 1,
     "2026-12-21": 1,
+    "2027-01-01": 1,
+    "2026-10-09": 1
+   }
+  },
+  {
+   "path": "/exames.html",
+   "visitas": 2,
+   "por_dia": {
+    "2026-12-16": 1,
+    "2027-01-01": 1
+   }
+  },
+  {
+   "path": "/terapias.html",
+   "visitas": 2,
+   "por_dia": {
+    "2027-01-01": 1,
     "2026-10-09": 1
    }
   },
@@ -575,21 +594,14 @@
    }
   },
   {
-   "path": "/exames.html",
+   "path": "/estudos.html",
    "visitas": 1,
    "por_dia": {
-    "2026-12-16": 1
+    "2027-01-01": 1
    }
   },
   {
    "path": "/pele-cabelo.html",
-   "visitas": 1,
-   "por_dia": {
-    "2026-10-09": 1
-   }
-  },
-  {
-   "path": "/terapias.html",
    "visitas": 1,
    "por_dia": {
     "2026-10-09": 1
@@ -3825,6 +3837,18 @@
    }
   },
   {
+   "id": "computador/windows-11-chrome",
+   "tipo": "computador",
+   "nome": "Windows 11 · Chrome",
+   "estimativa": false,
+   "visitas": 8,
+   "por_dia": {
+    "2026-10-03": 1,
+    "2026-10-06": 1,
+    "2027-01-01": 6
+   }
+  },
+  {
    "id": "android/samsung-galaxy-s24",
    "tipo": "android",
    "nome": "Samsung Galaxy S24",
@@ -3900,17 +3924,6 @@
    "por_dia": {
     "2026-11-11": 2,
     "2026-12-09": 1
-   }
-  },
-  {
-   "id": "computador/windows-11-chrome",
-   "tipo": "computador",
-   "nome": "Windows 11 · Chrome",
-   "estimativa": false,
-   "visitas": 2,
-   "por_dia": {
-    "2026-10-03": 1,
-    "2026-10-06": 1
    }
   },
   {
@@ -4075,7 +4088,7 @@
   {
    "id": "PT",
    "nome": "Portugal",
-   "visitas": 53,
+   "visitas": 59,
    "por_dia": {
     "2026-10-19": 1,
     "2026-10-18": 1,
@@ -4088,7 +4101,9 @@
     "2026-10-05": 8,
     "2026-10-04": 5,
     "2026-12-20": 3,
-    "2026-12-21": 3
+    "2026-12-21": 3,
+    "2027-01-01": 6,
+    "2026-12-31": 6
    }
   },
   {
@@ -4347,7 +4362,7 @@
   {
    "id": "Chrome",
    "nome": "Chrome",
-   "visitas": 727,
+   "visitas": 733,
    "por_dia": {
     "2026-12-04": 16,
     "2026-12-03": 16,
@@ -4378,7 +4393,9 @@
     "2026-12-15": 8,
     "2026-12-16": 7,
     "2026-12-20": 4,
-    "2026-12-21": 4
+    "2026-12-21": 4,
+    "2027-01-01": 6,
+    "2026-12-31": 6
    }
   },
   {
@@ -4415,7 +4432,7 @@
   {
    "id": "Windows",
    "nome": "Windows",
-   "visitas": 358,
+   "visitas": 364,
    "por_dia": {
     "2026-12-04": 2,
     "2026-12-03": 2,
@@ -4438,7 +4455,9 @@
     "2026-10-07": 195,
     "2026-10-06": 109,
     "2026-10-05": 11,
-    "2026-10-04": 6
+    "2026-10-04": 6,
+    "2027-01-01": 6,
+    "2026-12-31": 6
    }
   },
   {
@@ -4584,7 +4603,7 @@
   {
    "id": "desktop",
    "nome": "desktop",
-   "visitas": 48,
+   "visitas": 54,
    "por_dia": {
     "2026-10-11": 1,
     "2026-10-10": 3,
@@ -4596,7 +4615,9 @@
     "2026-10-04": 1,
     "2026-12-14": 1,
     "2026-12-15": 5,
-    "2026-12-16": 5
+    "2026-12-16": 5,
+    "2027-01-01": 6,
+    "2026-12-31": 6
    }
   },
   {
@@ -4649,7 +4670,7 @@
   {
    "id": "(desconhecido)",
    "nome": "(desconhecido)",
-   "visitas": 665,
+   "visitas": 671,
    "por_dia": {
     "2026-12-04": 6,
     "2026-11-27": 19,
@@ -4671,7 +4692,8 @@
     "2026-10-05": 9,
     "2026-10-04": 3,
     "2026-12-16": 7,
-    "2026-12-21": 3
+    "2026-12-21": 3,
+    "2027-01-01": 6
    }
   },
   {
@@ -6050,7 +6072,7 @@
     },
     {
      "dia": "2027-01-01",
-     "visitas": 0,
+     "visitas": 6,
      "aberturas": 0
     }
    ],
@@ -6073,23 +6095,47 @@
     },
     {
      "path": "/origem.html",
-     "visitas": 3,
+     "visitas": 4,
      "por_dia": {
-      "2026-10-09": 3
+      "2026-10-09": 3,
+      "2027-01-01": 1
      }
     },
     {
      "path": "/analises.html",
-     "visitas": 2,
+     "visitas": 3,
      "por_dia": {
-      "2026-12-21": 2
+      "2026-12-21": 2,
+      "2027-01-01": 1
      }
     },
     {
      "path": "/suplementos.html",
+     "visitas": 2,
+     "por_dia": {
+      "2026-12-21": 1,
+      "2027-01-01": 1
+     }
+    },
+    {
+     "path": "/estudos.html",
      "visitas": 1,
      "por_dia": {
-      "2026-12-21": 1
+      "2027-01-01": 1
+     }
+    },
+    {
+     "path": "/exames.html",
+     "visitas": 1,
+     "por_dia": {
+      "2027-01-01": 1
+     }
+    },
+    {
+     "path": "/terapias.html",
+     "visitas": 1,
+     "por_dia": {
+      "2027-01-01": 1
      }
     }
    ],
@@ -6336,6 +6382,16 @@
      }
     },
     {
+     "id": "computador/windows-11-chrome",
+     "tipo": "computador",
+     "nome": "Windows 11 · Chrome",
+     "estimativa": false,
+     "visitas": 6,
+     "por_dia": {
+      "2027-01-01": 6
+     }
+    },
+    {
      "id": "android/samsung-galaxy-a55",
      "tipo": "android",
      "nome": "Samsung Galaxy A55",
@@ -6379,12 +6435,12 @@
    ],
    "aparelhos_desde": "2026-10-03",
    "total": {
-    "visitas": 16,
-    "visitas_30d": 3,
-    "visitas_90d": 11,
+    "visitas": 22,
+    "visitas_30d": 9,
+    "visitas_90d": 17,
     "aberturas_pdf": 15,
-    "visitas_hoje": 0,
-    "visitas_7d": 0,
+    "visitas_hoje": 6,
+    "visitas_7d": 6,
     "aberturas_hoje": 0,
     "aberturas_7d": 0,
     "aberturas_30d": 0,
@@ -6397,7 +6453,7 @@
     {
      "id": "PT",
      "nome": "Portugal",
-     "visitas": 53,
+     "visitas": 59,
      "por_dia": {
       "2026-10-19": 1,
       "2026-10-18": 1,
@@ -6410,7 +6466,9 @@
       "2026-10-05": 8,
       "2026-10-04": 5,
       "2026-12-20": 3,
-      "2026-12-21": 3
+      "2026-12-21": 3,
+      "2027-01-01": 6,
+      "2026-12-31": 6
      }
     }
    ]
