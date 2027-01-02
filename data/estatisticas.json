@@ -1,29 +1,24 @@
 {
  "versao": 1,
- "atualizado_em": "2027-01-01T23:47:43Z",
+ "atualizado_em": "2027-01-02T05:51:17Z",
  "desde": "2026-10-01",
  "descarregados_desde": "2026-10-03",
  "total": {
-  "visitas": 99,
-  "visitas_30d": 26,
-  "visitas_90d": 77,
-  "aberturas_pdf": 682,
-  "visitas_hoje": 8,
-  "visitas_7d": 8,
-  "aberturas_hoje": 10,
-  "aberturas_7d": 10,
-  "aberturas_30d": 22,
-  "pdf_abertos": 436,
+  "visitas": 101,
+  "visitas_30d": 28,
+  "visitas_90d": 76,
+  "aberturas_pdf": 734,
+  "visitas_hoje": 2,
+  "visitas_7d": 10,
+  "aberturas_hoje": 52,
+  "aberturas_7d": 62,
+  "aberturas_30d": 74,
+  "pdf_abertos": 488,
   "pdf_descarregados": 246,
-  "pdf_pt": 401,
+  "pdf_pt": 453,
   "pdf_en": 281
  },
  "dias": [
-  {
-   "dia": "2026-10-04",
-   "visitas": 3,
-   "aberturas": 3
-  },
   {
    "dia": "2026-10-05",
    "visitas": 0,
@@ -468,6 +463,11 @@
    "dia": "2027-01-01",
    "visitas": 8,
    "aberturas": 10
+  },
+  {
+   "dia": "2027-01-02",
+   "visitas": 2,
+   "aberturas": 52
   }
  ],
  "paginas": [
@@ -565,25 +565,27 @@
    }
   },
   {
-   "path": "/exames.html",
-   "visitas": 2,
-   "por_dia": {
-    "2026-12-16": 1,
-    "2027-01-01": 1
-   }
-  },
-  {
    "path": "/terapias.html",
-   "visitas": 2,
+   "visitas": 3,
    "por_dia": {
     "2027-01-01": 1,
+    "2027-01-02": 1,
     "2026-10-09": 1
    }
   },
   {
    "path": "/claude.html",
-   "visitas": 1,
+   "visitas": 2,
    "por_dia": {
+    "2027-01-01": 1,
+    "2027-01-02": 1
+   }
+  },
+  {
+   "path": "/exames.html",
+   "visitas": 2,
+   "por_dia": {
+    "2026-12-16": 1,
     "2027-01-01": 1
    }
   },
@@ -627,10 +629,10 @@
   {
    "id": "imortalidade",
    "ficheiro": null,
-   "pt": 13,
+   "pt": 15,
    "en": 9,
-   "total": 22,
-   "abertos_pt": 11,
+   "total": 24,
+   "abertos_pt": 13,
    "abertos_en": 6,
    "descarregados_pt": 2,
    "descarregados_en": 3,
@@ -660,6 +662,9 @@
     },
     "2026-12-16": {
      "abertos_pt": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 2
     },
     "2026-10-07": {
      "abertos_en": 1,
@@ -722,6 +727,47 @@
    }
   },
   {
+   "id": "cancros-um-a-um",
+   "ficheiro": null,
+   "pt": 6,
+   "en": 7,
+   "total": 13,
+   "abertos_pt": 5,
+   "abertos_en": 5,
+   "descarregados_pt": 1,
+   "descarregados_en": 2,
+   "por_dia": {
+    "2026-10-07": {
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1
+    },
+    "2026-10-08": {
+     "abertos_en": 1
+    },
+    "2026-10-15": {
+     "abertos_en": 1
+    },
+    "2026-10-16": {
+     "abertos_en": 1,
+     "descarregados_en": 1
+    },
+    "2026-10-17": {
+     "abertos_pt": 1,
+     "abertos_en": 1
+    },
+    "2026-10-03": {
+     "abertos_pt": 1
+    },
+    "2026-10-09": {
+     "abertos_pt": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 2
+    }
+   }
+  },
+  {
    "id": "personalidade-tracos-psicologicos",
    "ficheiro": null,
    "pt": 3,
@@ -751,10 +797,10 @@
   {
    "id": "bexiga-funcao-urinaria",
    "ficheiro": null,
-   "pt": 6,
+   "pt": 7,
    "en": 5,
-   "total": 11,
-   "abertos_pt": 4,
+   "total": 12,
+   "abertos_pt": 5,
    "abertos_en": 3,
    "descarregados_pt": 2,
    "descarregados_en": 2,
@@ -774,6 +820,9 @@
      "abertos_pt": 1,
      "abertos_en": 1
     },
+    "2027-01-02": {
+     "abertos_pt": 1
+    },
     "2026-10-07": {
      "abertos_en": 1
     },
@@ -783,54 +832,16 @@
     },
     "2026-10-16": {
      "descarregados_en": 1
-    }
-   }
-  },
-  {
-   "id": "cancros-um-a-um",
-   "ficheiro": null,
-   "pt": 4,
-   "en": 7,
-   "total": 11,
-   "abertos_pt": 3,
-   "abertos_en": 5,
-   "descarregados_pt": 1,
-   "descarregados_en": 2,
-   "por_dia": {
-    "2026-10-07": {
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1
-    },
-    "2026-10-08": {
-     "abertos_en": 1
-    },
-    "2026-10-15": {
-     "abertos_en": 1
-    },
-    "2026-10-16": {
-     "abertos_en": 1,
-     "descarregados_en": 1
-    },
-    "2026-10-17": {
-     "abertos_pt": 1,
-     "abertos_en": 1
-    },
-    "2026-10-03": {
-     "abertos_pt": 1
-    },
-    "2026-10-09": {
-     "abertos_pt": 1
     }
    }
   },
   {
    "id": "suprarrenais-cortisol",
    "ficheiro": null,
-   "pt": 6,
+   "pt": 7,
    "en": 5,
-   "total": 11,
-   "abertos_pt": 3,
+   "total": 12,
+   "abertos_pt": 4,
    "abertos_en": 2,
    "descarregados_pt": 3,
    "descarregados_en": 3,
@@ -842,6 +853,9 @@
      "abertos_pt": 1
     },
     "2026-10-24": {
+     "abertos_pt": 1
+    },
+    "2027-01-02": {
      "abertos_pt": 1
     },
     "2026-10-08": {
@@ -859,6 +873,45 @@
     "2026-10-07": {
      "abertos_en": 1,
      "descarregados_en": 1
+    }
+   }
+  },
+  {
+   "id": "avc-pequenos-vasos-cerebrais",
+   "ficheiro": null,
+   "pt": 7,
+   "en": 4,
+   "total": 11,
+   "abertos_pt": 6,
+   "abertos_en": 2,
+   "descarregados_pt": 1,
+   "descarregados_en": 2,
+   "por_dia": {
+    "2026-10-03": {
+     "abertos_pt": 1
+    },
+    "2026-10-10": {
+     "abertos_pt": 1
+    },
+    "2026-10-24": {
+     "abertos_pt": 1
+    },
+    "2026-11-27": {
+     "abertos_pt": 1,
+     "abertos_en": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 2
+    },
+    "2026-10-08": {
+     "abertos_en": 1,
+     "descarregados_en": 1
+    },
+    "2026-10-04": {
+     "descarregados_en": 1
+    },
+    "2026-10-07": {
+     "descarregados_pt": 1
     }
    }
   },
@@ -958,42 +1011,6 @@
     },
     "2026-10-09": {
      "abertos_pt": 1,
-     "descarregados_pt": 1
-    }
-   }
-  },
-  {
-   "id": "avc-pequenos-vasos-cerebrais",
-   "ficheiro": null,
-   "pt": 5,
-   "en": 4,
-   "total": 9,
-   "abertos_pt": 4,
-   "abertos_en": 2,
-   "descarregados_pt": 1,
-   "descarregados_en": 2,
-   "por_dia": {
-    "2026-10-03": {
-     "abertos_pt": 1
-    },
-    "2026-10-10": {
-     "abertos_pt": 1
-    },
-    "2026-10-24": {
-     "abertos_pt": 1
-    },
-    "2026-11-27": {
-     "abertos_pt": 1,
-     "abertos_en": 1
-    },
-    "2026-10-08": {
-     "abertos_en": 1,
-     "descarregados_en": 1
-    },
-    "2026-10-04": {
-     "descarregados_en": 1
-    },
-    "2026-10-07": {
      "descarregados_pt": 1
     }
    }
@@ -1132,6 +1149,38 @@
    }
   },
   {
+   "id": "farmacogenomica-632",
+   "ficheiro": null,
+   "pt": 6,
+   "en": 2,
+   "total": 8,
+   "abertos_pt": 5,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-03": {
+     "abertos_pt": 1
+    },
+    "2026-10-07": {
+     "abertos_pt": 1,
+     "descarregados_en": 1
+    },
+    "2026-10-10": {
+     "abertos_pt": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 2
+    },
+    "2026-10-20": {
+     "descarregados_pt": 1
+    },
+    "2026-10-08": {
+     "abertos_en": 1
+    }
+   }
+  },
+  {
    "id": "impulsividade-recompensa-vicio",
    "ficheiro": null,
    "pt": 6,
@@ -1164,6 +1213,68 @@
    }
   },
   {
+   "id": "laringe-voz",
+   "ficheiro": null,
+   "pt": 6,
+   "en": 2,
+   "total": 8,
+   "abertos_pt": 5,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-09": {
+     "abertos_pt": 1
+    },
+    "2026-10-22": {
+     "abertos_pt": 1
+    },
+    "2026-10-24": {
+     "abertos_pt": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 2
+    },
+    "2026-10-08": {
+     "abertos_en": 1,
+     "descarregados_en": 1
+    },
+    "2026-10-07": {
+     "descarregados_pt": 1
+    }
+   }
+  },
+  {
+   "id": "metilacao-homocisteina-colina",
+   "ficheiro": null,
+   "pt": 6,
+   "en": 2,
+   "total": 8,
+   "abertos_pt": 5,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-07": {
+     "abertos_pt": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1
+    },
+    "2026-10-10": {
+     "abertos_pt": 1
+    },
+    "2026-10-23": {
+     "abertos_pt": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 2
+    },
+    "2026-10-08": {
+     "abertos_en": 1
+    }
+   }
+  },
+  {
    "id": "sal-agua-eletrolitos",
    "ficheiro": null,
    "pt": 6,
@@ -1191,6 +1302,132 @@
     },
     "2026-10-07": {
      "abertos_en": 1,
+     "descarregados_en": 1
+    }
+   }
+  },
+  {
+   "id": "apetite-saciedade-comportamento-alimentar",
+   "ficheiro": null,
+   "pt": 5,
+   "en": 2,
+   "total": 7,
+   "abertos_pt": 4,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-07": {
+     "abertos_pt": 1
+    },
+    "2026-10-09": {
+     "abertos_pt": 1
+    },
+    "2026-10-23": {
+     "abertos_pt": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 1
+    },
+    "2026-10-15": {
+     "descarregados_pt": 1
+    },
+    "2026-10-08": {
+     "abertos_en": 1,
+     "descarregados_en": 1
+    }
+   }
+  },
+  {
+   "id": "audicao-zumbido",
+   "ficheiro": null,
+   "pt": 4,
+   "en": 3,
+   "total": 7,
+   "abertos_pt": 3,
+   "abertos_en": 2,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-24": {
+     "abertos_pt": 1
+    },
+    "2026-11-27": {
+     "abertos_pt": 1,
+     "abertos_en": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 1
+    },
+    "2026-10-08": {
+     "abertos_en": 1,
+     "descarregados_pt": 1
+    },
+    "2026-10-07": {
+     "descarregados_en": 1
+    }
+   }
+  },
+  {
+   "id": "destoxificacao-fase-i-ii",
+   "ficheiro": null,
+   "pt": 5,
+   "en": 2,
+   "total": 7,
+   "abertos_pt": 4,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-10": {
+     "abertos_pt": 1
+    },
+    "2026-10-22": {
+     "abertos_pt": 1
+    },
+    "2026-10-24": {
+     "abertos_pt": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 1
+    },
+    "2026-10-08": {
+     "descarregados_pt": 1,
+     "descarregados_en": 1
+    },
+    "2026-10-07": {
+     "abertos_en": 1
+    }
+   }
+  },
+  {
+   "id": "disruptores-endocrinos-poluentes",
+   "ficheiro": null,
+   "pt": 5,
+   "en": 2,
+   "total": 7,
+   "abertos_pt": 4,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-09": {
+     "abertos_pt": 1
+    },
+    "2026-10-22": {
+     "abertos_pt": 1
+    },
+    "2026-10-24": {
+     "abertos_pt": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 1
+    },
+    "2026-10-08": {
+     "abertos_en": 1
+    },
+    "2026-10-07": {
+     "descarregados_pt": 1,
      "descarregados_en": 1
     }
    }
@@ -1228,6 +1465,38 @@
    }
   },
   {
+   "id": "enxaqueca-cefaleias",
+   "ficheiro": null,
+   "pt": 5,
+   "en": 2,
+   "total": 7,
+   "abertos_pt": 4,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-10": {
+     "abertos_pt": 1
+    },
+    "2026-10-23": {
+     "abertos_pt": 1
+    },
+    "2027-01-01": {
+     "abertos_pt": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 1
+    },
+    "2026-10-08": {
+     "descarregados_pt": 1,
+     "descarregados_en": 1
+    },
+    "2026-10-07": {
+     "abertos_en": 1
+    }
+   }
+  },
+  {
    "id": "fertilidade-masculina",
    "ficheiro": null,
    "pt": 5,
@@ -1256,6 +1525,125 @@
    }
   },
   {
+   "id": "glicose-insulina-diabetes",
+   "ficheiro": null,
+   "pt": 5,
+   "en": 2,
+   "total": 7,
+   "abertos_pt": 4,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-10": {
+     "abertos_pt": 1
+    },
+    "2026-10-23": {
+     "abertos_pt": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 2
+    },
+    "2026-10-08": {
+     "abertos_en": 1
+    },
+    "2026-10-07": {
+     "descarregados_pt": 1,
+     "descarregados_en": 1
+    }
+   }
+  },
+  {
+   "id": "globulos-vermelhos-hemoglobina-plaquetas",
+   "ficheiro": null,
+   "pt": 5,
+   "en": 2,
+   "total": 7,
+   "abertos_pt": 4,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-09": {
+     "abertos_pt": 1
+    },
+    "2026-10-23": {
+     "abertos_pt": 1
+    },
+    "2026-10-24": {
+     "abertos_pt": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 1
+    },
+    "2026-10-08": {
+     "descarregados_pt": 1,
+     "descarregados_en": 1
+    },
+    "2026-10-07": {
+     "abertos_en": 1
+    }
+   }
+  },
+  {
+   "id": "longevidade-maxima-sintese-genetica",
+   "ficheiro": null,
+   "pt": 6,
+   "en": 1,
+   "total": 7,
+   "abertos_pt": 5,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 0,
+   "por_dia": {
+    "2026-10-05": {
+     "abertos_pt": 1
+    },
+    "2026-10-10": {
+     "abertos_pt": 1
+    },
+    "2026-10-23": {
+     "abertos_pt": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 2
+    },
+    "2026-10-07": {
+     "abertos_en": 1,
+     "descarregados_pt": 1
+    }
+   }
+  },
+  {
+   "id": "proteina-aminoacidos",
+   "ficheiro": null,
+   "pt": 5,
+   "en": 2,
+   "total": 7,
+   "abertos_pt": 4,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-09": {
+     "abertos_pt": 1
+    },
+    "2026-10-23": {
+     "abertos_pt": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 2
+    },
+    "2026-10-08": {
+     "descarregados_pt": 1,
+     "descarregados_en": 1
+    },
+    "2026-10-07": {
+     "abertos_en": 1
+    }
+   }
+  },
+  {
    "id": "psicadelicos",
    "ficheiro": null,
    "pt": 5,
@@ -1279,6 +1667,35 @@
     "2026-10-08": {
      "abertos_en": 1,
      "descarregados_en": 1
+    }
+   }
+  },
+  {
+   "id": "pulmao-funcao-respiratoria",
+   "ficheiro": null,
+   "pt": 5,
+   "en": 2,
+   "total": 7,
+   "abertos_pt": 4,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-09": {
+     "abertos_pt": 1
+    },
+    "2026-10-23": {
+     "abertos_pt": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 2
+    },
+    "2026-10-08": {
+     "abertos_en": 1,
+     "descarregados_en": 1
+    },
+    "2026-10-07": {
+     "descarregados_pt": 1
     }
    }
   },
@@ -1315,6 +1732,153 @@
    }
   },
   {
+   "id": "tendoes-ligamentos-lesoes",
+   "ficheiro": null,
+   "pt": 5,
+   "en": 2,
+   "total": 7,
+   "abertos_pt": 4,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-10": {
+     "abertos_pt": 1
+    },
+    "2026-10-23": {
+     "abertos_pt": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 2
+    },
+    "2026-10-08": {
+     "descarregados_pt": 1,
+     "descarregados_en": 1
+    },
+    "2026-10-07": {
+     "abertos_en": 1
+    }
+   }
+  },
+  {
+   "id": "termogenese-gordura-castanha",
+   "ficheiro": null,
+   "pt": 5,
+   "en": 2,
+   "total": 7,
+   "abertos_pt": 4,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-10": {
+     "abertos_pt": 1
+    },
+    "2026-10-24": {
+     "abertos_pt": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 2
+    },
+    "2026-10-08": {
+     "descarregados_en": 1
+    },
+    "2026-10-07": {
+     "abertos_en": 1,
+     "descarregados_pt": 1
+    }
+   }
+  },
+  {
+   "id": "testiculos",
+   "ficheiro": null,
+   "pt": 5,
+   "en": 2,
+   "total": 7,
+   "abertos_pt": 4,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-10": {
+     "abertos_pt": 1
+    },
+    "2026-10-23": {
+     "abertos_pt": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 2
+    },
+    "2026-10-08": {
+     "descarregados_en": 1
+    },
+    "2026-10-07": {
+     "abertos_en": 1,
+     "descarregados_pt": 1
+    }
+   }
+  },
+  {
+   "id": "visao-audicao",
+   "ficheiro": null,
+   "pt": 5,
+   "en": 2,
+   "total": 7,
+   "abertos_pt": 5,
+   "abertos_en": 1,
+   "descarregados_pt": 0,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-10": {
+     "abertos_pt": 1
+    },
+    "2026-10-22": {
+     "abertos_pt": 1
+    },
+    "2026-10-24": {
+     "abertos_pt": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 2
+    },
+    "2026-10-08": {
+     "descarregados_en": 1
+    },
+    "2026-10-07": {
+     "abertos_en": 1
+    }
+   }
+  },
+  {
+   "id": "vitaminas-minerais",
+   "ficheiro": null,
+   "pt": 5,
+   "en": 2,
+   "total": 7,
+   "abertos_pt": 4,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-09": {
+     "abertos_pt": 1
+    },
+    "2026-10-23": {
+     "abertos_pt": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 2
+    },
+    "2026-10-08": {
+     "abertos_en": 1
+    },
+    "2026-10-07": {
+     "descarregados_pt": 1,
+     "descarregados_en": 1
+    }
+   }
+  },
+  {
    "id": "alergias-asma-atopia",
    "ficheiro": null,
    "pt": 4,
@@ -1342,7 +1906,7 @@
    }
   },
   {
-   "id": "apetite-saciedade-comportamento-alimentar",
+   "id": "ansiedade-resiliencia-stress",
    "ficheiro": null,
    "pt": 4,
    "en": 2,
@@ -1352,48 +1916,76 @@
    "descarregados_pt": 1,
    "descarregados_en": 1,
    "por_dia": {
-    "2026-10-07": {
-     "abertos_pt": 1
-    },
-    "2026-10-09": {
+    "2026-10-10": {
      "abertos_pt": 1
     },
     "2026-10-23": {
      "abertos_pt": 1
     },
-    "2026-10-15": {
-     "descarregados_pt": 1
+    "2027-01-02": {
+     "abertos_pt": 1
     },
     "2026-10-08": {
+     "descarregados_pt": 1
+    },
+    "2026-10-07": {
      "abertos_en": 1,
      "descarregados_en": 1
     }
    }
   },
   {
-   "id": "audicao-zumbido",
+   "id": "aorta-aneurismas",
    "ficheiro": null,
-   "pt": 3,
-   "en": 3,
+   "pt": 4,
+   "en": 2,
    "total": 6,
-   "abertos_pt": 2,
-   "abertos_en": 2,
+   "abertos_pt": 3,
+   "abertos_en": 1,
    "descarregados_pt": 1,
    "descarregados_en": 1,
    "por_dia": {
-    "2026-10-24": {
+    "2026-10-10": {
      "abertos_pt": 1
     },
-    "2026-11-27": {
-     "abertos_pt": 1,
-     "abertos_en": 1
+    "2027-01-01": {
+     "abertos_pt": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 1
     },
     "2026-10-08": {
-     "abertos_en": 1,
-     "descarregados_pt": 1
+     "descarregados_pt": 1,
+     "descarregados_en": 1
     },
     "2026-10-07": {
+     "abertos_en": 1
+    }
+   }
+  },
+  {
+   "id": "atencao-phda",
+   "ficheiro": null,
+   "pt": 4,
+   "en": 2,
+   "total": 6,
+   "abertos_pt": 3,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-10": {
+     "abertos_pt": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 2
+    },
+    "2026-10-08": {
      "descarregados_en": 1
+    },
+    "2026-10-07": {
+     "abertos_en": 1,
+     "descarregados_pt": 1
     }
    }
   },
@@ -1478,65 +2070,7 @@
    }
   },
   {
-   "id": "destoxificacao-fase-i-ii",
-   "ficheiro": null,
-   "pt": 4,
-   "en": 2,
-   "total": 6,
-   "abertos_pt": 3,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-10": {
-     "abertos_pt": 1
-    },
-    "2026-10-22": {
-     "abertos_pt": 1
-    },
-    "2026-10-24": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "descarregados_pt": 1,
-     "descarregados_en": 1
-    },
-    "2026-10-07": {
-     "abertos_en": 1
-    }
-   }
-  },
-  {
-   "id": "disruptores-endocrinos-poluentes",
-   "ficheiro": null,
-   "pt": 4,
-   "en": 2,
-   "total": 6,
-   "abertos_pt": 3,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-09": {
-     "abertos_pt": 1
-    },
-    "2026-10-22": {
-     "abertos_pt": 1
-    },
-    "2026-10-24": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "abertos_en": 1
-    },
-    "2026-10-07": {
-     "descarregados_pt": 1,
-     "descarregados_en": 1
-    }
-   }
-  },
-  {
-   "id": "enxaqueca-cefaleias",
+   "id": "doenca-arterial-periferica",
    "ficheiro": null,
    "pt": 4,
    "en": 2,
@@ -1552,15 +2086,15 @@
     "2026-10-23": {
      "abertos_pt": 1
     },
-    "2027-01-01": {
+    "2027-01-02": {
      "abertos_pt": 1
     },
     "2026-10-08": {
-     "descarregados_pt": 1,
+     "abertos_en": 1,
      "descarregados_en": 1
     },
     "2026-10-07": {
-     "abertos_en": 1
+     "descarregados_pt": 1
     }
    }
   },
@@ -1594,7 +2128,7 @@
    }
   },
   {
-   "id": "farmacogenomica-632",
+   "id": "figado-gordura-hepatica",
    "ficheiro": null,
    "pt": 4,
    "en": 2,
@@ -1604,33 +2138,30 @@
    "descarregados_pt": 1,
    "descarregados_en": 1,
    "por_dia": {
-    "2026-10-03": {
-     "abertos_pt": 1
-    },
-    "2026-10-07": {
-     "abertos_pt": 1,
-     "descarregados_en": 1
-    },
     "2026-10-10": {
      "abertos_pt": 1
     },
-    "2026-10-20": {
-     "descarregados_pt": 1
+    "2027-01-02": {
+     "abertos_pt": 2
     },
     "2026-10-08": {
-     "abertos_en": 1
+     "descarregados_en": 1
+    },
+    "2026-10-07": {
+     "abertos_en": 1,
+     "descarregados_pt": 1
     }
    }
   },
   {
-   "id": "globulos-vermelhos-hemoglobina-plaquetas",
+   "id": "hipertensao-pulmonar-circulacao-pulmao",
    "ficheiro": null,
    "pt": 4,
    "en": 2,
    "total": 6,
-   "abertos_pt": 3,
+   "abertos_pt": 4,
    "abertos_en": 1,
-   "descarregados_pt": 1,
+   "descarregados_pt": 0,
    "descarregados_en": 1,
    "por_dia": {
     "2026-10-09": {
@@ -1639,15 +2170,14 @@
     "2026-10-23": {
      "abertos_pt": 1
     },
-    "2026-10-24": {
-     "abertos_pt": 1
+    "2027-01-02": {
+     "abertos_pt": 2
     },
     "2026-10-08": {
-     "descarregados_pt": 1,
-     "descarregados_en": 1
+     "abertos_en": 1
     },
     "2026-10-07": {
-     "abertos_en": 1
+     "descarregados_en": 1
     }
    }
   },
@@ -1766,62 +2296,6 @@
    }
   },
   {
-   "id": "laringe-voz",
-   "ficheiro": null,
-   "pt": 4,
-   "en": 2,
-   "total": 6,
-   "abertos_pt": 3,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-09": {
-     "abertos_pt": 1
-    },
-    "2026-10-22": {
-     "abertos_pt": 1
-    },
-    "2026-10-24": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "abertos_en": 1,
-     "descarregados_en": 1
-    },
-    "2026-10-07": {
-     "descarregados_pt": 1
-    }
-   }
-  },
-  {
-   "id": "metilacao-homocisteina-colina",
-   "ficheiro": null,
-   "pt": 4,
-   "en": 2,
-   "total": 6,
-   "abertos_pt": 3,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-07": {
-     "abertos_pt": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1
-    },
-    "2026-10-10": {
-     "abertos_pt": 1
-    },
-    "2026-10-23": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "abertos_en": 1
-    }
-   }
-  },
-  {
    "id": "nariz-seios-perinasais",
    "ficheiro": null,
    "pt": 2,
@@ -1872,6 +2346,35 @@
      "descarregados_pt": 1
     },
     "2026-10-07": {
+     "descarregados_en": 1
+    }
+   }
+  },
+  {
+   "id": "paladar-olfato",
+   "ficheiro": null,
+   "pt": 4,
+   "en": 2,
+   "total": 6,
+   "abertos_pt": 3,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-10": {
+     "abertos_pt": 1
+    },
+    "2026-10-23": {
+     "abertos_pt": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 1
+    },
+    "2026-10-08": {
+     "abertos_en": 1
+    },
+    "2026-10-07": {
+     "descarregados_pt": 1,
      "descarregados_en": 1
     }
    }
@@ -2076,6 +2579,32 @@
    }
   },
   {
+   "id": "termorregulacao-sudorese",
+   "ficheiro": null,
+   "pt": 4,
+   "en": 2,
+   "total": 6,
+   "abertos_pt": 3,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2026-10-09": {
+     "abertos_pt": 1
+    },
+    "2027-01-02": {
+     "abertos_pt": 2
+    },
+    "2026-10-08": {
+     "descarregados_en": 1
+    },
+    "2026-10-07": {
+     "abertos_en": 1,
+     "descarregados_pt": 1
+    }
+   }
+  },
+  {
    "id": "valvulas-cardiacas",
    "ficheiro": null,
    "pt": 4,
@@ -2155,58 +2684,6 @@
     },
     "2026-10-07": {
      "descarregados_en": 1
-    }
-   }
-  },
-  {
-   "id": "ansiedade-resiliencia-stress",
-   "ficheiro": null,
-   "pt": 3,
-   "en": 2,
-   "total": 5,
-   "abertos_pt": 2,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-10": {
-     "abertos_pt": 1
-    },
-    "2026-10-23": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "descarregados_pt": 1
-    },
-    "2026-10-07": {
-     "abertos_en": 1,
-     "descarregados_en": 1
-    }
-   }
-  },
-  {
-   "id": "aorta-aneurismas",
-   "ficheiro": null,
-   "pt": 3,
-   "en": 2,
-   "total": 5,
-   "abertos_pt": 2,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-10": {
-     "abertos_pt": 1
-    },
-    "2027-01-01": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "descarregados_pt": 1,
-     "descarregados_en": 1
-    },
-    "2026-10-07": {
-     "abertos_en": 1
     }
    }
   },
@@ -2363,32 +2840,6 @@
    }
   },
   {
-   "id": "doenca-arterial-periferica",
-   "ficheiro": null,
-   "pt": 3,
-   "en": 2,
-   "total": 5,
-   "abertos_pt": 2,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-10": {
-     "abertos_pt": 1
-    },
-    "2026-10-23": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "abertos_en": 1,
-     "descarregados_en": 1
-    },
-    "2026-10-07": {
-     "descarregados_pt": 1
-    }
-   }
-  },
-  {
    "id": "esofago",
    "ficheiro": null,
    "pt": 3,
@@ -2461,32 +2912,6 @@
     },
     "2026-10-26": {
      "abertos_pt": 1
-    }
-   }
-  },
-  {
-   "id": "glicose-insulina-diabetes",
-   "ficheiro": null,
-   "pt": 3,
-   "en": 2,
-   "total": 5,
-   "abertos_pt": 2,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-10": {
-     "abertos_pt": 1
-    },
-    "2026-10-23": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "abertos_en": 1
-    },
-    "2026-10-07": {
-     "descarregados_pt": 1,
-     "descarregados_en": 1
     }
    }
   },
@@ -2567,6 +2992,27 @@
    }
   },
   {
+   "id": "histamina-mastocitos-ige",
+   "ficheiro": null,
+   "pt": 3,
+   "en": 2,
+   "total": 5,
+   "abertos_pt": 2,
+   "abertos_en": 1,
+   "descarregados_pt": 1,
+   "descarregados_en": 1,
+   "por_dia": {
+    "2027-01-02": {
+     "abertos_pt": 2
+    },
+    "2026-10-08": {
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1
+    }
+   }
+  },
+  {
    "id": "inflamacao-autoimunidade",
    "ficheiro": null,
    "pt": 4,
@@ -2617,32 +3063,6 @@
     },
     "2026-10-07": {
      "abertos_en": 1
-    }
-   }
-  },
-  {
-   "id": "longevidade-maxima-sintese-genetica",
-   "ficheiro": null,
-   "pt": 4,
-   "en": 1,
-   "total": 5,
-   "abertos_pt": 3,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 0,
-   "por_dia": {
-    "2026-10-05": {
-     "abertos_pt": 1
-    },
-    "2026-10-10": {
-     "abertos_pt": 1
-    },
-    "2026-10-23": {
-     "abertos_pt": 1
-    },
-    "2026-10-07": {
-     "abertos_en": 1,
-     "descarregados_pt": 1
     }
    }
   },
@@ -2723,32 +3143,6 @@
    }
   },
   {
-   "id": "paladar-olfato",
-   "ficheiro": null,
-   "pt": 3,
-   "en": 2,
-   "total": 5,
-   "abertos_pt": 2,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-10": {
-     "abertos_pt": 1
-    },
-    "2026-10-23": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "abertos_en": 1
-    },
-    "2026-10-07": {
-     "descarregados_pt": 1,
-     "descarregados_en": 1
-    }
-   }
-  },
-  {
    "id": "pancreas-pancreatite",
    "ficheiro": null,
    "pt": 3,
@@ -2822,58 +3216,6 @@
     },
     "2026-10-07": {
      "abertos_en": 1,
-     "descarregados_pt": 1
-    }
-   }
-  },
-  {
-   "id": "proteina-aminoacidos",
-   "ficheiro": null,
-   "pt": 3,
-   "en": 2,
-   "total": 5,
-   "abertos_pt": 2,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-09": {
-     "abertos_pt": 1
-    },
-    "2026-10-23": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "descarregados_pt": 1,
-     "descarregados_en": 1
-    },
-    "2026-10-07": {
-     "abertos_en": 1
-    }
-   }
-  },
-  {
-   "id": "pulmao-funcao-respiratoria",
-   "ficheiro": null,
-   "pt": 3,
-   "en": 2,
-   "total": 5,
-   "abertos_pt": 2,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-09": {
-     "abertos_pt": 1
-    },
-    "2026-10-23": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "abertos_en": 1,
-     "descarregados_en": 1
-    },
-    "2026-10-07": {
      "descarregados_pt": 1
     }
    }
@@ -3039,84 +3381,6 @@
    }
   },
   {
-   "id": "tendoes-ligamentos-lesoes",
-   "ficheiro": null,
-   "pt": 3,
-   "en": 2,
-   "total": 5,
-   "abertos_pt": 2,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-10": {
-     "abertos_pt": 1
-    },
-    "2026-10-23": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "descarregados_pt": 1,
-     "descarregados_en": 1
-    },
-    "2026-10-07": {
-     "abertos_en": 1
-    }
-   }
-  },
-  {
-   "id": "termogenese-gordura-castanha",
-   "ficheiro": null,
-   "pt": 3,
-   "en": 2,
-   "total": 5,
-   "abertos_pt": 2,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-10": {
-     "abertos_pt": 1
-    },
-    "2026-10-24": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "descarregados_en": 1
-    },
-    "2026-10-07": {
-     "abertos_en": 1,
-     "descarregados_pt": 1
-    }
-   }
-  },
-  {
-   "id": "testiculos",
-   "ficheiro": null,
-   "pt": 3,
-   "en": 2,
-   "total": 5,
-   "abertos_pt": 2,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-10": {
-     "abertos_pt": 1
-    },
-    "2026-10-23": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "descarregados_en": 1
-    },
-    "2026-10-07": {
-     "abertos_en": 1,
-     "descarregados_pt": 1
-    }
-   }
-  },
-  {
    "id": "tiroide",
    "ficheiro": null,
    "pt": 3,
@@ -3197,83 +3461,6 @@
    }
   },
   {
-   "id": "visao-audicao",
-   "ficheiro": null,
-   "pt": 3,
-   "en": 2,
-   "total": 5,
-   "abertos_pt": 3,
-   "abertos_en": 1,
-   "descarregados_pt": 0,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-10": {
-     "abertos_pt": 1
-    },
-    "2026-10-22": {
-     "abertos_pt": 1
-    },
-    "2026-10-24": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "descarregados_en": 1
-    },
-    "2026-10-07": {
-     "abertos_en": 1
-    }
-   }
-  },
-  {
-   "id": "vitaminas-minerais",
-   "ficheiro": null,
-   "pt": 3,
-   "en": 2,
-   "total": 5,
-   "abertos_pt": 2,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-09": {
-     "abertos_pt": 1
-    },
-    "2026-10-23": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "abertos_en": 1
-    },
-    "2026-10-07": {
-     "descarregados_pt": 1,
-     "descarregados_en": 1
-    }
-   }
-  },
-  {
-   "id": "atencao-phda",
-   "ficheiro": null,
-   "pt": 2,
-   "en": 2,
-   "total": 4,
-   "abertos_pt": 1,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-10": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "descarregados_en": 1
-    },
-    "2026-10-07": {
-     "abertos_en": 1,
-     "descarregados_pt": 1
-    }
-   }
-  },
-  {
    "id": "cabelo",
    "ficheiro": null,
    "pt": 2,
@@ -3342,54 +3529,6 @@
   },
   {
    "id": "epilepsia-excitabilidade-neuronal",
-   "ficheiro": null,
-   "pt": 2,
-   "en": 2,
-   "total": 4,
-   "abertos_pt": 2,
-   "abertos_en": 1,
-   "descarregados_pt": 0,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-09": {
-     "abertos_pt": 1
-    },
-    "2026-10-23": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "abertos_en": 1
-    },
-    "2026-10-07": {
-     "descarregados_en": 1
-    }
-   }
-  },
-  {
-   "id": "figado-gordura-hepatica",
-   "ficheiro": null,
-   "pt": 2,
-   "en": 2,
-   "total": 4,
-   "abertos_pt": 1,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-10": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "descarregados_en": 1
-    },
-    "2026-10-07": {
-     "abertos_en": 1,
-     "descarregados_pt": 1
-    }
-   }
-  },
-  {
-   "id": "hipertensao-pulmonar-circulacao-pulmao",
    "ficheiro": null,
    "pt": 2,
    "en": 2,
@@ -3617,29 +3756,6 @@
    }
   },
   {
-   "id": "termorregulacao-sudorese",
-   "ficheiro": null,
-   "pt": 2,
-   "en": 2,
-   "total": 4,
-   "abertos_pt": 1,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-09": {
-     "abertos_pt": 1
-    },
-    "2026-10-08": {
-     "descarregados_en": 1
-    },
-    "2026-10-07": {
-     "abertos_en": 1,
-     "descarregados_pt": 1
-    }
-   }
-  },
-  {
    "id": "alimentos-longevidade-173",
    "ficheiro": null,
    "pt": 1,
@@ -3714,24 +3830,6 @@
     "2026-10-07": {
      "abertos_en": 1,
      "descarregados_pt": 1
-    }
-   }
-  },
-  {
-   "id": "histamina-mastocitos-ige",
-   "ficheiro": null,
-   "pt": 1,
-   "en": 2,
-   "total": 3,
-   "abertos_pt": 0,
-   "abertos_en": 1,
-   "descarregados_pt": 1,
-   "descarregados_en": 1,
-   "por_dia": {
-    "2026-10-08": {
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1
     }
    }
   },
@@ -3822,7 +3920,7 @@
    "tipo": "computador",
    "nome": "Linux · Chrome",
    "estimativa": false,
-   "visitas": 18,
+   "visitas": 19,
    "por_dia": {
     "2026-10-03": 1,
     "2026-10-06": 5,
@@ -3833,7 +3931,8 @@
     "2026-10-20": 1,
     "2026-12-14": 1,
     "2026-12-16": 5,
-    "2026-12-21": 1
+    "2026-12-21": 1,
+    "2027-01-02": 1
    }
   },
   {
@@ -3855,11 +3954,12 @@
    "tipo": "computador",
    "nome": "Windows 11 · Chrome",
    "estimativa": false,
-   "visitas": 9,
+   "visitas": 10,
    "por_dia": {
     "2026-10-03": 1,
     "2026-10-06": 1,
-    "2027-01-01": 7
+    "2027-01-01": 7,
+    "2027-01-02": 1
    }
   },
   {
@@ -4085,7 +4185,7 @@
   {
    "id": "US",
    "nome": "United States",
-   "visitas": 94,
+   "visitas": 113,
    "por_dia": {
     "2026-12-04": 4,
     "2026-12-03": 4,
@@ -4107,17 +4207,17 @@
     "2026-10-07": 1,
     "2026-10-06": 20,
     "2026-10-05": 22,
-    "2026-10-04": 5,
     "2026-12-20": 1,
     "2026-12-21": 1,
-    "2027-01-01": 3,
-    "2026-12-31": 3
+    "2026-12-31": 3,
+    "2027-01-02": 19,
+    "2027-01-01": 22
    }
   },
   {
    "id": "PT",
    "nome": "Portugal",
-   "visitas": 61,
+   "visitas": 62,
    "por_dia": {
     "2026-10-19": 1,
     "2026-10-18": 1,
@@ -4128,11 +4228,11 @@
     "2026-10-07": 8,
     "2026-10-06": 11,
     "2026-10-05": 8,
-    "2026-10-04": 5,
     "2026-12-20": 3,
     "2026-12-21": 3,
-    "2027-01-01": 8,
-    "2026-12-31": 8
+    "2026-12-31": 8,
+    "2027-01-02": 1,
+    "2027-01-01": 9
    }
   },
   {
@@ -4171,6 +4271,30 @@
    }
   },
   {
+   "id": "GB",
+   "nome": "United Kingdom",
+   "visitas": 19,
+   "por_dia": {
+    "2026-10-24": 1,
+    "2026-10-23": 2,
+    "2026-10-22": 2,
+    "2026-10-21": 1,
+    "2026-12-31": 2,
+    "2027-01-02": 14,
+    "2027-01-01": 16
+   }
+  },
+  {
+   "id": "TW",
+   "nome": "Taiwan",
+   "visitas": 8,
+   "por_dia": {
+    "2026-12-31": 3,
+    "2027-01-02": 5,
+    "2027-01-01": 8
+   }
+  },
+  {
    "id": "AU",
    "nome": "Australia",
    "visitas": 7,
@@ -4191,8 +4315,7 @@
     "2026-11-11": 2,
     "2026-11-10": 2,
     "2026-10-23": 2,
-    "2026-10-22": 2,
-    "2026-10-04": 1
+    "2026-10-22": 2
    }
   },
   {
@@ -4206,40 +4329,36 @@
     "2026-10-19": 1,
     "2026-10-07": 3,
     "2026-10-06": 3,
-    "2026-10-05": 1,
-    "2026-10-04": 1
+    "2026-10-05": 1
    }
   },
   {
-   "id": "GB",
-   "nome": "United Kingdom",
-   "visitas": 5,
+   "id": "DK",
+   "nome": "Denmark",
+   "visitas": 6,
    "por_dia": {
-    "2026-10-24": 1,
-    "2026-10-23": 2,
-    "2026-10-22": 2,
-    "2026-10-21": 1,
-    "2027-01-01": 2,
-    "2026-12-31": 2
+    "2027-01-02": 6,
+    "2027-01-01": 6
    }
   },
   {
    "id": "FR",
    "nome": "France",
-   "visitas": 3,
+   "visitas": 6,
    "por_dia": {
     "2026-12-14": 1,
-    "2027-01-01": 2,
-    "2026-12-31": 2
+    "2026-12-31": 2,
+    "2027-01-02": 3,
+    "2027-01-01": 5
    }
   },
   {
-   "id": "TW",
-   "nome": "Taiwan",
-   "visitas": 3,
+   "id": "DE",
+   "nome": "Germany",
+   "visitas": 5,
    "por_dia": {
-    "2027-01-01": 3,
-    "2026-12-31": 3
+    "2027-01-02": 5,
+    "2027-01-01": 5
    }
   },
   {
@@ -4270,8 +4389,7 @@
    "visitas": 2,
    "por_dia": {
     "2026-10-17": 1,
-    "2026-10-16": 1,
-    "2026-10-04": 1
+    "2026-10-16": 1
    }
   },
   {
@@ -4288,17 +4406,22 @@
    "id": "CO",
    "nome": "Colombia",
    "visitas": 1,
+   "por_dia": {}
+  },
+  {
+   "id": "EE",
+   "nome": "Estonia",
+   "visitas": 1,
    "por_dia": {
-    "2026-10-04": 1
+    "2027-01-02": 1,
+    "2027-01-01": 1
    }
   },
   {
    "id": "GG",
    "nome": "Guernsey",
    "visitas": 1,
-   "por_dia": {
-    "2026-10-04": 1
-   }
+   "por_dia": {}
   },
   {
    "id": "IL",
@@ -4404,7 +4527,7 @@
   {
    "id": "Chrome",
    "nome": "Chrome",
-   "visitas": 745,
+   "visitas": 799,
    "por_dia": {
     "2026-12-04": 16,
     "2026-12-03": 16,
@@ -4430,14 +4553,14 @@
     "2026-10-07": 336,
     "2026-10-06": 186,
     "2026-10-05": 25,
-    "2026-10-04": 10,
     "2026-12-14": 2,
     "2026-12-15": 8,
     "2026-12-16": 7,
     "2026-12-20": 4,
     "2026-12-21": 4,
-    "2027-01-01": 18,
-    "2026-12-31": 18
+    "2026-12-31": 18,
+    "2027-01-02": 54,
+    "2027-01-01": 72
    }
   },
   {
@@ -4449,8 +4572,7 @@
     "2026-10-16": 1,
     "2026-10-07": 8,
     "2026-10-06": 11,
-    "2026-10-05": 5,
-    "2026-10-04": 3
+    "2026-10-05": 5
    }
   },
   {
@@ -4465,16 +4587,46 @@
     "2026-10-23": 2,
     "2026-10-22": 2,
     "2026-10-06": 1,
-    "2026-10-05": 2,
-    "2026-10-04": 2
+    "2026-10-05": 2
    }
   }
  ],
  "sistemas": [
   {
+   "id": "macOS",
+   "nome": "macOS",
+   "visitas": 369,
+   "por_dia": {
+    "2026-10-26": 5,
+    "2026-10-25": 5,
+    "2026-10-24": 21,
+    "2026-10-23": 57,
+    "2026-10-22": 49,
+    "2026-10-21": 13,
+    "2026-10-20": 2,
+    "2026-10-19": 3,
+    "2026-10-18": 1,
+    "2026-10-17": 6,
+    "2026-10-16": 21,
+    "2026-10-15": 17,
+    "2026-10-14": 2,
+    "2026-10-10": 33,
+    "2026-10-09": 55,
+    "2026-10-08": 99,
+    "2026-10-07": 148,
+    "2026-10-06": 71,
+    "2026-10-05": 1,
+    "2026-12-14": 1,
+    "2026-12-15": 1,
+    "2026-12-31": 10,
+    "2027-01-02": 52,
+    "2027-01-01": 62
+   }
+  },
+  {
    "id": "Windows",
    "nome": "Windows",
-   "visitas": 365,
+   "visitas": 366,
    "por_dia": {
     "2026-12-04": 2,
     "2026-12-03": 2,
@@ -4497,46 +4649,15 @@
     "2026-10-07": 195,
     "2026-10-06": 109,
     "2026-10-05": 11,
-    "2026-10-04": 6,
-    "2027-01-01": 7,
-    "2026-12-31": 7
-   }
-  },
-  {
-   "id": "macOS",
-   "nome": "macOS",
-   "visitas": 317,
-   "por_dia": {
-    "2026-10-26": 5,
-    "2026-10-25": 5,
-    "2026-10-24": 21,
-    "2026-10-23": 57,
-    "2026-10-22": 49,
-    "2026-10-21": 13,
-    "2026-10-20": 2,
-    "2026-10-19": 3,
-    "2026-10-18": 1,
-    "2026-10-17": 6,
-    "2026-10-16": 21,
-    "2026-10-15": 17,
-    "2026-10-14": 2,
-    "2026-10-10": 33,
-    "2026-10-09": 55,
-    "2026-10-08": 99,
-    "2026-10-07": 148,
-    "2026-10-06": 71,
-    "2026-10-05": 1,
-    "2026-10-04": 1,
-    "2026-12-14": 1,
-    "2026-12-15": 1,
-    "2027-01-01": 10,
-    "2026-12-31": 10
+    "2026-12-31": 7,
+    "2027-01-02": 1,
+    "2027-01-01": 8
    }
   },
   {
    "id": "Linux",
    "nome": "Linux",
-   "visitas": 49,
+   "visitas": 50,
    "por_dia": {
     "2026-11-27": 19,
     "2026-11-26": 19,
@@ -4554,7 +4675,9 @@
     "2026-12-15": 7,
     "2026-12-16": 7,
     "2026-12-20": 1,
-    "2026-12-21": 1
+    "2026-12-21": 1,
+    "2027-01-02": 1,
+    "2027-01-01": 1
    }
   },
   {
@@ -4573,11 +4696,10 @@
     "2026-10-07": 1,
     "2026-10-06": 11,
     "2026-10-05": 13,
-    "2026-10-04": 5,
     "2026-12-20": 3,
     "2026-12-21": 3,
-    "2027-01-01": 1,
-    "2026-12-31": 1
+    "2026-12-31": 1,
+    "2027-01-01": 1
    }
   },
   {
@@ -4592,17 +4714,14 @@
     "2026-10-23": 2,
     "2026-10-22": 2,
     "2026-10-06": 1,
-    "2026-10-05": 1,
-    "2026-10-04": 1
+    "2026-10-05": 1
    }
   },
   {
    "id": "Chrome OS",
    "nome": "Chrome OS",
    "visitas": 2,
-   "por_dia": {
-    "2026-10-04": 2
-   }
+   "por_dia": {}
   }
  ],
  "tamanhos": [
@@ -4626,11 +4745,10 @@
     "2026-10-07": 1,
     "2026-10-06": 10,
     "2026-10-05": 9,
-    "2026-10-04": 2,
     "2026-12-20": 3,
     "2026-12-21": 3,
-    "2027-01-01": 1,
-    "2026-12-31": 1
+    "2026-12-31": 1,
+    "2027-01-01": 1
    }
   },
   {
@@ -4651,7 +4769,7 @@
   {
    "id": "desktop",
    "nome": "desktop",
-   "visitas": 55,
+   "visitas": 57,
    "por_dia": {
     "2026-10-11": 1,
     "2026-10-10": 3,
@@ -4660,12 +4778,12 @@
     "2026-10-07": 5,
     "2026-10-06": 9,
     "2026-10-05": 7,
-    "2026-10-04": 1,
     "2026-12-14": 1,
     "2026-12-15": 5,
     "2026-12-16": 5,
-    "2027-01-01": 7,
-    "2026-12-31": 7
+    "2026-12-31": 7,
+    "2027-01-02": 2,
+    "2027-01-01": 9
    }
   },
   {
@@ -4682,7 +4800,7 @@
   {
    "id": "unknown",
    "nome": "unknown",
-   "visitas": 682,
+   "visitas": 734,
    "por_dia": {
     "2026-12-04": 9,
     "2026-12-03": 9,
@@ -4707,12 +4825,12 @@
     "2026-10-07": 338,
     "2026-10-06": 173,
     "2026-10-05": 10,
-    "2026-10-04": 12,
     "2026-12-14": 1,
     "2026-12-15": 3,
     "2026-12-16": 2,
-    "2027-01-01": 10,
-    "2026-12-31": 10
+    "2026-12-31": 10,
+    "2027-01-02": 52,
+    "2027-01-01": 62
    }
   }
  ],
@@ -4720,7 +4838,7 @@
   {
    "id": "(desconhecido)",
    "nome": "(desconhecido)",
-   "visitas": 682,
+   "visitas": 736,
    "por_dia": {
     "2026-12-04": 6,
     "2026-11-27": 19,
@@ -4740,10 +4858,10 @@
     "2026-10-07": 187,
     "2026-10-06": 19,
     "2026-10-05": 9,
-    "2026-10-04": 3,
     "2026-12-16": 7,
     "2026-12-21": 3,
-    "2027-01-01": 17
+    "2027-01-02": 54,
+    "2027-01-01": 28
    }
   },
   {
@@ -4768,8 +4886,7 @@
    "nome": "l.instagram.com",
    "visitas": 6,
    "por_dia": {
-    "2026-12-04": 5,
-    "2026-10-04": 1
+    "2026-12-04": 5
    }
   },
   {
@@ -4785,8 +4902,7 @@
    "nome": "www.rapamycin.news",
    "visitas": 4,
    "por_dia": {
-    "2026-10-07": 2,
-    "2026-10-04": 2
+    "2026-10-07": 2
    }
   },
   {
@@ -5677,11 +5793,6 @@
   "pt": {
    "dias": [
     {
-     "dia": "2026-10-04",
-     "visitas": 0,
-     "aberturas": 0
-    },
-    {
      "dia": "2026-10-05",
      "visitas": 0,
      "aberturas": 5
@@ -6125,6 +6236,11 @@
      "dia": "2027-01-01",
      "visitas": 8,
      "aberturas": 0
+    },
+    {
+     "dia": "2027-01-02",
+     "visitas": 1,
+     "aberturas": 0
     }
    ],
    "paginas": [
@@ -6162,17 +6278,18 @@
      }
     },
     {
+     "path": "/claude.html",
+     "visitas": 2,
+     "por_dia": {
+      "2027-01-01": 1,
+      "2027-01-02": 1
+     }
+    },
+    {
      "path": "/suplementos.html",
      "visitas": 2,
      "por_dia": {
       "2026-12-21": 1,
-      "2027-01-01": 1
-     }
-    },
-    {
-     "path": "/claude.html",
-     "visitas": 1,
-     "por_dia": {
       "2027-01-01": 1
      }
     },
@@ -6429,6 +6546,17 @@
    ],
    "aparelhos": [
     {
+     "id": "computador/windows-11-chrome",
+     "tipo": "computador",
+     "nome": "Windows 11 · Chrome",
+     "estimativa": false,
+     "visitas": 8,
+     "por_dia": {
+      "2027-01-01": 7,
+      "2027-01-02": 1
+     }
+    },
+    {
      "id": "android/samsung-galaxy-s25-ultra",
      "tipo": "android",
      "nome": "Samsung Galaxy S25 Ultra",
@@ -6439,16 +6567,6 @@
       "2026-10-19": 1,
       "2026-12-21": 3,
       "2027-01-01": 1
-     }
-    },
-    {
-     "id": "computador/windows-11-chrome",
-     "tipo": "computador",
-     "nome": "Windows 11 · Chrome",
-     "estimativa": false,
-     "visitas": 7,
-     "por_dia": {
-      "2027-01-01": 7
      }
     },
     {
@@ -6495,12 +6613,12 @@
    ],
    "aparelhos_desde": "2026-10-03",
    "total": {
-    "visitas": 24,
-    "visitas_30d": 11,
-    "visitas_90d": 19,
+    "visitas": 25,
+    "visitas_30d": 12,
+    "visitas_90d": 20,
     "aberturas_pdf": 15,
-    "visitas_hoje": 8,
-    "visitas_7d": 8,
+    "visitas_hoje": 1,
+    "visitas_7d": 9,
     "aberturas_hoje": 0,
     "aberturas_7d": 0,
     "aberturas_30d": 0,
@@ -6513,7 +6631,7 @@
     {
      "id": "PT",
      "nome": "Portugal",
-     "visitas": 61,
+     "visitas": 62,
      "por_dia": {
       "2026-10-19": 1,
       "2026-10-18": 1,
@@ -6524,22 +6642,17 @@
       "2026-10-07": 8,
       "2026-10-06": 11,
       "2026-10-05": 8,
-      "2026-10-04": 5,
       "2026-12-20": 3,
       "2026-12-21": 3,
-      "2027-01-01": 8,
-      "2026-12-31": 8
+      "2026-12-31": 8,
+      "2027-01-02": 1,
+      "2027-01-01": 9
      }
     }
    ]
   },
   "fora": {
    "dias": [
-    {
-     "dia": "2026-10-04",
-     "visitas": 3,
-     "aberturas": 3
-    },
     {
      "dia": "2026-10-05",
      "visitas": 0,
@@ -6984,6 +7097,11 @@
      "dia": "2027-01-01",
      "visitas": 0,
      "aberturas": 10
+    },
+    {
+     "dia": "2027-01-02",
+     "visitas": 1,
+     "aberturas": 52
     }
    ],
    "paginas": [
@@ -7056,6 +7174,14 @@
      }
     },
     {
+     "path": "/terapias.html",
+     "visitas": 2,
+     "por_dia": {
+      "2027-01-02": 1,
+      "2026-10-09": 1
+     }
+    },
+    {
      "path": "/contacto.html",
      "visitas": 1,
      "por_dia": {
@@ -7084,13 +7210,6 @@
      }
     },
     {
-     "path": "/terapias.html",
-     "visitas": 1,
-     "por_dia": {
-      "2026-10-09": 1
-     }
-    },
-    {
      "path": "/teste-worker",
      "visitas": 1,
      "por_dia": {
@@ -7109,10 +7228,10 @@
     {
      "id": "imortalidade",
      "ficheiro": null,
-     "pt": 7,
+     "pt": 9,
      "en": 7,
-     "total": 14,
-     "abertos_pt": 5,
+     "total": 16,
+     "abertos_pt": 7,
      "abertos_en": 4,
      "descarregados_pt": 2,
      "descarregados_en": 3,
@@ -7131,6 +7250,9 @@
       },
       "2026-12-16": {
        "abertos_pt": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 2
       },
       "2026-10-05": {
        "abertos_en": 1
@@ -7222,10 +7344,10 @@
     {
      "id": "bexiga-funcao-urinaria",
      "ficheiro": null,
-     "pt": 6,
+     "pt": 7,
      "en": 5,
-     "total": 11,
-     "abertos_pt": 4,
+     "total": 12,
+     "abertos_pt": 5,
      "abertos_en": 3,
      "descarregados_pt": 2,
      "descarregados_en": 2,
@@ -7245,6 +7367,9 @@
        "abertos_pt": 1,
        "abertos_en": 1
       },
+      "2027-01-02": {
+       "abertos_pt": 1
+      },
       "2026-10-07": {
        "abertos_en": 1
       },
@@ -7258,12 +7383,50 @@
      }
     },
     {
+     "id": "cancros-um-a-um",
+     "ficheiro": null,
+     "pt": 5,
+     "en": 7,
+     "total": 12,
+     "abertos_pt": 4,
+     "abertos_en": 5,
+     "descarregados_pt": 1,
+     "descarregados_en": 2,
+     "por_dia": {
+      "2026-10-07": {
+       "abertos_en": 1,
+       "descarregados_pt": 1,
+       "descarregados_en": 1
+      },
+      "2026-10-08": {
+       "abertos_en": 1
+      },
+      "2026-10-15": {
+       "abertos_en": 1
+      },
+      "2026-10-16": {
+       "abertos_en": 1,
+       "descarregados_en": 1
+      },
+      "2026-10-17": {
+       "abertos_pt": 1,
+       "abertos_en": 1
+      },
+      "2026-10-09": {
+       "abertos_pt": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 2
+      }
+     }
+    },
+    {
      "id": "suprarrenais-cortisol",
      "ficheiro": null,
-     "pt": 6,
+     "pt": 7,
      "en": 5,
-     "total": 11,
-     "abertos_pt": 3,
+     "total": 12,
+     "abertos_pt": 4,
      "abertos_en": 2,
      "descarregados_pt": 3,
      "descarregados_en": 3,
@@ -7275,6 +7438,9 @@
        "abertos_pt": 1
       },
       "2026-10-24": {
+       "abertos_pt": 1
+      },
+      "2027-01-02": {
        "abertos_pt": 1
       },
       "2026-10-08": {
@@ -7335,37 +7501,38 @@
      }
     },
     {
-     "id": "cancros-um-a-um",
+     "id": "avc-pequenos-vasos-cerebrais",
      "ficheiro": null,
-     "pt": 3,
-     "en": 7,
+     "pt": 6,
+     "en": 4,
      "total": 10,
-     "abertos_pt": 2,
-     "abertos_en": 5,
+     "abertos_pt": 5,
+     "abertos_en": 2,
      "descarregados_pt": 1,
      "descarregados_en": 2,
      "por_dia": {
-      "2026-10-07": {
-       "abertos_en": 1,
-       "descarregados_pt": 1,
-       "descarregados_en": 1
+      "2026-10-10": {
+       "abertos_pt": 1
       },
-      "2026-10-08": {
-       "abertos_en": 1
+      "2026-10-24": {
+       "abertos_pt": 1
       },
-      "2026-10-15": {
-       "abertos_en": 1
-      },
-      "2026-10-16": {
-       "abertos_en": 1,
-       "descarregados_en": 1
-      },
-      "2026-10-17": {
+      "2026-11-27": {
        "abertos_pt": 1,
        "abertos_en": 1
       },
-      "2026-10-09": {
-       "abertos_pt": 1
+      "2027-01-02": {
+       "abertos_pt": 2
+      },
+      "2026-10-08": {
+       "abertos_en": 1,
+       "descarregados_en": 1
+      },
+      "2026-10-04": {
+       "descarregados_en": 1
+      },
+      "2026-10-07": {
+       "descarregados_pt": 1
       }
      }
     },
@@ -7500,39 +7667,6 @@
      }
     },
     {
-     "id": "avc-pequenos-vasos-cerebrais",
-     "ficheiro": null,
-     "pt": 4,
-     "en": 4,
-     "total": 8,
-     "abertos_pt": 3,
-     "abertos_en": 2,
-     "descarregados_pt": 1,
-     "descarregados_en": 2,
-     "por_dia": {
-      "2026-10-10": {
-       "abertos_pt": 1
-      },
-      "2026-10-24": {
-       "abertos_pt": 1
-      },
-      "2026-11-27": {
-       "abertos_pt": 1,
-       "abertos_en": 1
-      },
-      "2026-10-08": {
-       "abertos_en": 1,
-       "descarregados_en": 1
-      },
-      "2026-10-04": {
-       "descarregados_en": 1
-      },
-      "2026-10-07": {
-       "descarregados_pt": 1
-      }
-     }
-    },
-    {
      "id": "doencas-autoimunes",
      "ficheiro": null,
      "pt": 4,
@@ -7629,6 +7763,38 @@
      }
     },
     {
+     "id": "laringe-voz",
+     "ficheiro": null,
+     "pt": 6,
+     "en": 2,
+     "total": 8,
+     "abertos_pt": 5,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-09": {
+       "abertos_pt": 1
+      },
+      "2026-10-22": {
+       "abertos_pt": 1
+      },
+      "2026-10-24": {
+       "abertos_pt": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 2
+      },
+      "2026-10-08": {
+       "abertos_en": 1,
+       "descarregados_en": 1
+      },
+      "2026-10-07": {
+       "descarregados_pt": 1
+      }
+     }
+    },
+    {
      "id": "sal-agua-eletrolitos",
      "ficheiro": null,
      "pt": 6,
@@ -7661,6 +7827,427 @@
      }
     },
     {
+     "id": "audicao-zumbido",
+     "ficheiro": null,
+     "pt": 4,
+     "en": 3,
+     "total": 7,
+     "abertos_pt": 3,
+     "abertos_en": 2,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-24": {
+       "abertos_pt": 1
+      },
+      "2026-11-27": {
+       "abertos_pt": 1,
+       "abertos_en": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 1
+      },
+      "2026-10-08": {
+       "abertos_en": 1,
+       "descarregados_pt": 1
+      },
+      "2026-10-07": {
+       "descarregados_en": 1
+      }
+     }
+    },
+    {
+     "id": "destoxificacao-fase-i-ii",
+     "ficheiro": null,
+     "pt": 5,
+     "en": 2,
+     "total": 7,
+     "abertos_pt": 4,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-10": {
+       "abertos_pt": 1
+      },
+      "2026-10-22": {
+       "abertos_pt": 1
+      },
+      "2026-10-24": {
+       "abertos_pt": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 1
+      },
+      "2026-10-08": {
+       "descarregados_pt": 1,
+       "descarregados_en": 1
+      },
+      "2026-10-07": {
+       "abertos_en": 1
+      }
+     }
+    },
+    {
+     "id": "disruptores-endocrinos-poluentes",
+     "ficheiro": null,
+     "pt": 5,
+     "en": 2,
+     "total": 7,
+     "abertos_pt": 4,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-09": {
+       "abertos_pt": 1
+      },
+      "2026-10-22": {
+       "abertos_pt": 1
+      },
+      "2026-10-24": {
+       "abertos_pt": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 1
+      },
+      "2026-10-08": {
+       "abertos_en": 1
+      },
+      "2026-10-07": {
+       "descarregados_pt": 1,
+       "descarregados_en": 1
+      }
+     }
+    },
+    {
+     "id": "enxaqueca-cefaleias",
+     "ficheiro": null,
+     "pt": 5,
+     "en": 2,
+     "total": 7,
+     "abertos_pt": 4,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-10": {
+       "abertos_pt": 1
+      },
+      "2026-10-23": {
+       "abertos_pt": 1
+      },
+      "2027-01-01": {
+       "abertos_pt": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 1
+      },
+      "2026-10-08": {
+       "descarregados_pt": 1,
+       "descarregados_en": 1
+      },
+      "2026-10-07": {
+       "abertos_en": 1
+      }
+     }
+    },
+    {
+     "id": "glicose-insulina-diabetes",
+     "ficheiro": null,
+     "pt": 5,
+     "en": 2,
+     "total": 7,
+     "abertos_pt": 4,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-10": {
+       "abertos_pt": 1
+      },
+      "2026-10-23": {
+       "abertos_pt": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 2
+      },
+      "2026-10-08": {
+       "abertos_en": 1
+      },
+      "2026-10-07": {
+       "descarregados_pt": 1,
+       "descarregados_en": 1
+      }
+     }
+    },
+    {
+     "id": "globulos-vermelhos-hemoglobina-plaquetas",
+     "ficheiro": null,
+     "pt": 5,
+     "en": 2,
+     "total": 7,
+     "abertos_pt": 4,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-09": {
+       "abertos_pt": 1
+      },
+      "2026-10-23": {
+       "abertos_pt": 1
+      },
+      "2026-10-24": {
+       "abertos_pt": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 1
+      },
+      "2026-10-08": {
+       "descarregados_pt": 1,
+       "descarregados_en": 1
+      },
+      "2026-10-07": {
+       "abertos_en": 1
+      }
+     }
+    },
+    {
+     "id": "metilacao-homocisteina-colina",
+     "ficheiro": null,
+     "pt": 5,
+     "en": 2,
+     "total": 7,
+     "abertos_pt": 4,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-10": {
+       "abertos_pt": 1
+      },
+      "2026-10-23": {
+       "abertos_pt": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 2
+      },
+      "2026-10-08": {
+       "abertos_en": 1
+      },
+      "2026-10-07": {
+       "descarregados_pt": 1,
+       "descarregados_en": 1
+      }
+     }
+    },
+    {
+     "id": "proteina-aminoacidos",
+     "ficheiro": null,
+     "pt": 5,
+     "en": 2,
+     "total": 7,
+     "abertos_pt": 4,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-09": {
+       "abertos_pt": 1
+      },
+      "2026-10-23": {
+       "abertos_pt": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 2
+      },
+      "2026-10-08": {
+       "descarregados_pt": 1,
+       "descarregados_en": 1
+      },
+      "2026-10-07": {
+       "abertos_en": 1
+      }
+     }
+    },
+    {
+     "id": "pulmao-funcao-respiratoria",
+     "ficheiro": null,
+     "pt": 5,
+     "en": 2,
+     "total": 7,
+     "abertos_pt": 4,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-09": {
+       "abertos_pt": 1
+      },
+      "2026-10-23": {
+       "abertos_pt": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 2
+      },
+      "2026-10-08": {
+       "abertos_en": 1,
+       "descarregados_en": 1
+      },
+      "2026-10-07": {
+       "descarregados_pt": 1
+      }
+     }
+    },
+    {
+     "id": "tendoes-ligamentos-lesoes",
+     "ficheiro": null,
+     "pt": 5,
+     "en": 2,
+     "total": 7,
+     "abertos_pt": 4,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-10": {
+       "abertos_pt": 1
+      },
+      "2026-10-23": {
+       "abertos_pt": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 2
+      },
+      "2026-10-08": {
+       "descarregados_pt": 1,
+       "descarregados_en": 1
+      },
+      "2026-10-07": {
+       "abertos_en": 1
+      }
+     }
+    },
+    {
+     "id": "termogenese-gordura-castanha",
+     "ficheiro": null,
+     "pt": 5,
+     "en": 2,
+     "total": 7,
+     "abertos_pt": 4,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-10": {
+       "abertos_pt": 1
+      },
+      "2026-10-24": {
+       "abertos_pt": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 2
+      },
+      "2026-10-08": {
+       "descarregados_en": 1
+      },
+      "2026-10-07": {
+       "abertos_en": 1,
+       "descarregados_pt": 1
+      }
+     }
+    },
+    {
+     "id": "testiculos",
+     "ficheiro": null,
+     "pt": 5,
+     "en": 2,
+     "total": 7,
+     "abertos_pt": 4,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-10": {
+       "abertos_pt": 1
+      },
+      "2026-10-23": {
+       "abertos_pt": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 2
+      },
+      "2026-10-08": {
+       "descarregados_en": 1
+      },
+      "2026-10-07": {
+       "abertos_en": 1,
+       "descarregados_pt": 1
+      }
+     }
+    },
+    {
+     "id": "visao-audicao",
+     "ficheiro": null,
+     "pt": 5,
+     "en": 2,
+     "total": 7,
+     "abertos_pt": 5,
+     "abertos_en": 1,
+     "descarregados_pt": 0,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-10": {
+       "abertos_pt": 1
+      },
+      "2026-10-22": {
+       "abertos_pt": 1
+      },
+      "2026-10-24": {
+       "abertos_pt": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 2
+      },
+      "2026-10-08": {
+       "descarregados_en": 1
+      },
+      "2026-10-07": {
+       "abertos_en": 1
+      }
+     }
+    },
+    {
+     "id": "vitaminas-minerais",
+     "ficheiro": null,
+     "pt": 5,
+     "en": 2,
+     "total": 7,
+     "abertos_pt": 4,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-09": {
+       "abertos_pt": 1
+      },
+      "2026-10-23": {
+       "abertos_pt": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 2
+      },
+      "2026-10-08": {
+       "abertos_en": 1
+      },
+      "2026-10-07": {
+       "descarregados_pt": 1,
+       "descarregados_en": 1
+      }
+     }
+    },
+    {
      "id": "alergias-asma-atopia",
      "ficheiro": null,
      "pt": 4,
@@ -7688,29 +8275,115 @@
      }
     },
     {
-     "id": "audicao-zumbido",
+     "id": "ansiedade-resiliencia-stress",
      "ficheiro": null,
-     "pt": 3,
-     "en": 3,
+     "pt": 4,
+     "en": 2,
      "total": 6,
-     "abertos_pt": 2,
-     "abertos_en": 2,
+     "abertos_pt": 3,
+     "abertos_en": 1,
      "descarregados_pt": 1,
      "descarregados_en": 1,
      "por_dia": {
-      "2026-10-24": {
+      "2026-10-10": {
        "abertos_pt": 1
       },
-      "2026-11-27": {
-       "abertos_pt": 1,
-       "abertos_en": 1
+      "2026-10-23": {
+       "abertos_pt": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 1
       },
       "2026-10-08": {
-       "abertos_en": 1,
        "descarregados_pt": 1
       },
       "2026-10-07": {
+       "abertos_en": 1,
        "descarregados_en": 1
+      }
+     }
+    },
+    {
+     "id": "aorta-aneurismas",
+     "ficheiro": null,
+     "pt": 4,
+     "en": 2,
+     "total": 6,
+     "abertos_pt": 3,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-10": {
+       "abertos_pt": 1
+      },
+      "2027-01-01": {
+       "abertos_pt": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 1
+      },
+      "2026-10-08": {
+       "descarregados_pt": 1,
+       "descarregados_en": 1
+      },
+      "2026-10-07": {
+       "abertos_en": 1
+      }
+     }
+    },
+    {
+     "id": "apetite-saciedade-comportamento-alimentar",
+     "ficheiro": null,
+     "pt": 4,
+     "en": 2,
+     "total": 6,
+     "abertos_pt": 3,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-09": {
+       "abertos_pt": 1
+      },
+      "2026-10-23": {
+       "abertos_pt": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 1
+      },
+      "2026-10-15": {
+       "descarregados_pt": 1
+      },
+      "2026-10-08": {
+       "abertos_en": 1,
+       "descarregados_en": 1
+      }
+     }
+    },
+    {
+     "id": "atencao-phda",
+     "ficheiro": null,
+     "pt": 4,
+     "en": 2,
+     "total": 6,
+     "abertos_pt": 3,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-10": {
+       "abertos_pt": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 2
+      },
+      "2026-10-08": {
+       "descarregados_en": 1
+      },
+      "2026-10-07": {
+       "abertos_en": 1,
+       "descarregados_pt": 1
       }
      }
     },
@@ -7795,65 +8468,7 @@
      }
     },
     {
-     "id": "destoxificacao-fase-i-ii",
-     "ficheiro": null,
-     "pt": 4,
-     "en": 2,
-     "total": 6,
-     "abertos_pt": 3,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-10": {
-       "abertos_pt": 1
-      },
-      "2026-10-22": {
-       "abertos_pt": 1
-      },
-      "2026-10-24": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "descarregados_pt": 1,
-       "descarregados_en": 1
-      },
-      "2026-10-07": {
-       "abertos_en": 1
-      }
-     }
-    },
-    {
-     "id": "disruptores-endocrinos-poluentes",
-     "ficheiro": null,
-     "pt": 4,
-     "en": 2,
-     "total": 6,
-     "abertos_pt": 3,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-09": {
-       "abertos_pt": 1
-      },
-      "2026-10-22": {
-       "abertos_pt": 1
-      },
-      "2026-10-24": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "abertos_en": 1
-      },
-      "2026-10-07": {
-       "descarregados_pt": 1,
-       "descarregados_en": 1
-      }
-     }
-    },
-    {
-     "id": "enxaqueca-cefaleias",
+     "id": "doenca-arterial-periferica",
      "ficheiro": null,
      "pt": 4,
      "en": 2,
@@ -7869,15 +8484,15 @@
       "2026-10-23": {
        "abertos_pt": 1
       },
-      "2027-01-01": {
+      "2027-01-02": {
        "abertos_pt": 1
       },
       "2026-10-08": {
-       "descarregados_pt": 1,
+       "abertos_en": 1,
        "descarregados_en": 1
       },
       "2026-10-07": {
-       "abertos_en": 1
+       "descarregados_pt": 1
       }
      }
     },
@@ -7911,6 +8526,34 @@
      }
     },
     {
+     "id": "farmacogenomica-632",
+     "ficheiro": null,
+     "pt": 4,
+     "en": 2,
+     "total": 6,
+     "abertos_pt": 3,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-10": {
+       "abertos_pt": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 2
+      },
+      "2026-10-20": {
+       "descarregados_pt": 1
+      },
+      "2026-10-08": {
+       "abertos_en": 1
+      },
+      "2026-10-07": {
+       "descarregados_en": 1
+      }
+     }
+    },
+    {
      "id": "fertilidade-masculina",
      "ficheiro": null,
      "pt": 4,
@@ -7938,7 +8581,7 @@
      }
     },
     {
-     "id": "globulos-vermelhos-hemoglobina-plaquetas",
+     "id": "figado-gordura-hepatica",
      "ficheiro": null,
      "pt": 4,
      "en": 2,
@@ -7948,21 +8591,46 @@
      "descarregados_pt": 1,
      "descarregados_en": 1,
      "por_dia": {
+      "2026-10-10": {
+       "abertos_pt": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 2
+      },
+      "2026-10-08": {
+       "descarregados_en": 1
+      },
+      "2026-10-07": {
+       "abertos_en": 1,
+       "descarregados_pt": 1
+      }
+     }
+    },
+    {
+     "id": "hipertensao-pulmonar-circulacao-pulmao",
+     "ficheiro": null,
+     "pt": 4,
+     "en": 2,
+     "total": 6,
+     "abertos_pt": 4,
+     "abertos_en": 1,
+     "descarregados_pt": 0,
+     "descarregados_en": 1,
+     "por_dia": {
       "2026-10-09": {
        "abertos_pt": 1
       },
       "2026-10-23": {
        "abertos_pt": 1
       },
-      "2026-10-24": {
-       "abertos_pt": 1
+      "2027-01-02": {
+       "abertos_pt": 2
       },
       "2026-10-08": {
-       "descarregados_pt": 1,
-       "descarregados_en": 1
+       "abertos_en": 1
       },
       "2026-10-07": {
-       "abertos_en": 1
+       "descarregados_en": 1
       }
      }
     },
@@ -8054,30 +8722,27 @@
      }
     },
     {
-     "id": "laringe-voz",
+     "id": "longevidade-maxima-sintese-genetica",
      "ficheiro": null,
-     "pt": 4,
-     "en": 2,
+     "pt": 5,
+     "en": 1,
      "total": 6,
-     "abertos_pt": 3,
+     "abertos_pt": 4,
      "abertos_en": 1,
      "descarregados_pt": 1,
-     "descarregados_en": 1,
+     "descarregados_en": 0,
      "por_dia": {
-      "2026-10-09": {
+      "2026-10-10": {
        "abertos_pt": 1
       },
-      "2026-10-22": {
+      "2026-10-23": {
        "abertos_pt": 1
       },
-      "2026-10-24": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "abertos_en": 1,
-       "descarregados_en": 1
+      "2027-01-02": {
+       "abertos_pt": 2
       },
       "2026-10-07": {
+       "abertos_en": 1,
        "descarregados_pt": 1
       }
      }
@@ -8133,6 +8798,35 @@
        "descarregados_pt": 1
       },
       "2026-10-07": {
+       "descarregados_en": 1
+      }
+     }
+    },
+    {
+     "id": "paladar-olfato",
+     "ficheiro": null,
+     "pt": 4,
+     "en": 2,
+     "total": 6,
+     "abertos_pt": 3,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-10": {
+       "abertos_pt": 1
+      },
+      "2026-10-23": {
+       "abertos_pt": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 1
+      },
+      "2026-10-08": {
+       "abertos_en": 1
+      },
+      "2026-10-07": {
+       "descarregados_pt": 1,
        "descarregados_en": 1
       }
      }
@@ -8365,6 +9059,32 @@
      }
     },
     {
+     "id": "termorregulacao-sudorese",
+     "ficheiro": null,
+     "pt": 4,
+     "en": 2,
+     "total": 6,
+     "abertos_pt": 3,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2026-10-09": {
+       "abertos_pt": 1
+      },
+      "2027-01-02": {
+       "abertos_pt": 2
+      },
+      "2026-10-08": {
+       "descarregados_en": 1
+      },
+      "2026-10-07": {
+       "abertos_en": 1,
+       "descarregados_pt": 1
+      }
+     }
+    },
+    {
      "id": "valvulas-cardiacas",
      "ficheiro": null,
      "pt": 4,
@@ -8443,84 +9163,6 @@
        "descarregados_pt": 1
       },
       "2026-10-07": {
-       "descarregados_en": 1
-      }
-     }
-    },
-    {
-     "id": "ansiedade-resiliencia-stress",
-     "ficheiro": null,
-     "pt": 3,
-     "en": 2,
-     "total": 5,
-     "abertos_pt": 2,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-10": {
-       "abertos_pt": 1
-      },
-      "2026-10-23": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "descarregados_pt": 1
-      },
-      "2026-10-07": {
-       "abertos_en": 1,
-       "descarregados_en": 1
-      }
-     }
-    },
-    {
-     "id": "aorta-aneurismas",
-     "ficheiro": null,
-     "pt": 3,
-     "en": 2,
-     "total": 5,
-     "abertos_pt": 2,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-10": {
-       "abertos_pt": 1
-      },
-      "2027-01-01": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "descarregados_pt": 1,
-       "descarregados_en": 1
-      },
-      "2026-10-07": {
-       "abertos_en": 1
-      }
-     }
-    },
-    {
-     "id": "apetite-saciedade-comportamento-alimentar",
-     "ficheiro": null,
-     "pt": 3,
-     "en": 2,
-     "total": 5,
-     "abertos_pt": 2,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-09": {
-       "abertos_pt": 1
-      },
-      "2026-10-23": {
-       "abertos_pt": 1
-      },
-      "2026-10-15": {
-       "descarregados_pt": 1
-      },
-      "2026-10-08": {
-       "abertos_en": 1,
        "descarregados_en": 1
       }
      }
@@ -8652,32 +9294,6 @@
      }
     },
     {
-     "id": "doenca-arterial-periferica",
-     "ficheiro": null,
-     "pt": 3,
-     "en": 2,
-     "total": 5,
-     "abertos_pt": 2,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-10": {
-       "abertos_pt": 1
-      },
-      "2026-10-23": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "abertos_en": 1,
-       "descarregados_en": 1
-      },
-      "2026-10-07": {
-       "descarregados_pt": 1
-      }
-     }
-    },
-    {
      "id": "doencas-geneticas-hereditarias",
      "ficheiro": null,
      "pt": 3,
@@ -8756,32 +9372,6 @@
      }
     },
     {
-     "id": "glicose-insulina-diabetes",
-     "ficheiro": null,
-     "pt": 3,
-     "en": 2,
-     "total": 5,
-     "abertos_pt": 2,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-10": {
-       "abertos_pt": 1
-      },
-      "2026-10-23": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "abertos_en": 1
-      },
-      "2026-10-07": {
-       "descarregados_pt": 1,
-       "descarregados_en": 1
-      }
-     }
-    },
-    {
      "id": "gordura-inflamatoria-lipolise",
      "ficheiro": null,
      "pt": 3,
@@ -8849,6 +9439,27 @@
       },
       "2026-10-23": {
        "abertos_pt": 1
+      },
+      "2026-10-08": {
+       "abertos_en": 1,
+       "descarregados_pt": 1,
+       "descarregados_en": 1
+      }
+     }
+    },
+    {
+     "id": "histamina-mastocitos-ige",
+     "ficheiro": null,
+     "pt": 3,
+     "en": 2,
+     "total": 5,
+     "abertos_pt": 2,
+     "abertos_en": 1,
+     "descarregados_pt": 1,
+     "descarregados_en": 1,
+     "por_dia": {
+      "2027-01-02": {
+       "abertos_pt": 2
       },
       "2026-10-08": {
        "abertos_en": 1,
@@ -8936,32 +9547,6 @@
      }
     },
     {
-     "id": "metilacao-homocisteina-colina",
-     "ficheiro": null,
-     "pt": 3,
-     "en": 2,
-     "total": 5,
-     "abertos_pt": 2,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-10": {
-       "abertos_pt": 1
-      },
-      "2026-10-23": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "abertos_en": 1
-      },
-      "2026-10-07": {
-       "descarregados_pt": 1,
-       "descarregados_en": 1
-      }
-     }
-    },
-    {
      "id": "microbioma-intestino",
      "ficheiro": null,
      "pt": 3,
@@ -9032,32 +9617,6 @@
       },
       "2026-10-07": {
        "abertos_en": 1,
-       "descarregados_pt": 1,
-       "descarregados_en": 1
-      }
-     }
-    },
-    {
-     "id": "paladar-olfato",
-     "ficheiro": null,
-     "pt": 3,
-     "en": 2,
-     "total": 5,
-     "abertos_pt": 2,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-10": {
-       "abertos_pt": 1
-      },
-      "2026-10-23": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "abertos_en": 1
-      },
-      "2026-10-07": {
        "descarregados_pt": 1,
        "descarregados_en": 1
       }
@@ -9137,58 +9696,6 @@
       },
       "2026-10-07": {
        "abertos_en": 1,
-       "descarregados_pt": 1
-      }
-     }
-    },
-    {
-     "id": "proteina-aminoacidos",
-     "ficheiro": null,
-     "pt": 3,
-     "en": 2,
-     "total": 5,
-     "abertos_pt": 2,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-09": {
-       "abertos_pt": 1
-      },
-      "2026-10-23": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "descarregados_pt": 1,
-       "descarregados_en": 1
-      },
-      "2026-10-07": {
-       "abertos_en": 1
-      }
-     }
-    },
-    {
-     "id": "pulmao-funcao-respiratoria",
-     "ficheiro": null,
-     "pt": 3,
-     "en": 2,
-     "total": 5,
-     "abertos_pt": 2,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-09": {
-       "abertos_pt": 1
-      },
-      "2026-10-23": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "abertos_en": 1,
-       "descarregados_en": 1
-      },
-      "2026-10-07": {
        "descarregados_pt": 1
       }
      }
@@ -9378,84 +9885,6 @@
      }
     },
     {
-     "id": "tendoes-ligamentos-lesoes",
-     "ficheiro": null,
-     "pt": 3,
-     "en": 2,
-     "total": 5,
-     "abertos_pt": 2,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-10": {
-       "abertos_pt": 1
-      },
-      "2026-10-23": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "descarregados_pt": 1,
-       "descarregados_en": 1
-      },
-      "2026-10-07": {
-       "abertos_en": 1
-      }
-     }
-    },
-    {
-     "id": "termogenese-gordura-castanha",
-     "ficheiro": null,
-     "pt": 3,
-     "en": 2,
-     "total": 5,
-     "abertos_pt": 2,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-10": {
-       "abertos_pt": 1
-      },
-      "2026-10-24": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "descarregados_en": 1
-      },
-      "2026-10-07": {
-       "abertos_en": 1,
-       "descarregados_pt": 1
-      }
-     }
-    },
-    {
-     "id": "testiculos",
-     "ficheiro": null,
-     "pt": 3,
-     "en": 2,
-     "total": 5,
-     "abertos_pt": 2,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-10": {
-       "abertos_pt": 1
-      },
-      "2026-10-23": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "descarregados_en": 1
-      },
-      "2026-10-07": {
-       "abertos_en": 1,
-       "descarregados_pt": 1
-      }
-     }
-    },
-    {
      "id": "tiroide",
      "ficheiro": null,
      "pt": 3,
@@ -9532,83 +9961,6 @@
       },
       "2026-10-07": {
        "descarregados_en": 1
-      }
-     }
-    },
-    {
-     "id": "visao-audicao",
-     "ficheiro": null,
-     "pt": 3,
-     "en": 2,
-     "total": 5,
-     "abertos_pt": 3,
-     "abertos_en": 1,
-     "descarregados_pt": 0,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-10": {
-       "abertos_pt": 1
-      },
-      "2026-10-22": {
-       "abertos_pt": 1
-      },
-      "2026-10-24": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "descarregados_en": 1
-      },
-      "2026-10-07": {
-       "abertos_en": 1
-      }
-     }
-    },
-    {
-     "id": "vitaminas-minerais",
-     "ficheiro": null,
-     "pt": 3,
-     "en": 2,
-     "total": 5,
-     "abertos_pt": 2,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-09": {
-       "abertos_pt": 1
-      },
-      "2026-10-23": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "abertos_en": 1
-      },
-      "2026-10-07": {
-       "descarregados_pt": 1,
-       "descarregados_en": 1
-      }
-     }
-    },
-    {
-     "id": "atencao-phda",
-     "ficheiro": null,
-     "pt": 2,
-     "en": 2,
-     "total": 4,
-     "abertos_pt": 1,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-10": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "descarregados_en": 1
-      },
-      "2026-10-07": {
-       "abertos_en": 1,
-       "descarregados_pt": 1
       }
      }
     },
@@ -9728,54 +10080,6 @@
      }
     },
     {
-     "id": "farmacogenomica-632",
-     "ficheiro": null,
-     "pt": 2,
-     "en": 2,
-     "total": 4,
-     "abertos_pt": 1,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-20": {
-       "descarregados_pt": 1
-      },
-      "2026-10-10": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "abertos_en": 1
-      },
-      "2026-10-07": {
-       "descarregados_en": 1
-      }
-     }
-    },
-    {
-     "id": "figado-gordura-hepatica",
-     "ficheiro": null,
-     "pt": 2,
-     "en": 2,
-     "total": 4,
-     "abertos_pt": 1,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-10": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "descarregados_en": 1
-      },
-      "2026-10-07": {
-       "abertos_en": 1,
-       "descarregados_pt": 1
-      }
-     }
-    },
-    {
      "id": "funcao-sexual-eretil",
      "ficheiro": null,
      "pt": 2,
@@ -9794,31 +10098,6 @@
       },
       "2026-10-07": {
        "abertos_en": 1,
-       "descarregados_en": 1
-      }
-     }
-    },
-    {
-     "id": "hipertensao-pulmonar-circulacao-pulmao",
-     "ficheiro": null,
-     "pt": 2,
-     "en": 2,
-     "total": 4,
-     "abertos_pt": 2,
-     "abertos_en": 1,
-     "descarregados_pt": 0,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-09": {
-       "abertos_pt": 1
-      },
-      "2026-10-23": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "abertos_en": 1
-      },
-      "2026-10-07": {
        "descarregados_en": 1
       }
      }
@@ -9866,29 +10145,6 @@
       },
       "2026-10-07": {
        "abertos_en": 1
-      }
-     }
-    },
-    {
-     "id": "longevidade-maxima-sintese-genetica",
-     "ficheiro": null,
-     "pt": 3,
-     "en": 1,
-     "total": 4,
-     "abertos_pt": 2,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 0,
-     "por_dia": {
-      "2026-10-10": {
-       "abertos_pt": 1
-      },
-      "2026-10-23": {
-       "abertos_pt": 1
-      },
-      "2026-10-07": {
-       "abertos_en": 1,
-       "descarregados_pt": 1
       }
      }
     },
@@ -10029,29 +10285,6 @@
      }
     },
     {
-     "id": "termorregulacao-sudorese",
-     "ficheiro": null,
-     "pt": 2,
-     "en": 2,
-     "total": 4,
-     "abertos_pt": 1,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-09": {
-       "abertos_pt": 1
-      },
-      "2026-10-08": {
-       "descarregados_en": 1
-      },
-      "2026-10-07": {
-       "abertos_en": 1,
-       "descarregados_pt": 1
-      }
-     }
-    },
-    {
      "id": "alimentos-longevidade-173",
      "ficheiro": null,
      "pt": 1,
@@ -10126,24 +10359,6 @@
       "2026-10-07": {
        "abertos_en": 1,
        "descarregados_pt": 1
-      }
-     }
-    },
-    {
-     "id": "histamina-mastocitos-ige",
-     "ficheiro": null,
-     "pt": 1,
-     "en": 2,
-     "total": 3,
-     "abertos_pt": 0,
-     "abertos_en": 1,
-     "descarregados_pt": 1,
-     "descarregados_en": 1,
-     "por_dia": {
-      "2026-10-08": {
-       "abertos_en": 1,
-       "descarregados_pt": 1,
-       "descarregados_en": 1
       }
      }
     },
@@ -10254,7 +10469,7 @@
      "tipo": "computador",
      "nome": "Linux · Chrome",
      "estimativa": false,
-     "visitas": 17,
+     "visitas": 18,
      "por_dia": {
       "2026-10-06": 5,
       "2026-10-09": 1,
@@ -10264,7 +10479,8 @@
       "2026-10-20": 1,
       "2026-12-14": 1,
       "2026-12-16": 5,
-      "2026-12-21": 1
+      "2026-12-21": 1,
+      "2027-01-02": 1
      }
     },
     {
@@ -10458,18 +10674,18 @@
    ],
    "aparelhos_desde": "2026-10-03",
    "total": {
-    "visitas": 61,
-    "visitas_30d": 15,
-    "visitas_90d": 58,
-    "aberturas_pdf": 656,
-    "visitas_hoje": 0,
-    "visitas_7d": 0,
-    "aberturas_hoje": 10,
-    "aberturas_7d": 10,
-    "aberturas_30d": 22,
-    "pdf_abertos": 410,
+    "visitas": 62,
+    "visitas_30d": 16,
+    "visitas_90d": 56,
+    "aberturas_pdf": 708,
+    "visitas_hoje": 1,
+    "visitas_7d": 1,
+    "aberturas_hoje": 52,
+    "aberturas_7d": 62,
+    "aberturas_30d": 74,
+    "pdf_abertos": 462,
     "pdf_descarregados": 246,
-    "pdf_pt": 377,
+    "pdf_pt": 429,
     "pdf_en": 279
    },
    "paises": [
@@ -10503,7 +10719,7 @@
     {
      "id": "US",
      "nome": "United States",
-     "visitas": 94,
+     "visitas": 113,
      "por_dia": {
       "2026-12-04": 4,
       "2026-12-03": 4,
@@ -10525,11 +10741,11 @@
       "2026-10-07": 1,
       "2026-10-06": 20,
       "2026-10-05": 22,
-      "2026-10-04": 5,
       "2026-12-20": 1,
       "2026-12-21": 1,
-      "2027-01-01": 3,
-      "2026-12-31": 3
+      "2026-12-31": 3,
+      "2027-01-02": 19,
+      "2027-01-01": 22
      }
     },
     {
@@ -10568,6 +10784,30 @@
      }
     },
     {
+     "id": "GB",
+     "nome": "United Kingdom",
+     "visitas": 19,
+     "por_dia": {
+      "2026-10-24": 1,
+      "2026-10-23": 2,
+      "2026-10-22": 2,
+      "2026-10-21": 1,
+      "2026-12-31": 2,
+      "2027-01-02": 14,
+      "2027-01-01": 16
+     }
+    },
+    {
+     "id": "TW",
+     "nome": "Taiwan",
+     "visitas": 8,
+     "por_dia": {
+      "2026-12-31": 3,
+      "2027-01-02": 5,
+      "2027-01-01": 8
+     }
+    },
+    {
      "id": "AU",
      "nome": "Australia",
      "visitas": 7,
@@ -10588,8 +10828,7 @@
       "2026-11-11": 2,
       "2026-11-10": 2,
       "2026-10-23": 2,
-      "2026-10-22": 2,
-      "2026-10-04": 1
+      "2026-10-22": 2
      }
     },
     {
@@ -10603,40 +10842,36 @@
       "2026-10-19": 1,
       "2026-10-07": 3,
       "2026-10-06": 3,
-      "2026-10-05": 1,
-      "2026-10-04": 1
+      "2026-10-05": 1
      }
     },
     {
-     "id": "GB",
-     "nome": "United Kingdom",
-     "visitas": 5,
+     "id": "DK",
+     "nome": "Denmark",
+     "visitas": 6,
      "por_dia": {
-      "2026-10-24": 1,
-      "2026-10-23": 2,
-      "2026-10-22": 2,
-      "2026-10-21": 1,
-      "2027-01-01": 2,
-      "2026-12-31": 2
+      "2027-01-02": 6,
+      "2027-01-01": 6
      }
     },
     {
      "id": "FR",
      "nome": "France",
-     "visitas": 3,
+     "visitas": 6,
      "por_dia": {
       "2026-12-14": 1,
-      "2027-01-01": 2,
-      "2026-12-31": 2
+      "2026-12-31": 2,
+      "2027-01-02": 3,
+      "2027-01-01": 5
      }
     },
     {
-     "id": "TW",
-     "nome": "Taiwan",
-     "visitas": 3,
+     "id": "DE",
+     "nome": "Germany",
+     "visitas": 5,
      "por_dia": {
-      "2027-01-01": 3,
-      "2026-12-31": 3
+      "2027-01-02": 5,
+      "2027-01-01": 5
      }
     },
     {
@@ -10667,8 +10902,7 @@
      "visitas": 2,
      "por_dia": {
       "2026-10-17": 1,
-      "2026-10-16": 1,
-      "2026-10-04": 1
+      "2026-10-16": 1
      }
     },
     {
@@ -10685,17 +10919,22 @@
      "id": "CO",
      "nome": "Colombia",
      "visitas": 1,
+     "por_dia": {}
+    },
+    {
+     "id": "EE",
+     "nome": "Estonia",
+     "visitas": 1,
      "por_dia": {
-      "2026-10-04": 1
+      "2027-01-02": 1,
+      "2027-01-01": 1
      }
     },
     {
      "id": "GG",
      "nome": "Guernsey",
      "visitas": 1,
-     "por_dia": {
-      "2026-10-04": 1
-     }
+     "por_dia": {}
     },
     {
      "id": "IL",
@@ -10801,7 +11040,6 @@
  },
  "origem_desde": "2026-10-03T22:00:00Z",
  "detalhe_dias": [
-  "2026-10-04",
   "2026-10-05",
   "2026-10-06",
   "2026-10-07",
@@ -10890,6 +11128,7 @@
   "2026-12-29",
   "2026-12-30",
   "2026-12-31",
-  "2027-01-01"
+  "2027-01-01",
+  "2027-01-02"
  ]
 }
